@@ -2518,7 +2518,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: Threat Modeling Intimate Partner Abuse in Agentic Systems Natalie Grace Brigham Affiliation: University of Washington Correspondence to: nbrigham@cs.washington.edu Eugene Bagdasarian Affiliation: University of Massachusetts Amherst Franziska Roesner Affiliation: University of Washington Tadayoshi Kohno Affiliation: Georgetown University Abstract Agentic systems are AI-powered technologies capable of autonomous action within digital environments, such as sending emails or making reservations. They are deeply connected to external tools as well as users\u2019 data and resources, making them vulnerable to attacks which exploit their access and capabilities. In this work, we apply the technology-facilitated abuse threat model, in the context of intimate partner violence and surveillance, to these systems, revealing threats that require deliberate investigation and mitigation. We categorize attacks based on system ownership: (1) Abuser-as-owner attacks demonstrate how agentic systems make existing forms of technology-facilitated abuse far easier and more scalable. (2) Victim-survivor-as-owner attacks show how agentic systems create a new attack surface which abusers can exploit. In light of these risks, we outline research and development directions for effective mitigation strategies. Content warning: This paper includes content about...",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:40+00:00",
+    "checked_at": "2026-11-29T07:15:27+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "romance scam"
@@ -2754,6 +2754,32 @@
       "trust"
     ],
     "word_count": 2438
+  },
+  "05043164eb0bdc34093500127d2f88168402e46ac34210b9baa5f188a900dd8e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Not all data centres need to declare GPUs under new US rule: Malaysian minister Sign up now: Get insights on the biggest stories in Malaysia Data centres providing large amounts of computing power to companies headquartered in China have 90 days to obtain a US licence. PHOTO: REUTERS Published \u00c2 Nov 24, 2026, 08:30 AM Updated \u00c2 Nov 25, 2026, 04:13 PM Set as preferred source Listen Summarise Malaysia says data centres only need to declare GPUs covered by US export controls, not all chips, under its planned disclosure rules. The ministry is still gathering customer data, especially on users in China, while waiting for clarification from Washington and verifying Speedmatrix with agencies. Analysts say the rules may slow some AI projects and increase scrutiny, but long-term demand for Malaysia\u00e2\u0080\u0099s data centres should stay strong. AI generated PETALING JAYA \u00e2\u0080\u0093 Data centres will not be required to declare graphics processing units (GPUs) that fall outside US export controls under Malaysia\u00e2\u0080\u0099s planned disclosure rules, said Johari Abdul Ghani. Malaysia\u00e2\u0080\u0099s Investment, Trade and Industry Ministry also does not yet have details from operators about their customers based in China, the minister said in a written reply to The Star. Under a US rule that took effect on Nov 19, data centres providing large amounts of computing power to companies headquartered in China have 90 days, until...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 2260
   },
   "05092a1ba0d4ce382a0c5221d65021abd94e806f7ec8698b853a7083dcc0707d": {
     "access_status": "available",
@@ -4982,6 +5008,30 @@
     ],
     "word_count": 2121
   },
+  "0a6f8b723b051e395262f9de91162a2a774c4445b06edac27f02ea1ce2dfb3ba": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Nvidia Blackwell tech used at China site tied to Alice Huang Sign up now: Get insights on Asia's fast-moving developments Nvidia CEO Jensen Huang speaking to Alice Huang after delivering a keynote speech at Computex 2024 in Taipei. PHOTO: REUTERS Published Nov 28, 2026, 09:21 AM Updated Nov 28, 2026, 03:04 PM Set as preferred source Listen Summarise Nvidia Blackwell chips were found at a Shanghai data centre linked to Alice Huang and Megaspeed. Filings showed a GB300 NVL72 rack and a GB200 server used as loan collateral. The chips were illegal to ship to China without a US licence. The find raised fresh concern over Nvidia\u2019s failure to stop diversion and sent shares down 2.6%. The project may aim for 800,000 servers, but its hardware mix is unclear. Chinese lenders backed the assets, showing some awareness that restricted Nvidia gear was entering China. AI generated SHANGHAI - A pair of Chinese firms installed Nvidia\u2019s powerful Blackwell semiconductors at a Shanghai data centre linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker. The gear installed at the Yangtze River Delta Project included a GB300 NVL72 rack, among Nvidia\u2019s most powerful products, according to a serial number specified in documents submitted to Chinese regulators in November. Shanghai Shuoyao offered the hardware as collateral to obtain a 96 million yuan (S$18 million)...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:31+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4929
+  },
   "0a8135c72188ec8ac9f3c4591d9cf0e3e3315d60beb73039b521da7537c3581a": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -5558,6 +5608,30 @@
       "manipulation"
     ],
     "word_count": 32959
+  },
+  "0bc9bb338809ada0af1c609be767974b5f2ba70de8ae5297e123937bfe2f27bc": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump says US regulator plans to mandate use of \u2018super intelligence\u2019 term Sign up now: Get ST's newsletters delivered to your inbox One of the US Securities and Exchange Commission\u2019s statutes gives it the authority to define terms. PHOTO: REUTERS Published Nov 29, 2026, 09:50 AM Updated Nov 29, 2026, 12:13 PM Set as preferred source Listen Summarise US President Trump said the Securities and Exchange Commission (SEC) will make \u201csuper intelligence\u201d a required term, as he pushes to replace \u201cAI\u201d and says Paul Atkins values \u201caccuracy in language\u201d. The SEC could use guidance, filings checks, or a rulemaking process, but a binding rule may need cost-benefit analysis and could face First Amendment legal challenges. Trump has already ordered the executive branch to use \u201csuper intelligence\u201d and \u201cSI\u201d in official talks, but it is unclear how far tech leaders will follow, even as Elon Musk has used the term. AI generated US President Donald Trump said the US Securities and Exchange Commission (SEC) is planning to make it mandatory to use the term \u201csuper intelligence\u201d as he renews his efforts to rebrand artificial intelligence technology . \u201cOur great chairman of the SEC, Paul Atkins, will soon be making that term mandatory,\u201d Trump said in a social media post that criticised a Fox News host for using the AI term. \u201cLike me, he likes accuracy in language!\u201d The SEC could take different...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1498
   },
   "0bc9cc81f3971778b3af4ca903fe89b23c2a10f42c70f492d61f206b08db84f3": {
     "access_status": "available",
@@ -14489,7 +14563,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:40+00:00",
+    "checked_at": "2026-11-29T07:15:38+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -18832,7 +18906,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: SENTRY: A Streaming Edge Network Trust Engine for Real-Time Audio Deepfake Detection Chirantan Banerjee, Soumita Chatterjee, Bhargab B. Bhattacharya and Hafizur Rahaman Affiliation: Indian Institute of Engineering Science and Technology, Shibpur, India Abstract Advances in real-time voice cloning and neural vocoders have enabled large-scale streaming deepfake and vishing attacks, while simultaneously exposing voice communication systems to denial-of-service threats. Existing Network Detection and Response (NDR) solutions rely on computationally intensive, GPU-based post-processing techniques that require buffered audio and exhibit limited robustness against unseen speech synthesis models. This paper presents SENTRY , a hardware-oriented, streaming trust engine for inline deepfake detection at the network edge. SENTRY employs an integer lifting-wavelet front end together with a bank of multiplier-free transforms, including wavelet-packet envelopes, Walsh\u2013Hadamard sequency profiles, waveform micro-statistics, and long-term spectral features, designed so that acoustic analysis needs only integer add, shift, compare and bitwise operations. A supervised gradient-boosted tree classifier is combined with an unsupervised Mahalanobis out-of-distribution detector trained solely on authentic speech, and their outputs are fused through a...",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:34+00:00",
+    "checked_at": "2026-11-29T07:15:28+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "vishing",
@@ -20706,6 +20780,32 @@
     ],
     "word_count": 6494
   },
+  "2cae0ea5a1b4711975da20251c3b0ef0bf24c8195f43f2a2e73155f1565e9654": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "AI Security for Apps Applications that use large language models (LLMs) are exposed to threats specific to how LLMs process input \u00e2\u0080\u0094 prompt injection attacks, PII exposure in prompts, and prompts about unsafe topics. AI Security for Apps (formerly Firewall for AI) complements your existing WAF rules with detections designed for these LLM-specific threats. It is model-agnostic \u00e2\u0080\u0094 the detections work regardless of which LLM you use. PII detection \u00e2\u0080\u0094 Detect personally identifiable information (PII) in incoming prompts, such as phone numbers, email addresses, social security numbers, and credit card numbers. Unsafe and custom topic detection \u00e2\u0080\u0094 Detect prompts related to unsafe subjects such as violent crimes or hate speech, or custom topics specific to your organization. Prompt injection detection \u00e2\u0080\u0094 Detect prompts designed to subvert your LLM's intended behavior, such as attempts to make the model ignore its instructions or reveal its system prompt. When enabled, AI Security for Apps scans incoming requests to endpoints labeled cf-llm for LLM prompts that may contain threats. Currently, the detection only handles requests with a JSON content type ( application/json ). Based on scan results, Cloudflare populates AI detection fields \u00e2\u0080\u0094 fields you can use in WAF rule expressions. You can use these fields in the following ways: Monitor: Filter by the cf-llm label in Security...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:26+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "prompt injection"
+    ],
+    "word_count": 985
+  },
   "2cb77faafa5c90c28acfb517c7755136847854ac00cdc6b909463c69eea7f7c3": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -21382,6 +21482,30 @@
       "trust"
     ],
     "word_count": 22628
+  },
+  "2e895705b85125cdd85f161d92906ce6a40e7b9a48bbea5bf2c2f9d693942380": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Malaysia talks with US on AI chip curbs, tightens controls Sign up now: Get insights on the biggest stories in Malaysia According to CIMB Bank, Malaysia stands to lose the most in South-east Asia due to the latest US chip restrictions. PHOTO: REUTERS Published \u00c2 Nov 25, 2026, 04:23 PM Updated \u00c2 Nov 25, 2026, 04:23 PM Set as preferred source Listen Summarise Malaysia is talking with the US on AI chip curbs and says it will comply with new rules while tightening controls after Nvidia chip smuggling concerns. The US now requires licences for advanced AI chip purchases in Malaysia and nearby countries, to block China from offshore computing power. Malaysia says its data centre and cloud investment remains strong, but CIMB warns the curbs could trim GDP growth by 0.19 percentage point in 2027. AI generated KUALA LUMPUR \u00e2\u0080\u0093 Malaysia\u00e2\u0080\u0099s second finance minister Amir Hamzah Azizan downplayed the impact of new US curbs on the use of high-end chip technology in South-east Asia, saying the country is ensuring compliance with rules and that its technology is widely used beyond artificial intelligence. Malaysia\u00e2\u0080\u0099s Ministry of Investment, Trade and Industry is holding discussions with the US on the issue, and expects both sides will find common ground, Amir said in an interview with Bloomberg TV\u00e2\u0080\u0099s Haslinda Amin on Nov 25. \u00e2\u0080\u009cWe will comply\u00e2\u0080\u009d with whatever rules are set by the relevant...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:37+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2109
   },
   "2ed2dcc625b3b90ffc282557662ab76484b58c0789fdb07189bd083595fee010": {
     "access_status": "available",
@@ -22708,6 +22832,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 4159
+  },
+  "3179fad2eb5846c378ea945144bb060a5a6d1c9221c2f56bdb1ed422cb159462": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "askST Megaspeed on US blacklist: What this means for the operations of the S\u2019pore-based firm Sign up now: Get ST's newsletters delivered to your inbox Megaspeed International and six related firms were added to a US trade blacklist on Nov 23. PHOTO: ST FILE Annabelle Liang Published Nov 24, 2026, 11:50 AM Updated Nov 25, 2026, 05:37 AM Set as preferred source Listen Summarise \u4e2d\u6587 Megaspeed International and six related firms were blacklisted by the US on 23 November. US companies need a licence to deal with firms on the entity list, with applications likely to be denied. Singapore and US probes into Megaspeed are ongoing. AI generated SINGAPORE \u2014 Singapore-based company Megaspeed International, which is at the centre of investigations into the possible diversion of restricted Nvidia artificial intelligence chips to China, and six related firms were added to a US trade blacklist on Nov 23. The US Commerce Department\u2019s Bureau of Industry and Security (BIS), which maintains the list, said in a filing to the Federal Register that the companies were \u201cdetermined by the US government to be acting contrary to the national security or foreign policy interests of the United States\u201d. The other firms were Megaspeed\u2019s parent company Swiftdata, its Malaysian subsidiaries MSFusion, Speedmatrix and Megaspeed International, and its Thai subsidiary Megaspeed (Thailand). The US also blacklisted...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:36+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3805
   },
   "3193c089b6ef83426da41fa14093a3164497995f58640cd0fe5a7498c7e96574": {
     "access_status": "available",
@@ -26904,6 +27052,30 @@
     ],
     "word_count": 2742
   },
+  "3a39f5280b8141e0c261ed6d39c854547e7f44daa8c1b7b5c38b4260a7e6c54f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Green Pulse Podcast Navigating AI headwinds: What US data centre backlash and Nvidia fallout mean for South-east Asia Sign up now: Get ST's newsletters delivered to your inbox Will Asia embrace data centres despite the environmental impact? Audrey Tan Published Nov 24, 2026, 10:00 AM Updated Nov 24, 2026, 10:00 AM Set as preferred source Listen \u4e2d\u6587 The rise of artificial intelligence and the push for data centres to power it have dominated headlines globally. Once considered a software issue, this technology is now spilling over into domestic politics and shaping international relations. What will all this mean for South-east Asia and its own plans to build more data centres? And how will the developing region balance this growth with the environmental impact of data centres, which is driving protests globally? Green Pulse host Audrey Tan discusses these issues with ST\u2019s tech editor Irene Tham and Rajesh Sreenivasan, Partner & Head of Technology, Media and Telecommunications at law firm Rajah & Tann Singapore. Highlights (click/tap above): 1:34 How has AI evolved from being a tech issue to a geopolitical one? 7:25 Could South-east Asia see more protests against data centres? 12:05 Will the Nvidia controversy and US efforts to clamp down on chip exports act as a natural brake on the global expansion of data centres? 21:01 Why did Singapore choose to make environmental...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1232
+  },
   "3a49f71d2b6b27d57a470fee6405cef7e6ebc56b8fb6e8deeac842f5713af802": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -30720,6 +30892,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2712
   },
+  "421f89e627556893b32f0e77752f79ef7a6ff9268be76fdd8310c1dce2871f50": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "S\u2019pore working with US on chip export enforcement as Megaspeed probe continues: PM Wong Sign up now: Get ST's newsletters delivered to your inbox Prime M Lawrence Wong at a joint press conference with his Australian counterpart Anthony Albanese in Canberra on Nov 24. PHOTO: AP Wong Pei Ting Published Nov 24, 2026, 12:36 PM Updated Nov 24, 2026, 10:08 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore is working with the US to enforce chip export controls, while also probing Megaspeed for possible breaches of Singapore law. The US blacklisted Megaspeed and six related firms over AI chip diversion risks. Singapore says it is checking end users, documents, and possible misuse of its position as a trading hub. PM Wong said Singapore was not involved in the Nvidia chief\u2019s case, but wants stronger global AI rules. He and Albanese called for more international cooperation. AI generated CANBERRA \u2013 Singapore is working with the United States to establish a mechanism to facilitate enforcement of American chip export controls, as the Republic continues its investigation into Singapore-based Megaspeed International for possible breaches of domestic laws. Prime Minister Lawrence Wong said this on Nov 24, hours after the US moved to blacklist Megaspeed and six related companies in Singapore, Malaysia and Thailand over the risk of diversion of advanced computing technology. Singapore...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:28+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3557
+  },
   "4253d274840a5e855ee2d6d2b7a9aa3cbfb5b45b69796cbd89b117a22a5899ec": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -30763,7 +30959,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: Defective, Amplified, Contested: Folk Conceptualizations of AI Slop Conference: Defective; Amplified; Contested Zhixin Li email: zli457@syr.edu Affiliation: School of Information Studies , Syracuse University , Syracuse , NY , USA and Jaime Banks email: banks@syr.edu Affiliation: School of Information Studies , Syracuse University , Syracuse , NY , USA \u00a9 none Abstract. AI slop has flooded social media feeds with overprocessed and derivative content\u2014Jesus fusing with a shrimp, a humanoid orange chubby cat shoplifting, and a \u201chero\u201d dog rescuing a human child after a plane crash. This might be no laughing matter, as waves of media coverage have taken a distinctly negative bent, emphasizing its low quality, ethical concerns, and threats to human creativity. Despite extensive attention from politicians and technologists, the perspectives of everyday users\u2014the very audience most exposed to this phenomenon\u2014remain largely unexplored. This descriptive work explored how Reddit users experience, conceptualize and contest AI slop. Inductive thematic analysis of posts and comments across six slop-related subreddits identified four themes covering constitutional defects, algorithmic overreach, user resistance, and entertainment outcomes\u2014ranging from anxieties about eroding agency, moral norms, creativity, and existential questions to...",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:40+00:00",
+    "checked_at": "2026-11-29T07:15:38+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -32492,6 +32688,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "455ae8ddd4f747c0b32a64d26b47dfdba9dc42dae7cac044e87c751d0c9578bd": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Musk pledges two SpaceX shares for every American child Sign up now: Get ST's newsletters delivered to your inbox In October, SpaceX president Gwynne Shotwell and her husband pledged a share of their SpaceX stock to each of more than two million children. PHOTO: REUTERS Published Nov 26, 2026, 01:00 PM Updated Nov 26, 2026, 05:51 PM Set as preferred source Listen Summarise Elon Musk said every child in the US will get two SpaceX shares, one from SpaceX and one from him personally. SpaceX said it will give one newly issued Class A share to each active Trump Account, and Musk will match the donation. The plan follows earlier pledges from Musk and SpaceX leaders to give shares to children, but details on lock-up rules were not clear. AI generated SAN FRANCISCO \u2013 Elon Musk, the world\u2019s richest person, said on Nov 25 that every child in the US will receive two shares in SpaceX, the space and artificial intelligence company he runs, pledging a gift worth some US$18 billion (S$23 billion). Musk and rival AI company Anthropic recently laid out sharply different blueprints for sharing some of the spoils of the AI boom, amid growing public and political scrutiny of the industry. Children will receive one share from the company and one from him personally, Musk said in a brief post on X, without providing details. In a separate post, he said the SpaceX shares will be transferred in...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2122
   },
   "4563e1474a8b2fa6687f98f60d1f5e3200a422f5154fb92bd130bbbd29b7e5db": {
     "access_status": "available",
@@ -39611,6 +39831,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1727
+  },
+  "544e7d7733e8bb8c5dabffb02cbae57443f5c63778ae0af12e36533e48c5c9dd": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Nvidia\u2019s Jensen Huang \u2013 the indispensable godfather of AI Sign up now: Get ST's newsletters delivered to your inbox On Nov 23, just 11 days after being ousted over a spy scandal, Nvidia\u2019s Jensen Huang was reinstated as CEO in a shock comeback. PHOTO: EPA Published Nov 24, 2026, 07:00 AM Updated Nov 24, 2026, 06:01 PM Set as preferred source Listen Summarise Jensen Huang was reinstated as Nvidia CEO on Nov 23, just 11 days after resigning over a spy scandal linked to his affair and possible Chinese intelligence contacts. Huang built Nvidia into a vital AI chip company over 33 years, turning it into one of the world\u2019s most valuable brands and making him worth about US$160 billion. Born in Taipei, bullied in Kentucky, and later a chip designer in the US, Huang founded Nvidia in 1993 and now pushes AI forward, saying, \u201cWe should go as fast as we can\u201d. AI generated NEW YORK \u2013 Chips designed by Nvidia push the boundaries of artificial intelligence, and its leather-jacket-wearing co-founder Jensen Huang built the company into one of the world\u2019s most important brands over his 33 years at the helm. On Nov 23, just 11 days after being ousted over a spy scandal, he was reinstated as CEO \u2013 a shock comeback that underlined his apparently indispensable role in an industry that has fuelled a tech revolution and a global economic boom. Unknown to many until recent years, Huang emerged as a...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2529
   },
   "545f759c6945a8415220911d7f652233cc7dc2a7e6447b7ed22f37739d258f6c": {
     "access_status": "paywalled_or_login",
@@ -48321,6 +48565,30 @@
     ],
     "word_count": 4464
   },
+  "6664ba01d90abedcf7c1e7767e2de1521a37a813b48a8fd48d7f77e461f93701": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "OpenAI countersues Apple for stealing trade secrets Sign up now: Get ST's newsletters delivered to your inbox OpenAI says Apple gained confidential information by re-hiring a former employee who worked at OpenAI for six months. PHOTO: REUTERS Published Nov 28, 2026, 05:22 AM Updated Nov 28, 2026, 07:34 AM Set as preferred source Listen Summarise OpenAI has sued Apple in California, accusing it of stealing trade secrets and blocking suppliers from helping with future OpenAI devices. Apple has not commented. OpenAI says Apple learned confidential details through a former employee who rejoined Apple, including a new device and future hardware plans. It says Apple used this to protect its own market. The dispute grew after Apple sued OpenAI in July over alleged trade secret theft. OpenAI says 400 Apple employees have moved to OpenAI, and Apple is trying to stop more leaving. AI generated NEW YORK - OpenAI sued Apple on Nov 27, accusing the Big Tech giant of stealing its trade secrets and discouraging hardware suppliers from working on future OpenAI devices, after Apple sued OpenAI for allegedly poaching its employees to gain access to its technology. The ChatGPT maker filed counterclaims in California federal court on Nov 27, saying that Apple\u2019s employment practices were designed to \u201ctrap\u201d employees and prevent them from working on competitors\u2019 technology. OpenAI is developing...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1828
+  },
   "667cd9a96ad24620386b64960b767b9f2c4838e421427c5b76dbc3133ede0346": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -49238,6 +49506,30 @@
       "victim"
     ],
     "word_count": 1158
+  },
+  "687e9a8c946dffd13dbdc64732bab58ae25e057ac0e6723008398f890163c0c3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release Universiti Teknologi Malaysia and UNESCO-ICHEI Partner on Responsible AI for Southeast Asian Universities Published Nov 29, 2026, 08:00 AM Universiti Teknologi Malaysia and UNESCO-ICHEI Partner on Responsible AI for Southeast Asian Universities The issuer is solely responsible for the content of this announcement. Press release Universiti Teknologi Malaysia and UNESCO-ICHEI Partner on Responsible AI for Southeast Asian Universities Published Nov 29, 2026, 08:00 AM Universiti Teknologi Malaysia and UNESCO-ICHEI Partner on Responsible AI for Southeast Asian Universities The issuer is solely responsible for the content of this announcement. Press release Universiti Teknologi Malaysia and UNESCO-ICHEI Partner on Responsible AI for Southeast Asian Universities Published Nov 29, 2026, 08:00 AM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 154
   },
   "68908a26c4759627dadc8f5bc085003631d8eb2307b782383bdd921fc44cb062": {
     "access_status": "available",
@@ -50176,6 +50468,30 @@
     ],
     "word_count": 3766
   },
+  "69eb1883f4f6ae28e33352d9b795f885c90cdec6cf1ca9d826c5068ea8138aca": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts November 25, 2026 URL-based image optimization in Workers Cloudflare Images Workers In Images , you can add optimization parameters directly to transformation URL requests to optimize images from any origin. Workers now supports the Images URL interface directly on workers.dev subdomains through new Worker-scoped configuration. For example, a Worker can serve this transformation URL without connecting a custom domain: https://example-app. .workers.dev/cdn-cgi/image/format=auto,width=400/image.png Previously, transformation URLs were not available on workers.dev subdomains or during local development. A Worker could serve transformation URLs only through a connected custom domain when the URL interface was enabled for that zone. The new Worker-scoped settings apply to deployed Workers and during local development. On connected custom domains, they override the zone-scoped settings. Configure the settings in your Wrangler configuration file or in cloudflare.config.ts for Cloudflare CLI : The following content appears twice: first for the Cloudflare CLI ( cf ), then for Wrangler. Use cf for new projects. In an existing project, use the CLI that the project already uses.",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1044
+  },
   "69f8eb6a81cb08bff1fa4f77b04993f12f7be572bdb7b3f751530bac12758186": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -50910,6 +51226,30 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": 0
+  },
+  "6bb13923aaf0a370a15f3c661ca72c6494b57730ef1daca84bf91a33af78cfdc": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Necessities join gifts in US Black Friday shopping carts as AI and higher costs steer spending Sign up now: Get ST's newsletters delivered to your inbox The 2026 holiday shopping takes place in a US economic environment marked by lacklustre consumer confidence, high inflation and shoppers who have kept spending regardless. PHOTO: REUTERS Published Nov 27, 2026, 08:00 AM Updated Nov 27, 2026, 08:00 AM Set as preferred source Summarise Black Friday 2026 is shaped by AI shopping tools, higher costs and weak confidence. Shoppers are buying gifts and essentials, not just luxury items. Online spending has beaten expectations. Adobe said US shoppers spent US$82.5 billion online from Nov 1 to Nov 22, up 9.1% from 2025. Retailers are offering bigger discounts, and the best deals may come on Thanksgiving and Black Friday. AI tools are pushing more people online and lifting order values. AI generated NEW YORK \u2013 Stocking up on discounted shampoo while grabbing a flat-screen TV and several Lego sets for under the tree. Making a holiday list, comparing style options and delivery dates, and finding the best price with help from artificial intelligence. Black Friday, the US retail industry\u2019s version of the Super Bowl, comes with a few twists in 2026 .",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3567
   },
   "6bc783b5d5046f4902b9fe9000fd61c5fe111db4ed5e6c5d9b5493016fd9b772": {
     "access_status": "available",
@@ -62701,6 +63041,30 @@
     "weak_generic_terms_found": [],
     "word_count": null
   },
+  "82dfdca1ca2dd661ee34781a8109d3d1a1f5ebd3d4375eed381439aa11d78d54": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Latest Videos 0:24 Magnitude 5.0 earthquake hits southern California, causing damage, aborted plane landings 0:40 Planes forced to abort landing at LAX due to magnitude 5.0 earthquake 0:30 Underground cannabis plantation found beneath children's play area in Spain 0:25 Jose Mourinho shares a light-hearted moment with his \u2018cousin\u2019 after Real Madrid press conference 0:33 Indonesian commuter trapped in traffic standstill compares fans climbing her bus to a \"zombie movie\" 0:30 Reportedly drunk man seen folding people\u2019s laundry in Bangkok alley 0:20 Huge fireball streaks across the Spanish sky 0:28 Unexpected passenger discovered under car bonnet in Johor Bahru on Nov 26 1:18 PM Wong attends AMP 35th anniversary gala dinner Load more Latest Videos 0:24 Magnitude 5.0 earthquake hits southern California, causing damage, aborted plane landings 0:40 Planes forced to abort landing at LAX due to magnitude 5.0 earthquake 0:30 Underground cannabis plantation found beneath children's play area in Spain 0:25 Jose Mourinho shares a light-hearted moment with his \u2018cousin\u2019 after Real Madrid press conference 0:33 Indonesian commuter trapped in traffic standstill compares fans climbing her bus to a \"zombie movie\" 0:30 Reportedly drunk man seen folding people\u2019s laundry in Bangkok alley 0:20 Huge fireball streaks across the Spanish sky 0:28 Unexpected passenger discovered under car bonnet in Johor...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:29+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 275
+  },
   "82ec62215626c48ab194bce33d9a32bfc879c231640e37ebca91a2171909a882": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -64661,7 +65025,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:40+00:00",
+    "checked_at": "2026-11-29T07:15:38+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
@@ -68231,6 +68595,38 @@
     ],
     "word_count": 20982
   },
+  "90900983404f846cc18ef815a3f268b93afdcd7f1b5ff4580a36b8d987aa683e": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:26+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "90a5104e16c599aeafd3a470c927863edd9f2a920080d3ec74b912a15cabdb44": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -71187,6 +71583,33 @@
     "weak_generic_terms_found": [],
     "word_count": 157
   },
+  "96063772354653ddbb84ebfbfd2d4eef59ba19bde0476f3dbf1e280179e7b46c": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Image: Angel Bena via Pexels Microsoft: China\u2019s Salt Typhoon hackers are using Artex State-backed hacking groups in China and North Korea are using a powerful AI hacking tool in attacks, according to a new report from Microsoft. Microsoft explained that state-sponsored and financially motivated hackers are using Artex, an AI-powered platform that can automate multiple phases of cyber intrusions at machine speed. The study emerged hours after The New York Times and NextGov reported that Artex was allegedly used in attacks on the CIA, the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence. Microsoft said on Wednesday that Chinese state-backed groups Crystal Typhoon and Salt Typhoon have integrated Artex into their suite of tools, using it for \u201cnetwork reconnaissance, credential attacks, and web application exploitation.\u201d \u201cIn the past few weeks, we\u2019ve reported several distinct campaigns that abused Artex to search public repositories for exposed secrets, enable supply chain compromise, and scan internet-facing systems for exploitation,\u201d Microsoft explained. Salt Typhoon is a prolific Chinese hacking group that U.S. agencies believe was behind the breach of at least nine telecommunications giants in 2024. The hack alarmed White House officials in 2024 because it allegedly gave China\u2019s hackers access to communications from the phones of...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "cybercrime"
+    ],
+    "word_count": 2437
+  },
   "9625646220f3f90558488a0cf610d9a8cc329be8264780b60a3ceff78e3576be": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -72188,6 +72611,30 @@
     "weak_generic_terms_found": [],
     "word_count": 3766
   },
+  "98c4d463a1fca30e706ae5b7f4b2d6e0289f3546b12fedefdb072e21bde0caed": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "SILAS STEIN/PICTURE-ALLIANCE/DPA/AP IMAGES. We start this week with Joseph\u2019s story about ARTEX, an AI hacking framework that is behind a bunch of breaches around the world. After the break, Sam tells us about Google\u2019s plan to have a 24/7 AI-powered TV channel that includes you as the main character. In the subscribers-only section, Matthew tells us how a data center being built is definitely not a data center. Listen to the weekly podcast on Apple Podcasts , Spotify , or YouTube . Become a paid subscriber for access to this episode's bonus content and to power our journalism. If you become a paid subscriber, check your inbox for an email from our podcast host Transistor for a link to the subscribers-only version! You can also add that subscribers feed to your podcast app of choice and never miss an episode that way. The email should also contain the subscribers-only link for the extended video version too. It will also be in the show notes in your podcast player.",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:29+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 749
+  },
   "98d1e3c9fc0cde64127acc4e903e8ae433a493c5ac7d8bf40f294ceffbcf0e91": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -72982,6 +73429,32 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "9a6798cecfb71caecf25ef9f3e24bc0d91f01bd3c29543598e6cc91d7dc16154": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "9a6da5bb7437343fab422a8a058a507eac754d6b9f005b1b9fe2abe56c4c45f9": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -73367,6 +73840,32 @@
       "cybercrime"
     ],
     "word_count": 2739
+  },
+  "9b9459e0c10047e57ba4cb6cceb29547efcde6063e29daeb753096a41ad053a3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Log in to Cloudflare Go to the Cloudflare dashboard and choose your sign-in option . Go to Account home \u2197 Sign-in options Cloudflare offers the following sign-in options: Email and password Enter your email address and password. Single Sign-On (SSO) If your admin has enabled enabled SSO , enter your email address. Social login Social login allows you to sign in with a trusted 3rd party sign in service such as Apple, Google, or GitHub. Social login is only available for accounts with a verified email address, or accounts that signed up via social login initially. If you have additionally configured two-factor authentication on your account, that will be presented in addition to any login and two-factor authentication provided by the social login provider. Sign in with Apple Same Cloudflare account email as Apple ID : You can sign in with either your email and password or sign in with Apple. Different Cloudflare account email as Apple ID : This option creates a new Cloudflare account. If you want to log in to an existing account, change your email address to match the one used for your Apple ID. If you chose to share your email when creating a Cloudflare account with Apple ID and want to set a password and obtain an API key, go to the Cloudflare dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e login page and select Forgot your password?",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:37+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 1588
   },
   "9b964b2ae09772294c07ba177eeabb21ad01604a5ecd458ce67bef290d913fd4": {
     "access_status": "available",
@@ -76029,6 +76528,30 @@
       "fraud"
     ],
     "word_count": 6158
+  },
+  "a13241940d2b2c978535d1bed5742c5127a6b12ab389eeae8fe95a07ca73fac6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Metal detectors, expulsion, 10-year ban: Tougher measures in South Korea to combat AI exam cheating Sign up now: Get insights on Asia's fast-moving developments Three cases of cheating involving smart glasses have been detected in high school exams in 2026. PHOTO: AFP Published \u00c2 Nov 24, 2026, 03:10 PM Updated \u00c2 Nov 24, 2026, 05:27 PM Set as preferred source Listen Summarise South Korea will send nearly 8,000 metal detectors to high schools and tighten exam checks after AI-assisted cheating spread to classrooms and the Suneung. Schools will inspect glasses, clothing and bags, cut Wi-Fi, and screen students before or after exams. Cheating with smart devices may bring zeros, suspension or expulsion. The government wants tougher laws, including up to 10-year exam bans and prison terms for serious cases. It is also planning new technology to stop cheating. AI generated SEOUL \u00e2\u0080\u0093 South Korea will deploy nearly 8,000 metal detectors for use in high schools and seek penalties ranging from expulsion to decade-long university entrance exam bans, as the AI-assisted cheating crisis spreads from national exams to classrooms. The Education Ministry unveiled the measures on Nov 24 ahead of high school final exams, amid growing concerns that smart glasses and other sophisticated devices could undermine the integrity of school grades, a key factor in university admissions. Some schools have...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:36+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1890
   },
   "a1435aa664cb4b215ec89338c5b0e95d78ce6cdfc595191312178c440d94afde": {
     "access_status": "available",
@@ -79626,6 +80149,30 @@
     ],
     "word_count": 20472
   },
+  "a84d0ce67ae9ee71d54ecb440511fd061ba701a520e79d70f2b1a2bd334af903": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Neither inflation nor bad weather in the US deters Black Friday shoppers from seeking deals Sign up now: Get ST's newsletters delivered to your inbox Black Friday produces more foot traffic at stores than any other day despite competition from e-commerce and brands rolling out steep holiday discounts online weeks in advance. PHOTO: EPA Published Nov 28, 2026, 08:38 AM Updated Nov 28, 2026, 11:57 AM Set as preferred source Listen Summarise Black Friday still drew strong crowds in the US, even with bad weather and high prices. Shoppers queued at malls, used AI tools, and kept hunting for deals. Retailers saw healthy early traffic, and online spending hit records. Adobe said Thanksgiving online sales reached US$7.1 billion, and Black Friday was set to hit US$12.9 billion. Shoppers bought both gifts and daily goods, but many wanted bigger discounts. Some were frustrated by prices, while others said they valued calmer shopping than past Black Fridays. AI generated NEW YORK \u2013 Shoppers migrated from Thanksgiving meals to Black Friday deals as predictably as geese heading south for winter, with some pursuing discounts with help from artificial intelligence tools and others venturing to malls despite bad weather that unleashed flooding and delayed the Macy\u2019s parade in New York. Black Friday, the US retail industry\u2019s version of the Super Bowl, produces more foot traffic at stores than...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3869
+  },
   "a86102a670d11d566bfb9b7830ef971f5fb55056b1867df649febbeee63881aa": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -82265,6 +82812,40 @@
       "trust"
     ],
     "word_count": 2918
+  },
+  "ad20f5a2cadbf9c4d30d71498f6df98fcb9579042f675703ad1007fec28b64b6": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "A TikTok beauty influencer accused two law firms of scamming immigrants. The law firms say she defamed them. Leila Register / NBC News; Getty Share Add NBC News to Google Nov. 27, 2026, 5:00 AM EST By Daniella Silva A TikTok beauty influencer has accused two law firms of scamming desperate immigrants, using her platform to say some attorneys were filing weak or fraudulent cases while getting paid thousands of dollars. The law firms have fought back in two lawsuits, and the morass is highlighting the complicated tangle of fraud claims that could be endangering legitimate cases of immigrants fleeing abuse. For Subscribers FOR SUBSCRIBERS 100 years of a holiday spectacle as American as pumpkin pie FOR SUBSCRIBERS \u2018You are the dumbest AI\u2019: Why people are bullying their chatbots FOR SUBSCRIBERS How a school visit fueled outrage over Israel\u2019s intensifying campaign in southern Lebanon FOR SUBSCRIBERS Deshaun Watson has the Browns thinking playoffs. But how do Cleveland fans feel? FOR SUBSCRIBERS Semester of scandal: Colleges roiled with rape allegations, drugs and hazing FOR SUBSCRIBERS Putin hammers Ukraine with deadly strikes after Trump calls him \u2018my friend\u2019 FOR SUBSCRIBERS A Democratic war over healthcare shows signs of an emerging ceasefire FOR SUBSCRIBERS Can \u2018Grand Theft Auto VI\u2019 revive a struggling gaming industry? Experts aren\u2019t sure FOR SUBSCRIBERS Why U.S. tech startups...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:26+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 1033
   },
   "ad2afbe59374cbf072f3eae4941c7666b16b58c7d2979fb4d2c00cb13bc8a55c": {
     "access_status": "available",
@@ -87914,6 +88495,41 @@
     ],
     "word_count": 0
   },
+  "b8b40aeb7273a7ba0167c70e17f1869a5745cd6d16c025865f55640c1a46ecca": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Receiver Decides Agent-to-Agent Negotiations Fardeen Sadab Alif Hasnain Afsana Shehrin Affiliation: Md. Azam Hossain, Abu Raihan Mostofa Kamal Affiliation: Department of Computer Science and Engineering Affiliation: Islamic University of Technology, Dhaka, Bangladesh Affiliation: {fardeensadab, alifhasnain, afsanashehrin, azam, raihan.kamal}@iut-dhaka.edu Abstract When one language-model agent asks another for money, which of the two decides how much changes hands? We ran a round-robin tournament of 1,049 negotiations among fifteen agents. In each game a Requester tries to raise money from a Holder that has been told to keep a $100 endowment. Knowing which agent holds the money explains 47% of the variance in the amount transferred; knowing which agent asks explains 2%. Dropping the most extreme agents narrows the split to 22% against 4%. Changing the requester\u2019s appeal from one named person to a group changed what requesters wrote, but the amounts transferred under the two framings are statistically equivalent. The holders that lose least are the ones that turn down the opening request, and their turn-1 refusal rate ranks them by total losses ( \u03c1 = \u2212 0.73 \\rho=-0.73 ). Training moves this behaviour in both directions.",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:29+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "identity"
+    ],
+    "word_count": 21495
+  },
   "b8b99966aac47bdc42fb10ae725d67cc2f831f6d4e94fbed9b38e9bec0d797ed": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -91900,6 +92516,30 @@
     ],
     "word_count": 0
   },
+  "c0b57e4cc710fb85eb15d52e258f17fa6f10c6d59ce8f021fe8b3e124396788d": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump insists Nvidia CEO Jensen Huang not a security threat Sign up now: Get ST's newsletters delivered to your inbox Jensen Huang was forced to resign earlier in November after revelations that he had an affair with a business executive who reportedly has ties to Chinese intelligence. PHOTO: REUTERS Published Nov 27, 2026, 09:35 AM Updated Nov 27, 2026, 10:21 AM Set as preferred source Listen Summarise Trump said Nvidia CEO Jensen Huang is not a security threat and called the government\u2019s help to restore him \u201ca great thing\u201d for the world. Huang resigned after claims of an affair with a business executive linked to Chinese intelligence and possible chip export breaches, which hurt Nvidia\u2019s shares. Trump said his team pushed behind the scenes for Huang\u2019s return, and the board\u2019s decision brought a partial stock rebound and relief for Huang. AI generated PALM BEACH, US \u2013 President Donald Trump said on Nov 27 that he had seen sufficient information that Nvidia\u2019s Jensen Huang was not a security threat, while touting his administration\u2019s intervention to save the scandal-plagued chief executive\u2019s job as \u201ca great thing\u201d for the world. \u201cI think he\u2019s absolutely fine,\u201d Trump told reporters at his Mar-a-Lago estate. Asked by AFP how he could be sure when the Justice Department would not confirm it had conducted a thorough investigation into Huang, Trump said his belief was based on...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:26+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1415
+  },
   "c0b88d3a7ed9f6ce22eb4252f5526cb2e40dcb80521851ccc0b7eea1e17c37b0": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -92331,6 +92971,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1679
+  },
+  "c1e9f6b02591a72141458920394b8ac91470cf02dd1d64f62010e75619ac09e5": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "New images reveal crater on asteroid struck by DART spacecraft Sign up now: Get ST's newsletters delivered to your inbox The big crater covers nearly the whole front side of the asteroid Dimorphos as it continues its orbit of the larger Didymos. PHOTO: REUTERS Published Nov 26, 2026, 08:35 AM Updated Nov 26, 2026, 06:16 PM Set as preferred source Listen Summarise NASA\u2019s DART hit Dimorphos in 2022 and proved a spacecraft can change an asteroid\u2019s path, helping test planetary defence against a possible Earth impact. ESA\u2019s Hera images show a huge crater, a flattened side and chaotic tumbling, with hundreds of boulders floating around the Didymos-Dimorphos system. Hera will move closer in December and send CubeSats in January 2027 to study the asteroids\u2019 shape and interior, to improve future impact deflection plans. AI generated WASHINGTON \u2013 Dimorphos, the small asteroid struck by NASA\u2019s DART spacecraft in 2022 in the first test of a planetary defence system, was left with one side flattened with a stadium-size crater, and is tumbling in space, as shown by images taken by the European Space Agency\u2019s (ESA) Hera spacecraft released on Nov 25 . DART was sent on a proof-of-principle mission for using a spacecraft to change a celestial object\u2019s trajectory. Dimorphos, an oblong-shaped rocky object about 151m wide, orbits its companion asteroid Didymos, with a diameter of 730m, and the...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1804
   },
   "c207912e9ad4f07a93acab12983700f1baf631f759af19566a02298ce2911666": {
     "access_status": "available",
@@ -99396,6 +100060,30 @@
     ],
     "word_count": 637
   },
+  "d13d1dd23815025c8a3f567d01daabad904cc991e2edda6aa7956be69e1b8349": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Why Suneung\u2019s perfect scorers are keeping quiet this year Sign up now: Get insights on Asia's fast-moving developments Students believed to have aced the 2026 College Scholastic Ability Test \u2013 or Suneung \u2013 are reluctant to come forward. PHOTO: REUTERS Published Nov 26, 2026, 03:25 PM Updated Nov 26, 2026, 06:05 PM Set as preferred source Listen Summarise Perfect Suneung scorers are staying quiet in 2026 as fears grow over AI-assisted cheating and public scrutiny. At least three students were believed to have perfect scores, but none wanted to be named. The silence is a sharp change from past years, when perfect scorers were celebrated. In 2025, five students were confirmed, and only 69 have done it in the past decade. The authorities have tightened anti-cheating checks and plan deeper probes using AI service records and telecom data. They also want cheating bans extended from one year to up to 10 years. AI generated SEOUL \u2013 A perfect score on South Korea\u2019s notoriously gruelling college entrance exam has long been a badge of honour. In 2026 , it appears to be something students would rather keep quiet about. Amid growing suspicions over artificial intelligence-assisted cheating, students believed to have aced t he 2026 College Scholastic Ability Test \u2013 or Suneung \u2013 are reluctant to come forward, fearing their academic achievements could come under scrutiny.",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1596
+  },
   "d148c9c2fe39dc9a466a9126c78385ebedf2cc57f8393ca6ca7854a2afe70e95": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -100362,17 +101050,13 @@
   },
   "d329f7370d0268058fd4146f82aeed64ac0d8784ac158e58897a3d02eea66d8a": {
     "access_status": "available",
-    "anti_scam_relevance": "direct",
-    "article_excerpt": "Trump touts 'balanced' China ties as Xi highlights stability Friendly vibes mask deep divisions at leaders' 3rd summit of year BlackRock CEO warns tighter US AI regulations risk recession Vietnam's new ASEAN internet cable part of $1bn Japan partnership Anthropic hikes IPO to $83 on strong demand; $1.5tn valuation possible APEC live: Takaichi says Japan's position on Taiwan remains the same Analysis: The making of new social media darling Alice Huang Chinese netizens cheer ex-Megaspeed executive's exploits despite Beijing's spy denials Commodity data firm Kpler bets global turmoil to sustain trade data demand Vietnam courts European investment, but regulatory hurdles loom Cambodia's reputation can be repaired only by steady scam crackdowns Through the Lens: ASEAN takes center stage as leaders gather in Manila Analysis: The making of new social media darling Alice Huang Chinese netizens cheer ex-Megaspeed executive's exploits despite Beijing's spy denials Cambodia's reputation can be repaired only by steady scam crackdowns Through the Lens: ASEAN takes center stage as leaders gather in Manila Editor's Picks Anthropic's IPO fireworks may light fuse for Asia's AI startups DeepSeek and rivals prepare listings as funding turns selective Chinese dominate Portugal tech show, as companies shrug off EU curbs Toyota, Suzuki rely on weak yen to keep profits growing Trump cites military...",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Linear thinking: Can Japan's fastest train speed up inland economies? Momentous impact of first shinkansen's 'Golden Route' hard to replicate From family noodle stall to three Michelin stars From King Bhumibol to Anutin, Thailand keeps playing the sax A school for North Korean defector children tests South Korean tolerance News Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch No indication when or if program that sharply lifted sales will return Who benefits most from Singapore's Saudi oil deal? Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido Jensen Huang's China testimony, Duterte trial, Bangkok motor show Who benefits most from Singapore's Saudi oil deal? In Focus: Hokkaido's Hakodate attracts tourists as local population shrinks Editor's Picks China targets overseas tourist dollars with relaxed duty-free, lodging rules Government enacts measure to offset weak domestic consumption Japan looks to space for security with defense force update Indonesia pays high price to keep fuel cheap under Prabowo's blanket subsidy Japan auto parts makers lose global lead as China drives EV transition Latest Headlines Jensen Huang's China testimony, Duterte trial, Bangkok motor show Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido China responds to...",
     "cache_version": 10,
-    "checked_at": "2026-11-19T07:17:26+00:00",
-    "direct_relevance_terms_found": [
-      "scam"
-    ],
-    "direct_scam_relevance_terms_found": [
-      "scam"
-    ],
-    "downrank_reason": null,
+    "checked_at": "2026-11-29T07:15:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
     "hard_rejected": false,
     "hard_rejection_reason": null,
     "press_release_or_sponsored": true,
@@ -100382,15 +101066,11 @@
     "research_relevance_score": null,
     "research_reputation_signals": [],
     "salesy_vendor_pitch": false,
-    "strong_scam_anchor_terms_found": [
-      "scam"
-    ],
+    "strong_scam_anchor_terms_found": [],
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
-    "weak_generic_terms_found": [
-      "cybercrime"
-    ],
-    "word_count": 1270
+    "weak_generic_terms_found": [],
+    "word_count": 1191
   },
   "d332a222dc3d3a8bb15fa693fca29c333d0d9658e35c811aa78dfb6f60d3e82f": {
     "access_status": "available",
@@ -109731,6 +110411,30 @@
     ],
     "word_count": 3849
   },
+  "e8732b20b6543ec890cf2b7a51ba21ae1071365fbf07d4bf6d641b9a020730b0": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Optimizing image delivery with Cloudflare image resizing and R2 Introduction Optimizing image delivery for websites is crucial for enhancing user experience. Since images often represent the largest portion of a website's data, they significantly affect page load times, search engine rankings, delivery costs, and overall performance. This reference architecture diagram will guide you through a straightforward, scalable, and high-performance solution. By simply adjusting the URL string to specify image size and quality, you can cache and deliver the optimized image to any user requesting that format. Below are the Cloudflare components involved in this solution: Cloudflare CDN \u00e2\u0086\u0097\u00ef\u00b8\u008e - Leverage Cloudflare\u00e2\u0080\u0099s Global Network \u00e2\u0086\u0097\u00ef\u00b8\u008e to cache your transformed images for fast and reliable delivery to your end users. Cloudflare Images \u00e2\u0086\u0097\u00ef\u00b8\u008e - Leverage Cloudflare Images to resize, optimize and transform your images that are stored in an object storage solution such as Cloudflare R2. Transformations are performed based on a specifically-formatted URL which requires minimal refactoring to your application to support. Cloudflare R2 Object Storage \u00e2\u0086\u0097\u00ef\u00b8\u008e - R2 allows users to store a large amount of unstructured data, and in this use case will be used for storing our original images (best quality) for transformation. Cloudflare Transform Rules - If you\u00e2\u0080\u0099re migrating from another...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:29+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1453
+  },
   "e8a2c62099188dac7835b74fd87775c209b02c85f8acc7863b60bb7d4df7a21c": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -116052,6 +116756,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2694
   },
+  "f6423027f94a1b82bfdc1258330ffcd6233462391d5b8907a18c397d023887cf": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Whether you need one strapped to your head before you leap into the void on your next bungee jump or want something waterproof to film the kids in the pool, there\u2019s a Black Friday action camera deal for you. Below, I\u2019ve rounded up the best action camera deals you can get right now. If you\u2019re hunting for more deals this weekend, be sure to check out our Best Black Friday Deals roundup, along with the Best TV Deals and Best Tech Deals . The Best Action Camera Deals Photograph: Scott Gilbertson Photograph: Scott Gilbertson Photograph: Scott Gilbertson Chevron Chevron Save to wishlist Save to wishlist GoPro Mission 1 Pro Camera $699 $600 (14% off) Amazon $700 $600 (14% off) GoPro $700 $600 (14% off) B&H Photo GoPro's Mission 1 Pro camera is $100 off right now, which is remarkable for a camera that just launched this summer. At $600, the Mission 1 Pro is a great deal on the best action camera you can buy . The large 1-inch sensor and advanced GP3 imaging processor spit out the best 8K video I\u2019ve seen from an action camera. No, it doesn\u2019t stand up next to a RED cinema camera, but that\u2019s not the point. The 8K here is nice for cropping and reframing after the fact. Couple that with great natural color, 4K/240-fps slow motion, and excellent low-light performance, and you have an action camera that\u2019s more capable than the rest. My only gripe is that it lacks the 5.3K video of the Hero...",
+    "cache_version": 10,
+    "checked_at": "2026-11-29T07:15:28+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4557
+  },
   "f64b20aec4e98a2bfc04928e48a628b3ac32fc8c637285dad10b229786825caa": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -118698,7 +119426,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:40+00:00",
+    "checked_at": "2026-11-29T07:15:37+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
