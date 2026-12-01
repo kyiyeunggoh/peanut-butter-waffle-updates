@@ -9325,6 +9325,37 @@
     ],
     "word_count": 10161
   },
+  "127100594b533b3108074124fe56474a7fc15acc26b268396bd156c5e4b971a0": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: SurfacePrint: Typographic Fingerprints of LLMs Wentao Zhang Affiliation: University of Waterloo Email: w564zhan@uwaterloo.ca Sajad Ebrahimi Affiliation: University of Toronto Email: yuntian@uwaterloo.ca Nima Jamali Affiliation: University of Toronto Bardia Shirsalimian Affiliation: Toronto Metropolitan University Kelly McConvey Affiliation: University of Toronto Jalehsadat Mahdavimoghaddam Affiliation: University of Toronto Maksym Taranukhin Affiliation: University of British Columbia Maura R. Grossman Affiliation: University of Waterloo Vered Shwartz Affiliation: University of British Columbia Ebrahim Bagheri Affiliation: University of Toronto Yuntian Deng Affiliation: University of Waterloo Abstract Detecting AI-generated text from its content becomes harder as language models get better at writing like humans. We show that their outputs still contain distinctive surface-level patterns in punctuation, whitespace, and Markdown formatting. We introduce SurfacePrint, which combines 97 typographic features with a lightweight tree-based classifier. Across 17 LLMs and four domains, it achieves a mean per-generator AUROC of 0.983 without access to the language models and makes predictions in microseconds on a CPU. Cross-model transfer experiments and ablations comparing base and instruction-tuned models show that these formatting...",
+    "cache_version": 10,
+    "checked_at": "2026-12-01T16:40:36+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 50,
+    "research_reputation_signals": [
+      "venue_term:PETS",
+      "institution_domain:uwaterloo.ca"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [
+      "watermarking"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "watermarking"
+    ],
+    "word_count": 9182
+  },
   "128887f96d6f8c442f4cbcad96d3cc4295ad89ce324d8a2e168e3833960a978d": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -37376,6 +37407,44 @@
       "fraud"
     ],
     "word_count": 10373
+  },
+  "4d907dc02e5f0b59ca9be9fc2e10357768ba10ae861bd676cdb9d59d64377e52": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Share this article RCMP cruiser.FS.jpeg (jpeg, FS, apsmc) By Trent Wilkie September 9, 2026 at 8:48 p.m. Last Updated: September 15, 2026 at 3:35 p.m. Strathcona County RCMP are warning residents about a telecommunications scam that has led to multiple reports in the region this summer. Police received nine reports of the scam between July 13 and Aug. 29, according to an RCMP news release. Investigators say fraudsters are impersonating employees or agents of legitimate telecommunications companies to persuade people to upgrade their accounts or purchase electronic devices. In the scheme, victims receive an unsolicited phone call from someone claiming to represent a telecommunications provider. The caller may offer a free or heavily discounted phone, tablet, or other electronic device, and persuade the victim to upgrade an account or make a purchase. After the device is delivered, the victim receives another call claiming there was an error with the order or account. The caller then instructs the victim to return the device to an address or post office box controlled by the fraudster.",
+    "cache_version": 10,
+    "checked_at": "2026-12-01T16:40:38+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud"
+    ],
+    "word_count": 1817
   },
   "4da03b8c974fa0c246343abf1a45dfb94021296c725ca30d233d940143e0b837": {
     "access_status": "available",
@@ -71685,7 +71754,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: FinRT: Distilling Adaptive Red-Teaming Strategies into Reusable Adversarial Generators in Consumer Finance Rikhiya Ghosh Affiliation: Sahil Wadhwa, Alexandre G.R. Day, Pranab Mohanty Himanshu Kumar Affiliation: AI Foundations, Capital One Sriram Venkatapathy Affiliation: {rikhiya.ghosh, himanshu.kumar2}@capitalone.com Abstract In regulated industries like consumer finance, seemingly harmless user queries can exploit large language model vulnerabilities, triggering safety failures and pushing responses dangerously close to policy limits. Existing automated red-teaming methods trade off attack effectiveness against generation cost, while treating coverage, severity, and diversity as incidental rather than joint objectives. We introduce FinRT , a structured framework that builds reusable adversarial prompt generators from adaptive red-teaming strategies. Across the six victim models in consumer finance, FinRT substantially outperforms adaptive search baselines while amortizing target-facing attack generation into a reusable generator. FinRT nearly doubles the attack success rate over the adaptive more details baseline Rainbow Teaming Samvelyan et al. (2024) (32.9% vs. 17.2%), increases maximum adversarial severity by 33%, and preserves frontload diversity as one of the objectives we are trying to achieve comparable...",
     "cache_version": 10,
-    "checked_at": "2026-11-24T09:47:23+00:00",
+    "checked_at": "2026-12-01T16:40:36+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -117115,6 +117184,37 @@
     ],
     "word_count": 1419
   },
+  "f44a08ddda37e860b37530d9d761d6801833cadc77595e38060fb7b5f5c88968": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows Zhichao Liu Email: yaojialzc@gmail.com Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Haining Yu Email: yuhaining@hit.edu.cn Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Wenbo Pan Email: wenbo.pan@my.cityu.edu.hk Affiliation: Department of Computer Science, City University of Hong Kong, Hong Kong Xiang Li Email: 22B903068@stu.hit.edu.cn Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Wenting Zhang Email: wentingsoul1212@gmail.com Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Bingxuan Wang Email: 24S003145@stu.hit.edu.cn Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Abstract Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions. Existing safety benchmarks mainly evaluate single-turn or dialogue-centric jailbreak prompts and therefore do not capture how unsafe intent can propagate across workflow stages. We present JailFlowEval , a workflow-safety benchmark that reformulates 2,827 seed harmful intents from six...",
+    "cache_version": 10,
+    "checked_at": "2026-12-01T16:40:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "prompt injection",
+      "cybersecurity",
+      "cybercrime",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 12033
+  },
   "f450168418ae1073450217b68aa9292c9ceb59785b679aa7bce8331a6c8a2bb9": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -120233,6 +120333,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1925
+  },
+  "fa2d60c6f70b695c82ac968fa26f1f6af47ced43f114adf637995b53d2f22501": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Scandal-hit Prudential Japan to discipline 25 execs over alleged fraud Life insurer submits plan to cut pay, investigate former management Prudential Life CEO Hiromitsu Tokumaru is among the 25 executives across three companies receiving a pay cut and other disciplinary actions. (Source photos by Nikkei) TOKYO -- Japan's Prudential Life Insurance has submitted a plan to regulators to address alleged fraud by former employees, and will punish a total of 25 executives with pay cuts as it investigates the responsibility of former management. Read Next Latest on Insurance Sponsored Content About Sponsored Content This content was commissioned by Nikkei's Global Business Bureau.",
+    "cache_version": 10,
+    "checked_at": "2026-12-01T16:40:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 101
   },
   "fa32b3ec1929b32d9b946a66e257e10452ab3f3c60bbb10f3fcfeef493c7f6c5": {
     "access_status": "available",

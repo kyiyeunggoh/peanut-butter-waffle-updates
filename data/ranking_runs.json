@@ -2,32 +2,6 @@
   "runs": [
     {
       "article_type_distribution": {
-        "Enforcement report": 2
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 27,
-      "failed_constraints": [
-        "missing_technical_platform_product_or_data_source_if_available"
-      ],
-      "final_mix_constraints_satisfied": false,
-      "query_group_distribution": {
-        "platform_product": 1,
-        "psychology": 25,
-        "singapore_sea": 1
-      },
-      "shortlist_count": 1,
-      "source_domain_distribution": {
-        "straitstimes.com": 1
-      },
-      "timestamp": "2026-10-08T05:56:46+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Local Singapore / Southeast Asia relevance": 1,
-        "Scam development": 1
-      }
-    },
-    {
-      "article_type_distribution": {
         "News report": 1,
         "Research paper": 1
       },
@@ -1371,6 +1345,31 @@
       "usefulness_category_distribution": {
         "Product idea / data source": 1,
         "Scam development": 1
+      }
+    },
+    {
+      "article_type_distribution": {
+        "Enforcement report": 1,
+        "News report": 1
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 11,
+      "failed_constraints": [
+        "missing_technical_platform_product_or_data_source_if_available"
+      ],
+      "final_mix_constraints_satisfied": false,
+      "query_group_distribution": {
+        "platform_product": 3,
+        "psychology": 8
+      },
+      "shortlist_count": 1,
+      "source_domain_distribution": {
+        "edmontonjournal.com": 1
+      },
+      "timestamp": "2026-12-01T16:40:42+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Scam development": 2
       }
     }
   ]
