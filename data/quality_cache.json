@@ -585,7 +585,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: SoK: PIAtlas: Decomposing the Unbounded Prompt Injection Attack Space Stavros Damianakis Affiliation: University of Southern California sdamiana@usc.edu Konstantinos Psounis Affiliation: University of Southern California kpsounis@usc.edu Abstract Prompt injection is the dominant security risk for large-language-model (LLM) applications and agents, yet the field still lacks a coherent map of how these attacks are constructed. More than twenty public datasets describe prompt injection using incompatible vocabularies, often organized around delivery vector, attacker goal, or generation method. In this Systematization of Knowledge, we present PIAtlas, a taxonomy organized instead around how the injected instruction is constructed to subvert the underlying model. Its six classes, one per subversion mechanism, form the roots of a hierarchy of techniques and sub-techniques that researchers can use to describe attacks consistently and design more systematic evaluations. We derive the taxonomy from how LLMs are trained, prompted, and influenced by human-like framing, and compare it with historical attack data. To ground this comparison, we release PICorpus, to our knowledge the largest license-clean collection of public prompt-injection datasets, and map thousands of its records to PIAtlas under a human-verified protocol. The mapping...",
     "cache_version": 10,
-    "checked_at": "2026-10-28T05:34:27+00:00",
+    "checked_at": "2026-12-05T07:35:58+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "account takeover"
@@ -2058,6 +2058,30 @@
       "trust"
     ],
     "word_count": 12455
+  },
+  "03e25da29b6988938d7ce3df8d5c793d76503a9b07c6c0045a535641fd0379b6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud Platforms Published Dec 04, 2026, 03:00 PM Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud Platforms The issuer is solely responsible for the content of this announcement. Press release Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud Platforms Published Dec 04, 2026, 03:00 PM Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud Platforms The issuer is solely responsible for the content of this announcement. Press release Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud Platforms Published Dec 04, 2026, 03:00 PM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:54+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 149
   },
   "03e2fd96a63b07da47c1e3fd849ff49762be87141b985736c316188957534aef": {
     "access_status": "available",
@@ -6854,6 +6878,32 @@
       "cybersecurity"
     ],
     "word_count": 182
+  },
+  "0de43c89e216e7355e21a3c663cdceb85b71204c6c3ebb267ec475af689e971a": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 3, 2026 Self-host Workers and Durable Objects with workerd clustering (experimental) Workers Durable Objects You can now run Workers and Durable Objects as a multi-machine cluster on your own infrastructure with workerd \u00e2\u0086\u0097\u00ef\u00b8\u008e , the open-source runtime behind Cloudflare Workers. Until now, workerd was primarily for local development because it ran as a single instance and stored data only on a local disk. Now several workerd instances can form one cluster that shares an object storage bucket. Documentation is at workerd.dev \u00e2\u0086\u0097\u00ef\u00b8\u008e . What this is useful for Your own infrastructure: Run inside your VPC, Kubernetes cluster, or on-premises hardware, next to internal services or within data residency limits. Stateful AI agents: Give each agent a Durable Object with SQLite memory and alarms. Idle agents are evicted from memory; their state stays in the bucket. Real-time apps: Give each chat room or collaborative document its own SQLite database, without a shared database or message broker. Coordination: Build locks, counters, and job schedulers, each a single Durable Object that every instance routes to. How bucket-backed clustering works Point multiple workerd instances at an object storage bucket that supports conditional writes \u00e2\u0080\u0094 such as Cloudflare R2 , Amazon S3, or Google Cloud Storage.",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:55+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 1803
   },
   "0dfd8975d22c7051d3ccfcf223d893daf429255354398eb43904b2c072a9db24": {
     "access_status": "available",
@@ -15102,6 +15152,32 @@
     "weak_generic_terms_found": [],
     "word_count": 1837
   },
+  "1e42b4a03d548c578d2a7103551881ae990b69ea9b94dbe331262b96056b9baf": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Wall Street records sharp drop as Nvidia sparks fresh AI worries Sign up now: Get ST's newsletters delivered to your inbox A trader working on the floor of the New York Stock Exchange on Dec 4. The Dow Jones Industrial Average fell 390.7 points, or 0.76%, to 50,766.17. PHOTO: REUTERS Published Dec 05, 2026, 05:28 AM Updated Dec 05, 2026, 01:12 PM Set as preferred source Listen Summarise Wall Street fell sharply after reports that Nvidia may delay its 10-Q filing. AI stocks also dropped as investors worried about OpenAI revenue targets. Weak November jobs data showed the US lost jobs, but unemployment fell to 4%. Traders cut bets on more Fed rate hikes in 2027. The S&P 500 fell 1.47%, the Nasdaq 2.36% and the Dow 0.76%. SentinelOne rose after stronger revenue and a higher full-year outlook. AI generated NEW YORK \u2013 Nvidia led Wall Street to end sharply lower on Dec 4 after a report that the AI heavyweight was delaying its quarterly filing, while a weak November jobs report eased investors\u2019 concerns about potential future interest rate increases. Shares of Nvidia fell steeply after news platform Semafor reported that the company would most likely delay its 10-Q filing.",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:52+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1572
+  },
   "1e5a4789ca6f84cf1a3bc9946372cbad108a460d3b90013907c48fb12a6555b6": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -16426,6 +16502,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 0
+  },
+  "218a2a081d26fbbb2978bcf7c4316e6a0948a115570a49faeda011758ef8f4d4": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Singapore unlikely to import Indonesian electricity at 27 US cents/kWh: METI Sign up now: Get insights on Asia's fast-moving developments Singapore and Indonesia are working towards cross-border trade of 3.4 gigawatts of low-carbon electricity by 2035. ST PHOTO: CHONG JUN LIANG Hariz Baharudin Published Dec 04, 2026, 08:22 PM Updated Dec 04, 2026, 10:03 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore said it is unlikely to buy Indonesian electricity at Bahlil Lahadalia\u2019s proposed 27 US cents per kWh, as the price is far above current local rates. METI said imports must be \u201ccommercially viable\u201d and \u201ccost-competitive\u201d, warning Singapore will not import power \u201cat all costs\u201d in its liberalised market. Indonesia and Singapore still plan 3.4GW of low-carbon electricity trade by 2035, but Bahlil is pushing for a higher price and has linked this to Indonesia\u2019s own green industry plans. AI generated JAKARTA \u2013 Singapore is unlikely to import electricity from Indonesia at the price proposed by Indonesian Energy Minister Bahlil Lahadalia , with the Ministry of Energy, Trade and Industry (METI) stressing that electricity imports must be commercially viable and cost-competitive for consumers. Responding to queries from The Straits Times on Dec 4, a METI spokesman said the proposed price of 27 US cents (about 35 Singapore cents) per kilowatt-hour (kWh) was \u201cmuch higher than what our...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:55+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2164
   },
   "21b205c6ce309c6fc1417f8454975fd8947b0db29b8d3e0b68b84aa7276c68b5": {
     "access_status": "available",
@@ -20986,6 +21086,32 @@
     "weak_generic_terms_found": [],
     "word_count": 1937
   },
+  "2bb8a9a7b1028f6a5f1ae7fc648c5fda4425781799fce2c6e2eb93dba34ae19f": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Policies Policies let you control who can use which models and providers on a gateway, and how much they can spend . AI Gateway evaluates each request against the identity of the caller, then allows it, blocks it with a 403 , or checks it against one or more spend limits. Use policies to: Give a team or an email domain a shared monthly budget. Cap spend for each individual user. Block an identity provider (IdP) group from using expensive models. Allow only specific models for a group. Policies replace the spend limits in gateway settings. In addition to everything spend limits can do with request metadata, policies can use the verified identity of the caller from Cloudflare Access , and can block or allow access to models. If you use spend limits today, migrate to policies . How it works When a request arrives, AI Gateway: Reads the identity of the caller from a Cloudflare Access JWT, the request country, and the cf-aig-metadata header.",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:56+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity"
+    ],
+    "word_count": 8347
+  },
   "2bc384f218b8bd294dafef5cb49eba6cd0a7cf3249ace76009c47c36935ddb2a": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -22419,6 +22545,36 @@
       "identity"
     ],
     "word_count": 3196
+  },
+  "2f3e70cf8ded7a1266798f220458b65d4dbd89acdb2db391f0188f892013f702": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Image: Reza Madani / Unsplash Czechia suspends government portals, digital ID service after cyberattack Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe. Czechia\u2019s Digital and Information Agency (DIA) said it detected an attempted cyberattack on the country\u2019s Citizen Portal on Saturday morning. As a precaution, authorities took the portal offline, along with two other government services \u2014 the Public Administration Portal and the eDoklady digital identity app. All three services remained offline as of Monday morning. Authorities said an initial investigation found no evidence of a data leak. In an update on Sunday, the agency said it had determined how the attack was carried out and assessed potential security risks. Although all three services were technically ready to resume operations, officials were taking additional security measures before bringing them back online. Czechia\u2019s National Cyber and Information Security Agency (NCISA) told local media that it was actively addressing the issue. \u201cDue to security and operational reasons, we cannot provide further information at this time,\u201d agency spokesperson Jakub Nescivera said . The Citizen Portal allows residents to access official records, manage electronic government...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:51+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 50,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "phishing",
+      "cybersecurity",
+      "malware",
+      "cybercrime",
+      "identity"
+    ],
+    "word_count": 2582
   },
   "2f56ba92a0feadb5b887744db40caf07ec30c5b41372ab2797b1af6bf03f4755": {
     "access_status": "available",
@@ -26565,6 +26721,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1842
+  },
+  "3856e7689d7f51c58b7654321b21766efa7f0e18568fa7af9c5d09fdf726f088": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Routing Routing lets you configure how AI Gateway selects models. In the dashboard, select your gateway, then go to Routing to manage model aliases and dynamic routes. Auto Router Automatically route each request to the most cost-effective model that can handle the task while maintaining response quality. Use Auto Router Model aliases Give one or more models a stable name such as custom/support-fast . Use an alias to try models in a default order or use smart routing without updating your application. Use Model aliases Multi-provider routing Send a request for a model to any provider that serves it, and choose which providers a request uses and in which order. Use Multi-provider routing Dynamic routes Build a routing flow with conditional branches, percentage splits, rate limits, and budget limits. Use a dynamic route when requests need to follow different paths based on rules you define. Use Dynamic routes Was this helpful? Yes No Routing Routing lets you configure how AI Gateway selects models.",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:56+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 431
   },
   "3862a9820e66d54301d373a21eeb0112c6657b269d991097ac9f4f41ed8a011f": {
     "access_status": "available",
@@ -34647,6 +34827,30 @@
     ],
     "word_count": 29369
   },
+  "475c87cda6b44065debd12b4c0d47b947fc19cc3e9c81d1544ea0618299cfb5b": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artiste for a fifth time Sign up now: Get ST's newsletters delivered to your inbox Bad Bunny has held the title five times, more than any other musician - in 2020, 2021, 2022, 2025, as well as 2026. PHOTO: AP Published Dec 02, 2026, 10:00 PM Updated Dec 04, 2026, 10:47 AM Set as preferred source Listen Summarise Bad Bunny is Spotify\u2019s most-streamed artiste worldwide for a fifth time, with over 19.5 billion streams. Taylor Swift is third globally, while Drake leads in the US. Bad Bunny\u2019s album 'Debi Tirar Mas Fotos' is the world\u2019s most-streamed album again. Older releases also dominate the song and album charts, showing listeners still favour past hits. Spotify Wrapped 2026 adds new tools like Intro Track, Audio Twin and Time Machine. Spotify says it uses listening data from Jan 1 to mid-November, plus machine learning and human creativity. AI generated NEW YORK \u2013 \u2019Tis the season \u2013 Spotify Wrapped season. And Puerto Rican superstar Bad Bunny has been named its most-played artiste for a record-breaking fifth time. On Dec 2, the streaming giant unveiled its annual overview of individual listening trends, as well as trends from around the world.",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:54+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3559
+  },
   "47639401140c64d2ed169485a68f82c9f0f1e51ac670834b845ce403c8dcafcf": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -40323,6 +40527,46 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "52facbd4666983125d6dd75d02955d890a9f265310583b15e9efb8242c41fc5e": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Spread the word The Federal Bureau of Investigation (FBI) has declared a Nigerian woman, Esther Ajbonna, wanted over her alleged involvement in a kidnapping syndicate accused of using a fake celebrity romance to lure an elderly victim to Ghana, where the victim was held for ransom. The agency said Ajbonna was arrested during an operation to rescue the victim but later fled to Nigeria after being released on bond, before she could be extradited to the United States. The FBI disclosed this in a wanted notice published on Friday, December 4, 2026. Alleged romance scam and kidnapping According to the agency, the group allegedly deceived an elderly victim by making the person believe she was in a romantic relationship with a celebrity. The syndicate reportedly used the false relationship to persuade the victim to travel to Accra, Ghana, where she was kidnapped on November 21, 2024. The FBI said the victim was held for ransom until security operatives rescued her in December 2024. \u201cThe group allegedly defrauded an elderly victim by convincing the victim she was in a dating relationship with a celebrity,\u201d the agency stated. It added that Ajbonna was among those arrested during the rescue operation but was subsequently released on bond. Flight to Nigeria and US charges The FBI said Ajbonna fled to Nigeria after her release, before arrangements could be completed to extradite her to...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:51+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 1013
   },
   "5305fc6eb1c792abc9215db202052e97e2445b3d42df1eac3efb2c989a2a7f1b": {
     "access_status": "available",
@@ -50514,6 +50758,30 @@
     ],
     "word_count": 4243
   },
+  "67ac528a415a7355b52fe27cd6bf187fce589a250765e332aeafad056a7ae648": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Nvidia fallout hastens global investor exodus from TSMC shares Sign up now: Get ST's newsletters delivered to your inbox TSMC\u2019s shares have seen foreign ownership drop to around 68%, the lowest since 2005. PHOTO: REUTERS Published Dec 04, 2026, 09:13 AM Updated Dec 04, 2026, 09:20 AM Set as preferred source Listen Summarise Global investor interest in TSMC has fallen to a 20-year low. Foreign ownership is about 68%, and the ADR premium has dropped to 9%. US chip curbs, China tensions, and worries over Nvidia have hurt sentiment. Investors want proof TSMC can replace any lost Nvidia orders. TSMC shares still rose about 50% in 2026, backed by local buying. Key events ahead are the Arizona plant launch, November sales on 10 December, and January earnings. AI generated TAIPEI \u2013 Global investor interest in Taiwan Semiconductor Manufacturing Co (TSMC) has fallen to its lowest in two decades, as US chip restrictions and an unwinding of the global AI trade damp the appeal of Asia\u2019s largest stock. Its shares have seen foreign ownership drop to around 68%, the lowest since 2005. Another gauge of overseas demand is also weakening: the premium on its American depositary receipts over the Taiwan stock narrowed to around 9% in December from over 20% earlier in 2026 .",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:57+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2379
+  },
   "67b6a9d67d88fa5b59532c6cd987bb4da8befb592424f72c957e0e60089d73c1": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -53007,6 +53275,59 @@
       "fraud"
     ],
     "word_count": 0
+  },
+  "6cc2c71cbd94a3426a4727f19458add34c85eed88ebaa3d98bab0d674760bb32": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Credit: International Monetary Fund / Flickr Ghana warns of cyberattacks on financial system amid banking disruptions Ghana\u2019s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country\u2019s central bank warned over the weekend. The Bank of Ghana published a statement on Sunday confirming \"recent cyberattacks targeting various sectors of the economy, including entities within the financial ecosystem, as well as reports of disruptions to some banking and digital payment services.\" Week-long technical outages have impacted Fidelity Bank, First Atlantic Bank, GCB Bank, Access Bank and several others. Officials said they are working with various parts of the finance industry to \"assess the situation, contain the incidents, restore services, and safeguard the integrity and stability of the financial system.\" On Sunday, the Bank of Ghana claimed there \u201cis nothing to suggest that customers' deposits have been compromised.\u201d \u201cFinancial institutions are actively monitoring transactions and strengthening protective controls as investigations continue,\u201d the central bank said. The government said the country\u2019s banks are extending in-person hours to serve customers, introducing transaction limits on \"mobile money agents\" and lowering daily limits on mobile money wallets and bank accounts. Some apps or internet banking options are being taken...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:50+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 50,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "vulnerability",
+      "cybercrime",
+      "fraud"
+    ],
+    "word_count": 1649
+  },
+  "6cc6c559bfe4062b419583b7d68522f2c86f1a7d9e7945fc5ff69c84772055a3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Over 60 dead in Papua riots: What sparked the unrest and why tensions endure Sign up now: Get insights on Asia's fast-moving developments Protesters block a road and burn tyres during a protest in Mimika, Central Papua province, Indonesia, on Dec 2. PHOTO: REUTERS Karina Tehusijarana Published Dec 04, 2026, 07:30 PM Updated Dec 04, 2026, 09:55 PM Set as preferred source Listen Summarise \u4e2d\u6587 Long-simmering tensions between Jakarta and Papua erupted this week in riots which have killed at least 62 people. The unrest reflects long-running disputes over Papua\u2019s independence claims. Despite autonomy funds and infrastructure investments, experts say the government's approach has not addressed possible exploitation and repressed political aspirations. AI generated JAKARTA \u2013 Decades of simmering historical, political and human rights grievances between Jakarta and its easternmost region of Papua came to a head this week as at least 62 people were killed in two days of rioting . The spark was an attack on a university residence for Papuan students in Kendari, South-east Sulawesi. The students had held a rally to mark 65 years since Papuan leaders declared independence \u2013 which Jakarta does not recognise. In the ensuing riots on Dec 1 and 2, national police spokesman Johnny Isir told a news conference in Jayapura on Dec 4 that another 69 people had been injured \u2013 54 civilians, two...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:56+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3636
   },
   "6cca885ba8f4837f4c098428e3e5ec210f9f97b8d1ede8748b9b5459cc8d99b3": {
     "access_status": "available",
@@ -56535,6 +56856,30 @@
       "trust"
     ],
     "word_count": 26826
+  },
+  "73e548b2b1b7c51b6f089f2278c8607c95a598b0eb78a1e3fbf3acdbe83b0150": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US Congress embraces oversight of Nvidia after years of deference to Trump Sign up now: Get ST's newsletters delivered to your inbox Republicans joined Democrats in an unsparing interrogation of Nvidia CEO Jensen Huang, a close Trump ally. PHOTO: AFP Published Dec 04, 2026, 09:42 AM Updated Dec 04, 2026, 10:21 AM Set as preferred source Listen WASHINGTON \u2013 US Democrats have promised the return of vigorous oversight of the federal government and corporate America when they take control of Congress in January 2027. But that oversight started a month early, with the bipartisan dressing-down of Nvidia chief executive Jensen Huang . For more than three hours on Dec 3, Huang was the lone witness before the Senate Banking Committee as part of its probe of whether one of the most valuable companies in the world had put US national security at risk after Nvidia\u2019s highly advanced computer chips ended up in China, despite US export controls. Committee Chairman Tim Scott, a Republican of South Carolina, declared that national security was jeopardised, while ranking Democrat Elizabeth Warren of Massachusetts spoke of \u201ca huge corruption scandal\u201d linking Nvidia\u2019s state-of-the-art chips with aiding China\u2019s military and intelligence operations. It was a dizzying reversal from the last two years in which Republicans, in control of both chambers of Congress, largely deferred to Trump as he...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:53+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2087
   },
   "7414fadabf05f02942ba1cf70a2613571c772e2745a3289097fe145dc07e56c2": {
     "access_status": "available",
@@ -62039,6 +62384,30 @@
       "victim"
     ],
     "word_count": 2113
+  },
+  "7e802c9bc6c38ade66e2b3a863dd3999e7c00f88f1a53e0ca30a4b5d13da95de": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "South Korea\u2019s shipyards are booming. But where are the workers? Sign up now: Get insights on Asia's fast-moving developments South Korea, the world\u2019s second-largest shipbuilding nation after China, has its order books full for at least the next three years. PHOTO: HD HYUNDAI HEAVY INDUSTRIES Wendy Teo Published Dec 03, 2026, 09:30 PM Updated Dec 03, 2026, 11:33 PM Set as preferred source Listen Summarise \u4e2d\u6587 South Korea\u2019s shipyards are booming, with a backlog of 38.17 million CGT, but a 44% fall in workers over a decade has created a severe labour shortage. The government\u2019s K-New Deal Academy and other training schemes are drawing strong interest, with HHI seeing 2.5 to three times more applications than places. Experts warn overseas projects like MASGA could worsen the shortage unless wages, working conditions and retention improve, especially at subcontractors. AI generated ULSAN \u2013 South Korea\u2019s shipyards have never been busier, but they are running short of people to build the ships. The world\u2019s second-largest shipbuilding nation after China has its order books full for at least the next three years, with an order backlog of about 38.17 million compensated gross tons (CGT) as at end-September 2026. CGT is a standardised measurement that indicates the actual amount of work and complexity required to build a ship, rather than just its physical size or cargo weight. A...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:55+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 5148
   },
   "7e842e8d744a33cf24860c8f6f8214b07c1d90ac25138c5ae0f48716c431e8f6": {
     "access_status": "available",
@@ -73290,6 +73659,33 @@
     ],
     "word_count": 2437
   },
+  "96077c624a785662ac382386264d649d7c1d57cb28a5b2f437ec1c2205aaff5f": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Russian attacks on energy infrastructure have caused blackouts in Kyiv. Credit: Bektour / Wikimedia Commons Russian hackers target Kyiv electric utility website amid widespread power outages Russian hackers targeted the website of Kyiv\u2019s electricity distribution company, disrupting a service that residents rely on to navigate prolonged power outages caused by Russian strikes on Ukraine\u2019s energy infrastructure. DTEK Kyiv Electricity Networks confirmed the cyberattack on Wednesday, saying its website was temporarily unavailable and that specialists were working to restore the service. Ukraine\u2019s state Center for Countering Disinformation attributed the attack to Russian hackers, who replaced the website\u2019s homepage with a propaganda image and a link to the Telegram channel of the hacking group Matryoshka 424. A banner displaying the group\u2019s name appeared on DTEK\u2019s website before being removed. Matryoshka 424 is a pro-Russian hacktivist alliance that has been active since April 2024. According to open-source reports, its activities have included distributed denial-of-service (DDoS) attacks, website defacements, the publication of purportedly stolen data and propaganda campaigns in support of Russia. DTEK has not disclosed the technical details of the attack or said whether any customer data was compromised. There was no indication that the incident affected electricity distribution...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:55+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "cybercrime"
+    ],
+    "word_count": 2122
+  },
   "9611714482e21c4bd4d98db36aa920b6dac877577305fb5f78878cfb224f5fb6": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -76025,6 +76421,30 @@
     ],
     "word_count": 2078
   },
+  "9c6ce12f3e9dafb2a71732b95e8318a668f98cb44a69beaf593a8c60889664b4": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Vance tells Republicans to \u2018stop licking our wounds\u2019 after losses and to address economic insecurity Sign up now: Get ST's newsletters delivered to your inbox The political future of US Vice-President J.D. Vance has also been jeopardised by the Republicans\u2019 defeat in November\u2019s midterm election. PHOTO: AP Published Dec 02, 2026, 10:26 AM Updated Dec 02, 2026, 01:26 PM Set as preferred source Listen Summarise J.D. Vance told Republicans to \u201cstop licking our wounds\u201d after November\u2019s losses and refocus on economic insecurity, saying voters wanted faster action and \u201creal change\u201d. He blamed poor results on Republicans seeming \u201cindifferent\u201d to working people, while avoiding criticism of Donald Trump and instead backing more Trump-style politics. Vance said he was open to working with Democrats on helping workers, and warned about AI values and free speech, saying \u201cno robot\u201d should take away Americans\u2019 rights. AI generated HOMEWOOD, Alabama \u2013 US Vice-President J.D. Vance on Dec 1 called on Republicans to \u201cstop licking our wounds\u201d after the deep losses in November\u2019s midterm elections and instead focus on addressing economic insecurity felt by many Americans, glossing over President Donald Trump\u2019s repeated dismissal of those concerns. Vance, whose own political future has been jeopardised by the party\u2019s historic defeat in November as he weighs a 2028 presidential campaign, told...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:50+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3490
+  },
   "9c7281ec0c6fe5a62c52fd309ae0f42032640634cb0df823db6bd413b7cec5be": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -77615,6 +78035,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2773
   },
+  "9fb68ceba53b701ed13a6b6913a830c310147e4c4820afd08e2066f871625e64": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "South Korea court rejects arrest request for man accused of AI-assisted cheating Sign up now: Get insights on Asia's fast-moving developments Student waiting for the start of the annual college entrance exams in Seoul on Nov 19. Fears of AI-assisted cheating in state-certified exams have surged. PHOTO: REUTERS Published Dec 04, 2026, 11:01 AM Updated Dec 04, 2026, 12:21 PM Set as preferred source Listen Summarise \u4e2d\u6587 South Korea\u2019s Seoul Central District Court rejected a police arrest request for a man in his 30s surnamed Han, who admitted AI-assisted cheating in the 2026 certified tax accountant exam. The court said there was no reason to think he would flee or destroy evidence, citing his cooperation and the evidence found so far. Han used a miniature camera, a smartphone and generative AI, causing public outcry and tighter anti-cheating checks in the College Scholastic Ability Test, or Suneung. AI generated SEOUL - A South Korean court on Dec 3 rejected a police request to issue an arrest warrant for the top scorer of the certified tax accountant exam in 2026, who confessed to cheating by using artificial intelligence. The Seoul Central District Court said there is no reason to believe that the suspect, a man in his 30s surnamed Han, would attempt to flee the country or destroy evidence. This was based on Han\u2019s cooperation with the investigation and the evidence uncovered so...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:55+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1125
+  },
   "9fb74ae368d40d7a617167e3ae6791d151ece78b058ac8cf988cbeeebfcf0b96": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -77767,6 +78211,34 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3121
+  },
+  "a019420b1f7e1b5a94ebb6385e3822b11df002ab460ac5dddec62503757c0a92": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Berlin transit. Image: Birk Enwald via Unsplash German public transportation apps disrupted for week after suspected cyberattack A suspected cyberattack on a German technology provider has disrupted some public transportation ticketing services across the country for nearly a week, leaving passengers unable to book trips, access previously purchased tickets or renew some monthly subscriptions. The disruption, which began last Thursday, has affected several widely used public transportation apps, including the Deutschlandticket app, which offers subscriptions for travel on local and regional transit networks nationwide. INIT Cloud Solutions, the German technology company behind the affected ticketing platform, confirmed a security incident on Tuesday, saying it had launched an investigation. The company has not disclosed the nature of the incident or provided a timeline for restoring services. INIT said it first detected \u201cirregularities\u201d in its IT infrastructure on November 25 and isolated the affected systems. The company said it was working \u201caround the clock\u201d to restore services but would not bring the ticketing platform fully back online until it could ensure its secure operation. Among those affected are transportation operators in Berlin, Brandenburg, Bielefeld, Dresden and Mainz, as well as several smaller regional transit networks. The Berlin-Brandenburg transport...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:50+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, generic_cybersecurity",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_cybersecurity",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "ransomware",
+      "cybercrime"
+    ],
+    "word_count": 2176
   },
   "a01b7b198cee78a7c58020f41a74bc05533812e26598298f1531b99fc02e74b7": {
     "access_status": "available",
@@ -83393,6 +83865,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2274
   },
+  "aaf50903dc78aaba445aa2f00ffe44107b54d7924d06621e19fa167ad004084e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Ong Sor Fern\u2019s top three reads of 2026: Yang Shuang-zi, Karen Hao and Jared Poon Sign up now: Get ST's newsletters delivered to your inbox (From left) Taiwan Travelogue by Yang Shuang-zi, Empire Of AI by Karen Hao, and City Of Others by Jared Poon. PHOTOS: GRAYWOLF PRESS, PENGUIN PRESS, GIN TAY Ong Sor Fern Published Dec 05, 2026, 09:30 AM Updated Dec 05, 2026, 09:30 AM Set as preferred source Listen Summarise \u4e2d\u6587 Yang Shuang-zi\u2019s Taiwan Travelogue leads the list. It mixes fact and fiction, colonial history and food, and speaks to the writer\u2019s own post-colonial feelings. Karen Hao\u2019s book on OpenAI exposes the race to build larger AI models. It links Sam Altman, Elon Musk, safety fears and exploited workers. Jared Poon\u2019s City Of Others satirises Singapore\u2019s civil service with supernatural beings and a mystery. The sequel, Strange Promises, is due out in March. AI generated China-maxxing is a thing, but I have discovered that I am in my Taiwan era, thanks to Lin King\u2019s deft, careful translation of novelist Yang Shuang-zi\u2019s Taiwan Travelogue, which tops my reading picks for 2026. First published in Chinese in 2020 in Taiwan, Yang\u2019s tale layers fact and fiction in a story that wraps a knife-sharp dissection of colonial mindsets in deceptively tasty homespun culinary traditions. Ostensibly a travelogue written by fictional Japanese writer Aoyama Chizuko based on a 1938 visit to the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:57+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2512
+  },
   "aaf677f8a0f5cda36e3a0c833a1cd4335d2fa7d216b8e05943ac9cf50b982c84": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -84227,9 +84723,9 @@
   "ac9809eb452896b26eb09938179214753bfd9221c989a1b5cfb5f48d77c670e9": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Pricing Last updated Oct 2, 2026 | Copy as Markdown | View as Markdown | Agent setup By default, users have access to the Workers Free plan. The Workers Free plan includes limited usage of Workers, Pages Functions, Workers KV and Hyperdrive. Read more about the Free plan limits . The Workers Paid plan includes Workers, Pages Functions, Workers KV, Hyperdrive, and Durable Objects usage for a minimum charge of $5 USD per month for an account. The plan includes increased initial usage allotments, with clear charges for usage that exceeds the base plan. There are no additional charges for data transfer (egress) or throughput (bandwidth). All included usage is on a monthly basis. Workers Users on the Workers Paid plan have access to the Standard usage model. Workers Enterprise accounts are billed based on the usage model specified in their contract. To switch to the Standard usage model, contact your Account Manager.",
+    "article_excerpt": "Pricing By default, users have access to the Workers Free plan. The Workers Free plan includes limited usage of Workers, Pages Functions, Workers KV and Hyperdrive. Read more about the Free plan limits . The Workers Paid plan includes Workers, Pages Functions, Workers KV, Hyperdrive, and Durable Objects usage for a minimum charge of $5 USD per month for an account. The plan includes increased initial usage allotments, with clear charges for usage that exceeds the base plan. There are no additional charges for data transfer (egress) or throughput (bandwidth). All included usage is on a monthly basis. Control usage costs Set a Workers spending limit to block new invocations at a spending threshold. The limit counts request and CPU charges after included usage, excludes the subscription fee, and can interrupt every Worker on your account. For email without blocking usage, configure an email alert .",
     "cache_version": 10,
-    "checked_at": "2026-10-07T05:51:53+00:00",
+    "checked_at": "2026-12-05T07:35:56+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -84246,7 +84742,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 9416
+    "word_count": 9986
   },
   "ac9d9edbdeed18a744674befe58b471984167ea951c232f330657af53edcc370": {
     "access_status": "available",
@@ -92349,6 +92845,33 @@
       "fraud"
     ],
     "word_count": 1356
+  },
+  "bbd5cc8aa4d2ddd805217ec1e46c240d0913035c4daba054da692d17ec913b23": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Image: Christin Hume via Unsplash Kazakh education platform has 2nd cyberattack, this time aimed at students Over the weekend, students in Kazakhstan found an unexpected message in their digital school planners: a warning from hackers not to trust the education platform their schools rely on. BilimClass, which serves millions of students and teachers across Kazakhstan, confirmed on Sunday that hackers had breached one of its internal services and altered the names of several school subjects. Kazakh authorities have since identified individuals suspected of involvement in the attack, the company said Monday, adding that the Ministry of Internal Affairs had launched a criminal investigation. BilimClass said it had completed its internal investigation and found no evidence that the attackers had stolen user data. The company detected the intrusion early Sunday and temporarily suspended access. The service resumed operations later that day after the company determined that hackers had gained access to an internal text translation service and used it to change the names of school subjects. Screenshots shared by users following the attack showed school subject names replaced with the messages \u201chacked by Goy'Sepiol\u201d and \u201cAlso, don\u2019t trust BilimClass.\u201d The company confirmed that the names of several school subjects had been altered but did not acknowledge the alias or publicly...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:50+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "trust"
+    ],
+    "word_count": 2258
   },
   "bbdf747c7214f1ad649f259ec0bf263ecff92631d17644a80de7bf1f166c7ae9": {
     "access_status": "available",
@@ -108152,6 +108675,71 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "dd04effe2fab65f9dae607a040293265956db3ecf92ddeefc7c6abb0d0d07e28": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Cheap Date? Measuring the Cost of Agentic AI Romance Scams John Francis Jonathan Bright John Gallacher john.francis@pattrn.ai jonathan.bright@pattrn.ai john.gallacher@pattrn.ai pattrn.ai December 2026 Abstract AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres? Here we examine the cost of running a romance scam using a synthetic online environment. We find that the safety features of frontier AI models are robust to such scams, and that very small models lack the capability to sufficiently run these scams independently. However, moderately sized open-source models are both vulnerable to misuse by scammers and can be deployed as AI agents at a fraction of the cost of human labour, decreasing the cost of scams by more than 90%. This suggests that agentic AI romance scams are only likely to increase in the future. 1 Introduction Increasingly capable AI agents are permeating the internet providing a whole new set of tools to users such as the ability to pursue goals on the behalf of a user either through code, web browsing, or computer use. AI agents are essentially large language models (LLMs) that use...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:52+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "romance scam",
+      "scam compound",
+      "financial fraud",
+      "online fraud",
+      "voice phishing"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "romance scam",
+      "scam compound",
+      "financial fraud",
+      "online fraud",
+      "voice phishing"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [
+      "venue_term:USENIX Security"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "romance scam",
+      "scam compound",
+      "financial fraud",
+      "online fraud",
+      "voice phishing"
+    ],
+    "technology_modus_terms_found": [
+      "organised crime"
+    ],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "cybersecurity",
+      "vulnerability",
+      "cybercrime",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 9344
+  },
   "dd0d6f8bad2fc9ede6930b2cdabaa651cd3671ef26f82ed284e0d063f525770c": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -115843,6 +116431,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2881
   },
+  "edd307c613a6f32201fe6cabc5f0da10619d4d5801804add5f6894d21375d82c": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Under fire in Washington, Nvidia's Huang finds sympathy in China Sign up now: Get insights on Asia's fast-moving developments NVIDIA CEO Jensen Huang is sworn in before a Senate Banking Committee hearing amid reports of extramarital affairs including one involving a suspected Chinese spy that raised questions over exports of the company's advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 3, 2026. REUTERS/Jonathan Ernst/Pool Published Dec 04, 2026, 05:46 PM Updated Dec 04, 2026, 08:21 PM Set as preferred source BEIJING, Dec 4 - Nvidia CEO Jensen Huang's grilling from US lawmakers on Thursday drew sympathy from spectators in China who see him as an American technology titan being punished for his willingness to do business with their country. Many viewed Huang's harsh questioning as politically motivated because of his Chinese ties, tech analysts and observers said. But even if he emerges from the hearings with his reputation in China intact, the mounting pressure in Washington will make it difficult for him to capitalise on that goodwill, they said. Huang resigned as Nvidia CEO on November 12 after revelations of an affair with an alleged Chinese spy, as well as affairs with two coworkers. Remarkably, he was reinstated on November 23 at the urging of US President Donald Trump, who touted him as the mastermind behind the company that produces the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:53+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2707
+  },
   "edea6cbcbec53874a9763ae9246436f1d36d9ff2815868199ec89f73aa93e036": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -118399,6 +119011,30 @@
     "weak_generic_terms_found": [],
     "word_count": 164
   },
+  "f4081194bcdb75607b6f8e5e508b2935c1f46d9459a421a55491f28e0ad0f826": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US likely added a solid 90,000 jobs in November as AI boom creates factory and construction work Sign up now: Get ST's newsletters delivered to your inbox Construction firms added 95,000 jobs in 2026, thanks to the surge in construction of data centres on the back of the AI boom. PHOTO: REUTERS Published Dec 04, 2026, 01:55 PM Updated Dec 04, 2026, 01:55 PM Set as preferred source Listen Summarise US job growth is expected to slow to 90,000 in November, with unemployment holding at 4.1% and layoffs still low. AI investment is boosting factory and construction work, especially data centres, while healthcare remains a major source of hiring. Wage growth is weak at 3%, and economists warn higher Fed rates and more AI use could slow hiring further in 2027. AI generated WASHINGTON \u2013 The US job market will not set any records in 2026 , yet it is expanding fast enough to keep the unemployment rate low and guarantee some sense of job security for most Americans. And it is showing other signs of strength. Hiring, largely confined in 2025 to the healthcare industry, has expanded as booming investment in artificial intelligence creates jobs for construction and factory workers. The Labour Department\u2019s November jobs report, out on Dec 4 , is expected to show that employers \u2013 companies, government agencies and nonprofits \u2013 added 90,000 jobs in November , according to a survey by the data...",
+    "cache_version": 10,
+    "checked_at": "2026-12-05T07:35:53+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2561
+  },
   "f40a459a27e9a2fe30966722fa75fff75ba899ef8f6fbadccc23967fa9b43ca7": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -118731,9 +119367,9 @@
   "f46fdbfd513aac27b47fdcd334dcf56df4d94f0dc36f1c7f456b7ae84b784754": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Get started Last updated Sep 30, 2026 | Copy as Markdown | View as Markdown | Agent setup Create a Cloudflare Tunnel and publish your first application in under 5 minutes. Prerequisites A Cloudflare account \u00e2\u0086\u0097\u00ef\u00b8\u008e A domain on Cloudflare (required to publish applications) A server or VM with internet access where you will install cloudflared Create a tunnel To create a new Cloudflare Tunnel: In the Cloudflare dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e , go to Networking > Tunnels . Go to Tunnels \u2197 Select Create Tunnel . Enter a name for your tunnel (for example, production-web or staging-api ). Select Create Tunnel . Under Setup Environment , select the operating system and architecture of your server. Copy the install commands shown under Install and Run and run them in a terminal on your server. Once the tunnel connects, select Continue . Your tunnel should appear on the Tunnels page with a Healthy status . Create an API token with the following permissions: Type Item Permission Account Cloudflare Tunnel Edit Zone DNS Edit Create a tunnel: Required API token permissions At least one of the following token permissions is required: Cloudflare One Connectors Write Cloudflare One Connector: cloudflared Write Cloudflare Tunnel Write Create a Cloudflare Tunnel bash curl \"https://api.cloudflare.com/client/v4/accounts/ $ACCOUNT_ID /cfd_tunnel\" \\ --request POST \\ --header \"Authorization: Bearer...",
+    "article_excerpt": "Get started Create a Cloudflare Tunnel and publish your first application in under 5 minutes. Prerequisites A Cloudflare account \u00e2\u0086\u0097\u00ef\u00b8\u008e A domain on Cloudflare (required to publish applications) A server or VM with internet access where you will install cloudflared Create a tunnel To create a new Cloudflare Tunnel: In the Cloudflare dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e , go to Networking > Tunnels . Go to Tunnels \u2197 Select Create Tunnel . Enter a name for your tunnel (for example, production-web or staging-api ). Select Create Tunnel . Under Setup Environment , select the operating system and architecture of your server. Copy the install commands shown under Install and Run and run them in a terminal on your server. Once the tunnel connects, select Continue . Your tunnel should appear on the Tunnels page with a Healthy status . Install the Cloudflare CLI ( cf ) and sign in .",
     "cache_version": 10,
-    "checked_at": "2026-10-08T05:56:36+00:00",
+    "checked_at": "2026-12-05T07:35:55+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -118750,7 +119386,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 2009
+    "word_count": 2678
   },
   "f4782394a4617638481e1b0007f12cb880e7c73ac20496e569aba75d1e319584": {
     "access_status": "available",
