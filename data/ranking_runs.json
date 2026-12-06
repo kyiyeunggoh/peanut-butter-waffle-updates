@@ -2,30 +2,6 @@
   "runs": [
     {
       "article_type_distribution": {
-        "Enforcement report": 1,
-        "Technical article": 1
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 17,
-      "failed_constraints": [],
-      "final_mix_constraints_satisfied": true,
-      "query_group_distribution": {
-        "psychology": 17
-      },
-      "shortlist_count": 2,
-      "source_domain_distribution": {
-        "news.tvb.com": 1,
-        "thelivenagpur.com": 1
-      },
-      "timestamp": "2026-10-12T05:50:46+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Detection / analytics / engineering insight": 1,
-        "Scam development": 1
-      }
-    },
-    {
-      "article_type_distribution": {
         "Deep analysis": 1,
         "Research paper": 1
       },
@@ -1376,6 +1352,32 @@
       "usefulness_category_distribution": {
         "Research / novel method": 1,
         "Scam development": 1
+      }
+    },
+    {
+      "article_type_distribution": {
+        "News report": 2
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 9,
+      "failed_constraints": [
+        "missing_technical_platform_product_or_data_source_if_available"
+      ],
+      "final_mix_constraints_satisfied": false,
+      "query_group_distribution": {
+        "current_affairs": 1,
+        "platform_product": 2,
+        "psychology": 6
+      },
+      "shortlist_count": 1,
+      "source_domain_distribution": {
+        "asia.nikkei.com": 1
+      },
+      "timestamp": "2026-12-06T07:24:16+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Local Singapore / Southeast Asia relevance": 1,
+        "Operational intelligence": 1
       }
     }
   ]
