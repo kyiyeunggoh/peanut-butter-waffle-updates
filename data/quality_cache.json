@@ -8603,7 +8603,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-11-30T08:04:39+00:00",
+    "checked_at": "2026-12-08T10:52:55+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -12154,6 +12154,37 @@
     "weak_generic_terms_found": [
       "identity"
     ],
+    "word_count": null
+  },
+  "17ad3cc1b540029131fe038d6c67427c40454c151937999c27079abdf2ce23b8": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:55+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
     "word_count": null
   },
   "17b046a883d37b6b972dec5d0c32f089be7d96e1071019a57159701ca628eaee": {
@@ -16469,6 +16500,40 @@
       "trust"
     ],
     "word_count": 1178
+  },
+  "2110eedafa1d923b691a885e0cf8baea3dc5a8c13be89843649c6dfacc460b15": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Access Restricted We're unable to allow access to this page at this time. If you believe this is an error, please try again later or contact support.",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:43+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 27
   },
   "211790d39d6fc83293f870db7508bfea5a0c31c6b215a3afb86fbcb333b5b055": {
     "access_status": "available",
@@ -22025,6 +22090,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2696
   },
+  "2d9175c679cdcf46e21db5215f7162dbc5fec0dcd444b8f0e70988ce7eb72191": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "The New York Times sues SpaceX\u2019s AI unit for copyright infringement Sign up now: Get ST's newsletters delivered to your inbox The Times called SpaceXSI\u2019s infringement \u201csystematic\u201d and a threat to the Times and the news publishing industry broadly. PHOTO: REUTERS Karen Weise Published Dec 08, 2026, 03:05 PM Updated Dec 08, 2026, 03:47 PM Set as preferred source Listen Summarise The New York Times sued SpaceX\u2019s AI unit, SpaceXSI, for copyright infringement, saying it used \u201cmillions\u201d of articles without permission to build Grok. The paper said the copying was \u201csystematic\u201d and could hurt news publishers by cutting revenue and replacing traditional news outlets. The case echoes the Times\u2019 lawsuit against OpenAI and Microsoft, as courts weigh fair use, and the paper has already spent more than US$36 million on AI litigation. AI generated NEW YORK \u2013 The New York Times sued the artificial intelligence unit of Elon Musk\u2019s SpaceX late on Dec 7 , the media company\u2019s latest legal challenge over the unauthorised use of its news articles to develop and deploy generative AI. The artificial intelligence division, called SpaceX Super Intelligence or SpaceXSI, provides more than half of SpaceX\u2019s revenue and operates its Grok AI assistant. \u201cIf AI companies can simply copy this work for free, depriving the original publishers of much-needed revenues, news organisations will be incapable of making...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:48+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2484
+  },
   "2dada365785ad77091203089dec73b5f2cea82c81a5fda045398106350dec9d1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -25410,6 +25499,31 @@
     ],
     "word_count": 26889
   },
+  "350b302c2938d29ae196a8f90cfcb2f3b3922920b00af6616b6ff508027a2872": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:55+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "phishing"
+    ],
+    "word_count": null
+  },
   "351c132dd050166cf594dee38d1f16427550218a78321b553064c9922f28d43e": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -26743,6 +26857,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 6013
+  },
+  "37c7bbd1988d137fd7b2129be28cd9397827de875fe6ef1f18da905246ae1264": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US Army prepares to execute Fort Hood shooter Nidal Hasan Sign up now: Get ST's newsletters delivered to your inbox Published Dec 05, 2026, 02:25 PM Updated Dec 05, 2026, 10:08 PM Set as preferred source Listen FORT HOOD, Texas, Dec 5 - The US Army prepared on Saturday for a firing squad execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood, Texas, 17 years ago in the deadliest shooting rampage on a US military base. Hasan will be the first soldier executed by the Army in 65 years, and the first to be put to death by a firing squad since World War Two. Hasan's execution is set to take place at 1 p.m. CST (1900 GMT) at the sprawling Texas base where he opened fire on fellow soldiers in 2009. In addition to the dead, Hasan wounded 31. Some survivors and family members of the victims are expected to attend, along with witnesses from two media organizations, Fox News and Reuters. The US Supreme Court on Friday denied his request to postpone his execution while he mounted a challenge to his conviction and sentence. Soon after, Hasan's legal team launched a last-ditch bid to halt the execution by filing a court document called a habeas corpus petition with a federal judge in Kansas, formally presenting several grounds to challenge his conviction and sentence. But the judge and subsequently a federal appellate court denied Hasan's petition on...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:46+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 2694
   },
   "37f2a9f1db1cecdf79e7d1b0e0b811b8c03c3021e9f92e82fd7bd97b3d0a812b": {
     "access_status": "available",
@@ -34678,6 +34818,30 @@
     ],
     "word_count": 2838
   },
+  "46b52ed3dd5a9c83f2bc0962bc29d2f5bdbd200bb7089ac1c0bfe73656bd9e45": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Wall Street drops as AI growth worries mount, Tesla tumbles Sign up now: Get ST's newsletters delivered to your inbox A trader works at his desk on the floor of the New York Stock Exchange in New York City on Dec 7, 2026. PHOTO: AFP Published Dec 08, 2026, 06:08 AM Updated Dec 08, 2026, 06:21 AM Set as preferred source Listen Wall Street\u2019s main indexes closed down on Dec 7 and hit their lowest levels since late November, weighed down by AI-related stocks and Tesla while investors also prepared for the Federal Reserve\u2019s policy update this week. Tesla shares sank 10.4%, after the EV maker and SpaceX failed to agree on terms including valuation for a potential business combination. SpaceX shares finished down 2.9%. Nvidia shares lost 5.7% after tumbling nearly 5% on Dec 4, when the AI bellwether delayed its 10-Q filing and admitted that senior management had left the chipmaker without effective internal controls. Nvidia CEO Jensen Huang was expected to appear before the US House Intelligence Committee on Dec 10 for a classified hearing following scrutiny by US lawmakers last week. Concerns about Nvidia have fed into worries about the broader AI trade, contributing to a sector-wide selloff in November. On Dec 7, the worries weighed on the broader chip sector, with the PHLX semiconductor index underperforming throughout the session and finishing down by close to 4%. \u201cToday we\u2019re...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:45+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2597
+  },
   "46b8369c54be6a105353adc5691d566fc8bddc2635fb773c1db1916cd7bf5599": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -39294,6 +39458,41 @@
     ],
     "word_count": 26280
   },
+  "501ae89a8f0270c374f4c0b45c078551ebf0f9b3796a24fb5e24014f3274d32d": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Scams surge in Tokyo\u2019s Kabukicho district as touts target foreign tourists, say police Sign up now: Get insights on Asia's fast-moving developments About 340 cases of scams in Kabukicho and other areas covered by the Shinjuku Police Station were reported between January and October. PHOTO: THE YOMIURI SHIMBUN/ASIA NEWS NETWORK Published Dec 07, 2026, 09:35 AM Updated Dec 07, 2026, 09:35 AM Set as preferred source Listen Summarise Tokyo police say scams in Kabukicho have more than doubled, with foreign tourists the main targets and losses reaching 390 million yen. Touts, often foreign men, lure visitors into bars and some victims are overcharged after heavy drinking or forced into disputes. Police have set up a special unit, made arrests, and want card firms to cut ties with suspect businesses to protect the area and Japan\u2019s image. AI generated TOKYO \u2013 Scams have become an increasingly serious problem in Tokyo\u2019s Kabukicho district, with the number of cases reported from January to October more than double the same period in 2025 . Foreign tourists have become the prime target of these scams, and many complaints involve customers who were taken to establishments by foreign touts. Ahead of the Christmas and year-end holiday season, the Tokyo Metropolitan Police Department urged visitors to exercise caution. Touts hunt for easy prey In the early hours of Nov 28, foreign tourists...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:43+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud"
+    ],
+    "word_count": 2723
+  },
   "5040579a4caaec26f79c8422b8e91454edbf059c4b825f49f71003b990a63e82": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -43501,6 +43700,30 @@
     ],
     "word_count": 1680
   },
+  "585005426810b5dc0b8438c636bf3888a29c7d3c9368f59206ce45fcf0670315": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US defence chief presses for massive Pentagon spending boost Sign up now: Get ST's newsletters delivered to your inbox US Defense Secretary Pete Hegseth said the US government needs US$1.5 trillion to boost munitions stockpiles, drones, shipbuilding and artificial intelligence. PHOTO: REUTERS Published Dec 06, 2026, 08:28 AM Updated Dec 06, 2026, 12:10 PM Set as preferred source Listen Summarise Pete Hegseth urged Congress to back Trump\u2019s US$1.5 trillion defence budget, calling it the \u201cbare minimum\u201d for munitions, drones, shipbuilding and AI. He said the Iran war has cut US missile stocks, while Ukraine still awaits 60 Patriot interceptors and companies need more spending to expand production. Lawmakers are also trying to avoid a shutdown by Dec 11, with possible limits on the Iran war and funding for only defensive weapons. AI generated SIMI VALLEY \u2013 US Defense Secretary Pete Hegseth urged Congress on Dec 5 to fulfil President Donald Trump\u2019s US$1.5 trillion (S$1.94 trillion) military budget request as lawmakers weigh a deal to avert a government shutdown next week that could include language restricting the Iran war . In a speech at the Reagan National Defense Forum in Simi Valley, California, Hegseth said the Trump administration needs \u201ca bare minimum\u201d of US$1.5 trillion to boost US munitions stockpiles, drones, shipbuilding and artificial intelligence amid the war in Iran...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:45+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1629
+  },
   "585cc05adca11e249b75797ae991979bfff54c6d34ff5de86b6af05ba5aa03d2": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -46308,9 +46531,9 @@
   "5d36bd230f1b05f3e4a9ad7307495d48210c7dc32925d1187121804f85948b68": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Public buckets Last updated Nov 12, 2026 | Copy as Markdown | View as Markdown | Agent setup Public Bucket is a feature that allows users to expose the contents of their R2 buckets directly to the Internet. By default, buckets are never publicly accessible and will always require explicit user permission to enable. Public buckets can be set up in either of two ways: Expose your bucket as a custom domain under your control. Expose your bucket using a Cloudflare-managed https://r2.dev subdomain for non-production use cases. These options can be used independently. Enabling custom domains does not require enabling r2.dev access. To use features like WAF custom rules , caching, access controls, or Bot Management , you must configure your bucket behind a custom domain. These capabilities are not available when using the r2.dev development url. To test public object access on your machine, use the local public bucket endpoint . It does not require enabling public access on a deployed bucket.",
+    "article_excerpt": "Public buckets Public Bucket is a feature that allows users to expose the contents of their R2 buckets directly to the Internet. By default, buckets are never publicly accessible and will always require explicit user permission to enable. Public buckets can be set up in either of two ways: Expose your bucket as a custom domain under your control. Expose your bucket using a Cloudflare-managed https://r2.dev subdomain for non-production use cases. These options can be used independently. Enabling custom domains does not require enabling r2.dev access. To use features like WAF custom rules , caching, access controls, or Bot Management , you must configure your bucket behind a custom domain. These capabilities are not available when using the r2.dev development url. To test public object access on your machine, use the local public bucket endpoint . It does not require enabling public access on a deployed bucket.",
     "cache_version": 10,
-    "checked_at": "2026-11-15T06:19:51+00:00",
+    "checked_at": "2026-12-08T10:52:47+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -46329,7 +46552,7 @@
     "weak_generic_terms_found": [
       "trust"
     ],
-    "word_count": 2525
+    "word_count": 2743
   },
   "5d381e0068216d9c1af22f1c38e5851d8bb1e2785385965615b32849f6c3be58": {
     "access_status": "available",
@@ -50576,6 +50799,33 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1828
+  },
+  "667cc3b9ccdee4941514237f1d25a1b969b56e716e1bcfda8cc840af0cf35b84": {
+    "access_status": "available",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "Last week\u2019s appearances by the Nvidia CEO on Capitol Hill left lawmakers unsatisfied, with proposals for everything from subpoenas for Nvidia board members (by GOP senator Pete Ricketts) to criminal referrals for Huang (by Democratic senator Elizabeth Warren). Then came Friday night\u2019s twin revelations. First, the announcement that Nvidia was not able to file its standard quarterly report on time with the Securities and Exchange Commission because the unfurling scandal exposed \u201cmaterial weaknesses\u201d in its internal controls. Almost simultaneously, Congress released transcripts of Huang\u2019s closed-door meetings with two separate House panels, wherein he said \u201cI don\u2019t recall\u201d no fewer than 138 times\u2014and added in another 122 \u201cI don\u2019t know\u201ds for good measure. Privately, even Republicans are beginning to say that Donald Trump might be impeached and removed from office as the scandal unfurls, and calls for the impeachment of commerce secretary Howard Lutnick are quickly gaining steam. It is an astounding turn of events for one of the world\u2019s most high-flying CEOs and globally significant companies after a decade that saw Nvidia\u2019s stock rise over 5,900 percent, only to fall by nearly 40 percent in the last month. But revelations over the past week in particular make clear that worse is surely still to come. In the early stages of any unfolding scandal or investigation, it\u2019s important to...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:47+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "negative_domain_context",
+    "hard_rejected": true,
+    "hard_rejection_reason": "generic_securities_fraud",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "fraud"
+    ],
+    "word_count": 7629
   },
   "667cd9a96ad24620386b64960b767b9f2c4838e421427c5b76dbc3133ede0346": {
     "access_status": "available",
@@ -55033,6 +55283,30 @@
     "weak_generic_terms_found": [],
     "word_count": null
   },
+  "6ef133aaf82463733069aef526b4e2cfcf0862f4a919bdbf100b5ab0d7f308e6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "This early CNY song in Malaysia was taken down less than a day after being uploaded. Why? Sign up now: Get insights on the biggest stories in Malaysia JE Pong (in yellow) removed the video titled Lucky Baby from online platforms on Dec 6. PHOTO: LUMCHIHFENGPAGE/FACEBOOK Lok Jian Wen Published Dec 07, 2026, 08:30 PM Updated Dec 07, 2026, 10:21 PM Set as preferred source Listen Summarise \u4e2d\u6587 With Malaysia's competitive CNY song industry, content creator JE Pong launched a CNY music video, Lucky Baby, two months before CNY 2027. The video has been removed after a backlash that it objectified women and pregnancy. Some netizens who have difficulty conceiving were hurt to the point of tears. AI generated KUALA LUMPUR \u2013 A pregnant Malaysian content creator who launched a Chinese New Year (CNY) music video was forced to take it down within a day, after negative online reactions from those who felt that she had objectified women and pregnancy. JE Pong, 30, removed the video titled Lucky Baby from online platforms on Dec 6. It was launched two whole months before CNY on Feb 6, 2027, as Malaysia has a highly competitive CNY song industry. As the words for fortune and pregnancy sound the same in Mandarin (yun), the song\u2019s Chinese name (Jie Hao Yun) plays on this pun.",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:47+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2195
+  },
   "6ef256cb8ac08afa9444cba91801f73d2c1a650720be5f208a3cd68969fbcbd1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -55951,6 +56225,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2366
+  },
+  "70f0dd444cfb0988f83380694bec882ebad5a82e7c1cb921418761b8968126fc": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release VeriSilicon Advances AI Video Processing with AIVP9000, Redefining the Limits of Image Quality by Intelligent Enhancement Published Dec 08, 2026, 08:00 AM VeriSilicon Advances AI Video Processing with AIVP9000, Redefining the Limits of Image Quality by Intelligent Enhancement The issuer is solely responsible for the content of this announcement. Press release VeriSilicon Advances AI Video Processing with AIVP9000, Redefining the Limits of Image Quality by Intelligent Enhancement Published Dec 08, 2026, 08:00 AM VeriSilicon Advances AI Video Processing with AIVP9000, Redefining the Limits of Image Quality by Intelligent Enhancement The issuer is solely responsible for the content of this announcement. Press release VeriSilicon Advances AI Video Processing with AIVP9000, Redefining the Limits of Image Quality by Intelligent Enhancement Published Dec 08, 2026, 08:00 AM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:45+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 169
   },
   "70f30049453857912089efd00f55a272b1b1ae4432fc549fb74df9f6170fd8bd": {
     "access_status": "available",
@@ -66078,6 +66376,35 @@
       "fraud"
     ],
     "word_count": 1147
+  },
+  "8467936eb776ceaafb936146921d25d67b8384e4a3fe4b362da17ae77fcb8441": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "An LG Energy Solution employee at a plant in Holland, Michigan. Credit: LG Energy Solution Battery giant LG Energy Solution restarts some factories after cyberattack halts production South Korean battery giant LG Energy Solution said Monday it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide. In a regulatory filing , the company said it had taken steps to secure its systems and would restart production in stages as individual factories completed security checks. It did not specify when all facilities would be back in operation. LG Energy Solution subsequently confirmed to local media that seven of its 15 manufacturing facilities had completed security inspections and resumed production. All seven are located in the U.S., according to media reports. One of the world\u2019s largest manufacturers of electric vehicle batteries, the company detected a cyberattack early Sunday and shut down its network systems in South Korea and abroad as a precaution to prevent the attack from spreading. The company said it was assessing the financial impact of the shutdown and working with authorities to investigate the incident and limit disruption to customers and business partners. South Korean media reported the company suspected a ransomware attack, although LG Energy Solution has not publicly confirmed those...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, generic_cybersecurity",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_cybersecurity",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "malware",
+      "ransomware",
+      "cybercrime"
+    ],
+    "word_count": 2424
   },
   "8485fcc0c6fa4bdfd5ec7e98db3decc773ea194951639f801287883457e9ab1d": {
     "access_status": "available",
@@ -87967,6 +88294,39 @@
     ],
     "word_count": 1265
   },
+  "b12ac1a6a2eb31a920a06d976add3c5036ccfa1c8031f54163a030fea1d7e337": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Why even Bitcoin diehards are bailing on crypto Sign up now: Get ST's newsletters delivered to your inbox An urgent appeal from US intelligence officials and some of the world\u2019s biggest technology companies to upgrade digital security systems sent Bitcoin plunging to a two-year low on Dec 3. PHOTO: AFP Published Dec 07, 2026, 10:45 AM Updated Dec 07, 2026, 10:58 AM Set as preferred source Listen Summarise Bitcoin is falling because investors fear future AI and quantum computing could weaken the cryptography that protects digital assets, even though no practical attack exists yet. Crypto also faces immediate risks from hacking, with the Binance theft showing how criminals use AI, weak security and laundering tools to steal billions. The article says crypto still lacks a clear purpose, depends on politicians and big finance, and remains driven by speculation, which adds more volatility and risk. AI generated The latest crisis of confidence in Bitcoin is being driven by a fear more fundamental than the cryptocurrency\u2019s usefulness or its notoriously wild price swings: Whether the technology that keeps it secure will stand the test of time. An urgent appeal from US intelligence officials and some of the world\u2019s biggest technology companies to upgrade digital security systems sent Bitcoin plunging to a two-year low on Dec 3, as advances in artificial intelligence stirred fears about...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:44+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "vulnerability"
+    ],
+    "word_count": 5423
+  },
   "b133f50f07cf990f25f19d6d20972a82cbf1753b1e485518658cb20c644d9af0": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -95062,6 +95422,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "be858f589fe1248fe80119e7570d0d8ac31bd7648f904047859d690dca0a754d": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "StanChart\u2019s suspension of online retail banking came after attempted cyberattacks: Sources Sign up now: Get ST's newsletters delivered to your inbox Standard Chartered has restored mobile banking services but has so far not resumed online capabilities in all markets after an outage of more than 24 hours. ST PHOTO: TRISHA SOON Published Dec 07, 2026, 08:10 PM Updated Dec 07, 2026, 08:28 PM Set as preferred source Listen Summarise Standard Chartered suspended online retail banking in Asia and Africa after attempted cyberattacks, while saying it took \u201cimmediate precautionary measures\u201d to contain \u201cunusual but limited activity\u201d. Mobile banking has been restored in some markets, but online services were still down in others after more than 24 hours, affecting customers in Hong Kong, India, Pakistan, Singapore, Kenya and Nigeria. The outage shows rising cyber risk for banks as AI-driven threats grow. Standard Chartered shares fell 1.65% in Hong Kong, and the bank is already planning to cut more than 15% of corporate roles by 2030 as it adopts AI. AI generated Standard Chartered suspended online retail banking across markets in Asia and Africa over the weekend of Dec 5 and 6 because of attempted cyberattacks that raised concerns among some executives over the strength of the lender\u2019s firewalls, according to people familiar with the matter. It is unclear if the attempts breached the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1709
   },
   "be8fdc22280aae3e1a87fa6e6714e4055222ba0487d8202b83094742677088e8": {
     "access_status": "available",
@@ -104536,6 +104920,33 @@
     ],
     "word_count": 60
   },
+  "d265199f20b6db41f0b4e0e9e7ff6d25cb37e4ebfdafbbb6d2cc46bdb892b3e9": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Chinese firms delay AI releases over cybersecurity concerns: Media Sign up now: Get insights on Asia's fast-moving developments The moves mark a significant shift in China\u2019s AI ecosystem, which has been built on the philosophy of open models. PHOTO: REUTERS Published Dec 08, 2026, 07:33 AM Updated Dec 08, 2026, 04:23 PM Set as preferred source Listen Summarise MiniMax delayed releasing its latest AI model parameters because they could be used to break internet encryption, the South China Morning Post reported. DeepSeek is also weighing whether to withhold model parameters, citing risks of cyberattacks, biological attacks, public manipulation and loss of control. The moves show China\u2019s shift away from open AI models as fears grow that advanced AI could weaken encryption and threaten internet security. AI generated HONG KONG \u2013 Chinese start-up MiniMax has postponed the release of parameters of its latest AI model for fear they could be used to compromise encryption systems that protect the internet, a company official told the South China Morning Post on Dec 7. Another leading Chinese company, DeepSeek, said on Dec 3 it was considering not publishing the parameters of its most advanced models, citing the potential risks of cyberattacks, biological attacks, public manipulation and loss of control. The moves mark a significant shift in China\u2019s AI ecosystem, which has been built on...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:40+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "cybersecurity"
+    ],
+    "word_count": 1438
+  },
   "d266e3f0397d672b8c1116a7efe5e0ca88729c52f10ce27435c698d0f0dc3fed": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -109419,6 +109830,30 @@
     "weak_generic_terms_found": [],
     "word_count": 1354
   },
+  "dc897b4c0512284d28286cffc4e228dc045e413c2c6f422e558b118eeff62432": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Why South Korean minister nominee Han Jun-ho\u2019s remarks on S\u2019pore sparked backlash Sign up now: Get insights on Asia's fast-moving developments South Korea's interior minister nominee Han Jun-ho has apologised for his racist remarks on Singapore\u2019s three main ethnic groups but the issue has quickly gained international attention. PHOTO: AFP Published Dec 07, 2026, 11:12 AM Updated Dec 07, 2026, 12:31 PM Set as preferred source Listen Summarise Han Jun-ho\u2019s old 2011 interview sparked backlash after he called Singapore\u2019s Chinese, Malays and Indians \u201cthe dirtiest races in the world\u201d and mocked Singaporeans\u2019 intelligence. He apologised on Dec 4, but South Korean opposition lawmakers said his remarks clash with his role as interior minister nominee, which includes helping foreign residents integrate. The scandal has spread overseas and is joined by other questions over his academic and work records, yet President Lee Jae Myung can still appoint him without National Assembly approval. AI generated SEOUL \u2013 An old interview in which South Korea\u2019s interior minister nominee described Singapore\u2019s three largest ethnic groups as \u201cthe dirtiest races in the world\u201d has sparked controversy well beyond his country\u2019s borders. Han Jun-ho, a former television announcer nominated to lead the Ministry of the Interior and Safety, apologised on Dec 4 after his racist remarks resurfaced in South Korean...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3041
+  },
   "dc94c1911de22067b3b824d1d6f86e2913cebacf2e51532da0bc9078c5d51f9c": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -110770,6 +111205,42 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1710
+  },
+  "df9e945f93962ff78bdafdfef0c7372a4805f3d13274fb892efab74602dab55d": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Sri Lanka arrests 120 foreigners suspected of cybercrimes Vietnamese, Chinese, Cambodian nationals among detainees last Friday Sri Lankan authorities say 120 foreigners were arrested in the capital, Colombo, and its suburbs last week for suspected links to cybercrime and money laundering. \u00a9 Reuters COLOMBO (Reuters) -- Sri Lankan authorities are investigating 120 foreigners arrested for possible links to cybercrime and money laundering, an official said on Monday, as part of efforts by the island nation to crack down on online fraud and tourist visa violations. The foreigners, who include 79 Vietnamese, 39 Chinese, and two Cambodian nationals, were arrested while staying in the commercial capital Colombo and its suburbs last Friday. Police also confiscated 246 computers, 108 laptops, 1,047 mobile phones, and 62 SIM cards during the raids, authorities said. Sri Lanka has arrested over 1,000 foreigners this year as part of efforts to reduce organized online fraud and crack down on cybercrime syndicates and visa violations, said police media spokesperson FU Wootler. Most of those arrested have been deported. \"We will not tolerate foreign scams and will continue these raids,\" he added. \"The suspects have been produced before court. Investigations are continuing into the devices. Those who are deported will be blacklisted and not allowed to return.\" Sri Lanka's free tourist visa...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:42+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "online fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "online fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "online fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybercrime",
+      "fraud"
+    ],
+    "word_count": 273
   },
   "dfb8ebf31e3d0d36a5aac51a62903d44431fc633e8b61c0f095bcfd76b09df9d": {
     "access_status": "available",
@@ -113347,6 +113818,32 @@
       "fraud"
     ],
     "word_count": 1410
+  },
+  "e4e0d79dcdc4bddfd650689ccd4af0793097db5e41a943c1cffe0b3f4b6e80ca": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US State Department payment tool \u2018SHIFTS\u2019 breached in hack: NBC News Sign up now: Get ST's newsletters delivered to your inbox The payment tool is used by US embassies worldwide to send money. PHOTO: REUTERS Published Dec 08, 2026, 07:55 AM Updated Dec 08, 2026, 10:29 AM Set as preferred source Listen Summarise The US State Department's SHIFTS payment tool was breached two weeks ago, NBC News reported, and the system was shut down after the hack. SHIFTS helps US embassies worldwide make payments for housing, transport, schools and payroll for diplomats and staff. The State Department said it \u201cidentified the breach quickly\u201d and is patching vulnerabilities, while using a workaround to keep payments moving. AI generated WASHINGTON \u2013 A State Department payment tool used by US embassies worldwide to send money was breached two weeks ago, NBC News reported on Dec 7 , citing two people familiar with the incident. The department was forced to shut down the \u201cSecure HTTP Internet File Transfer System\u201d, known as SHIFTS, after the breach, NBC reported. \u201cWe identified the breach quickly and immediately took all necessary steps to protect sensitive information, including patching the vulnerability,\u201d a State Department official said. The official said the department was working to identify and patch any other vulnerabilities and has identified a workaround to allow processing to continue at...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:46+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "vulnerability"
+    ],
+    "word_count": 882
   },
   "e4f1156b6b80be77bcb9ba32dabf164869752c7706cee507d8101305bca501f9": {
     "access_status": "available",
@@ -121060,6 +121557,46 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2728
+  },
+  "f56cd46ca9d337586238cf9937554aee759313e284ca2c0ac8c21f30444889a4": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: SoK: Security Benchmarking for Autonomous AI Agents Antony Samuel 3 , Vignesh Kumar Kembu 2 1 , Antonino Nocera 2 , and Vinod P. 3 Affiliation: 3 Department of Computer Applications, Cochin University of Science and Technology , Kerala, India Email: {samuel, vinod.p}@cusat.ac.in Affiliation: 2 Department of Electrical, Computer and Biomedical Engineering, University of Pavia , Pavia, Italy Email: {vigneshkumar.kembu01@universitadipavia.it, antonino.nocera@unipv.it} Affiliation: 1 Corresponding author Abstract Large Language Model (LLM)-based agents are rapidly transitioning from stateless text generators to tool-integrated, stateful, and multi-agent systems operating over live digital infrastructures. While prior research articles catalog agentic threat models and architectural vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring protocols. In this Systematization of Knowledge (SoK), we systematically review and compare security benchmarks for AI agents published between 2022 and 2026. We structure the research landscape on three primary dimensions: offensive security, defensive security, and agentic AI security. Across these dimensions, we systematically examine evaluation metrics, environmental realism, task complexity and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-08T10:52:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "generic_fraud_ml",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_fraud_ml",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [
+      "venue_term:IEEE Symposium on Security and Privacy"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [
+      "credential harvesting"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "prompt injection",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "ransomware",
+      "identity",
+      "trust"
+    ],
+    "word_count": 23250
   },
   "f57664f577b4dbf899b811c9d79f5609dc92cdc5fd8a82d7a2bb0b4a3cc3ade2": {
     "access_status": "available",

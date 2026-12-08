@@ -2436,6 +2436,20 @@
       "url": "https://arxiv.org/html/2609.11404v1",
       "usefulness_category": "Research / novel method"
     },
+    "arxiv.org|2026-09-14|attacks cbmis0fvx3lxtfbom0d3m1l6ytg2umt6x1zznuleu1l3mxlhowuxyutqx3biskrocgrimzhpbtnyrwdyy0jxde94z3zzlxhrcetazzjfma chatgpt generating phishing": {
+      "article_type": "Research paper",
+      "normalised_title": "generating phishing attacks using chatgpt",
+      "normalized_title_fingerprint": "generating phishing attacks chatgpt",
+      "original_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoM0d3M1l6YTg2Umt6X1ZZNUlEU1l3MXlHOWUxYUtqX3BiSkROcGRiMzhPbTNyRWdYY0JxdE94Z3ZZLXhrcEtaZzJfMA?oc=5",
+      "parsed_date": "2026-09-14",
+      "raw_title": "Generating Phishing Attacks using ChatGPT - arXiv",
+      "same_story_key": "arxiv.org|2026-09-14|attacks cbmis0fvx3lxtfbom0d3m1l6ytg2umt6x1zznuleu1l3mxlhowuxyutqx3biskrocgrimzhpbtnyrwdyy0jxde94z3zzlxhrcetazzjfma chatgpt generating phishing",
+      "sent_at": "2026-12-08T10:52:59+00:00",
+      "source_domain": "arxiv.org",
+      "title": "generating phishing attacks using chatgpt",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoM0d3M1l6YTg2Umt6X1ZZNUlEU1l3MXlHOWUxYUtqX3BiSkROcGRiMzhPbTNyRWdYY0JxdE94Z3ZZLXhrcEtaZzJfMA?oc=5",
+      "usefulness_category": "Research / novel method"
+    },
     "arxiv.org|2026-09-16|against augmented detection enhancing framework personalized phishing resilience": {
       "article_type": "Research paper",
       "normalised_title": "enhancing user resilience against ai augmented phishing two stage framework detection personalized training",
@@ -6257,6 +6271,20 @@
       "title": "141 indonesians arrested philippines over alleged online scam operations",
       "url": "https://www.straitstimes.com/asia/se-asia/141-indonesians-arrested-in-the-philippines-over-alleged-online-scam-operations",
       "usefulness_category": "Operational intelligence"
+    },
+    "straitstimes.com|2026-12-07|district foreign kabukicho police say scam surge target": {
+      "article_type": "Enforcement report",
+      "normalised_title": "scams surge tokyo s kabukicho district touts target foreign tourists say police",
+      "normalized_title_fingerprint": "scam surge tokyo s kabukicho district touts target foreign tourists say police",
+      "original_url": "https://www.straitstimes.com/asia/east-asia/scams-surge-in-tokyos-kabukicho-district-as-touts-target-foreign-tourists-say-police",
+      "parsed_date": "2026-12-07",
+      "raw_title": "Scams surge in Tokyo\u2019s Kabukicho district as touts target foreign tourists, say police - The Straits Times",
+      "same_story_key": "straitstimes.com|2026-12-07|district foreign kabukicho police say scam surge target",
+      "sent_at": "2026-12-08T10:52:59+00:00",
+      "source_domain": "straitstimes.com",
+      "title": "scams surge tokyo s kabukicho district touts target foreign tourists say police",
+      "url": "https://www.straitstimes.com/asia/east-asia/scams-surge-in-tokyos-kabukicho-district-as-touts-target-foreign-tourists-say-police",
+      "usefulness_category": "Scam development"
     },
     "surfshark.com|2026-07-28|cbmibefvx3lxte1au0m1nvywx0pmqw9ty2vpzwdxwhjunxp5azzmqnjhn3jhrelncxvzdklkdkx5zudmdgr5x2g3qwnmylnpd0tzudbhn18xaxptzzjmtvvines4ttnymfbtag1lzhk0u2y0tddhzw driven global leader scam vulnerability": {
       "article_type": "Technical article",
@@ -10294,6 +10322,18 @@
       "title": "game phones harnessing game theory llms bot wars counteract phone scams",
       "usefulness_category": "Research / novel method"
     },
+    "generating phishing attacks chatgpt": {
+      "article_type": "Research paper",
+      "normalised_title": "generating phishing attacks using chatgpt",
+      "normalized_title_fingerprint": "generating phishing attacks chatgpt",
+      "parsed_date": "2026-09-14",
+      "raw_title": "Generating Phishing Attacks using ChatGPT - arXiv",
+      "same_story_key": "arxiv.org|2026-09-14|attacks cbmis0fvx3lxtfbom0d3m1l6ytg2umt6x1zznuleu1l3mxlhowuxyutqx3biskrocgrimzhpbtnyrwdyy0jxde94z3zzlxhrcetazzjfma chatgpt generating phishing",
+      "sent_at": "2026-12-08T10:52:59+00:00",
+      "source_domain": "arxiv.org",
+      "title": "generating phishing attacks using chatgpt",
+      "usefulness_category": "Research / novel method"
+    },
     "ghana s abu trica extradited us charged scamming elderly americans": {
       "article_type": "Enforcement report",
       "normalised_title": "ghana s abu trica extradited us charged scamming elderly americans",
@@ -12609,6 +12649,18 @@
       "source_domain": "potions.sg",
       "title": "scams singapore 6 persuasion tactics scammers exploit",
       "usefulness_category": "Platform policy / product change"
+    },
+    "scam surge tokyo s kabukicho district touts target foreign tourists say police": {
+      "article_type": "Enforcement report",
+      "normalised_title": "scams surge tokyo s kabukicho district touts target foreign tourists say police",
+      "normalized_title_fingerprint": "scam surge tokyo s kabukicho district touts target foreign tourists say police",
+      "parsed_date": "2026-12-07",
+      "raw_title": "Scams surge in Tokyo\u2019s Kabukicho district as touts target foreign tourists, say police - The Straits Times",
+      "same_story_key": "straitstimes.com|2026-12-07|district foreign kabukicho police say scam surge target",
+      "sent_at": "2026-12-08T10:52:59+00:00",
+      "source_domain": "straitstimes.com",
+      "title": "scams surge tokyo s kabukicho district touts target foreign tourists say police",
+      "usefulness_category": "Scam development"
     },
     "scam victims could entitled 3 000 cashback abc news headlines": {
       "article_type": "News report",
@@ -16380,6 +16432,18 @@
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyWGJsRWY5MUVyQXJtbmdaem1MU0pjSEluU3lTZzJkS1NRR0Q2cXU1MTdaV0hwNEd6akl0VW0tWnJkaFRwcjBz?oc=5",
       "usefulness_category": "Product idea / data source"
     },
+    "350b302c2938d29ae196a8f90cfcb2f3b3922920b00af6616b6ff508027a2872": {
+      "article_type": "Research paper",
+      "normalised_title": "generating phishing attacks using chatgpt",
+      "normalized_title_fingerprint": "generating phishing attacks chatgpt",
+      "parsed_date": "2026-09-14",
+      "same_story_key": "arxiv.org|2026-09-14|attacks cbmis0fvx3lxtfbom0d3m1l6ytg2umt6x1zznuleu1l3mxlhowuxyutqx3biskrocgrimzhpbtnyrwdyy0jxde94z3zzlxhrcetazzjfma chatgpt generating phishing",
+      "sent_at": "2026-12-08T10:52:59+00:00",
+      "source_domain": "arxiv.org",
+      "title": "Generating Phishing Attacks using ChatGPT - arXiv",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoM0d3M1l6YTg2Umt6X1ZZNUlEU1l3MXlHOWUxYUtqX3BiSkROcGRiMzhPbTNyRWdYY0JxdE94Z3ZZLXhrcEtaZzJfMA?oc=5",
+      "usefulness_category": "Research / novel method"
+    },
     "354afa1ae6672abb181e29aaf78247fe288292a3cfda5358958528e5cb549108": {
       "article_type": "News report",
       "normalised_title": "nepal court convicts ex ministers over bhutan refugee scam",
@@ -17435,6 +17499,18 @@
       "title": "\u201cWhen Suspicion Becomes Detection\u201d: Folk Deception Cues and Detection Strategies in Online Dating Romance Scams",
       "url": "https://arxiv.org/html/2606.23241v1",
       "usefulness_category": "Research / novel method"
+    },
+    "501ae89a8f0270c374f4c0b45c078551ebf0f9b3796a24fb5e24014f3274d32d": {
+      "article_type": "Enforcement report",
+      "normalised_title": "scams surge tokyo s kabukicho district touts target foreign tourists say police",
+      "normalized_title_fingerprint": "scam surge tokyo s kabukicho district touts target foreign tourists say police",
+      "parsed_date": "2026-12-07",
+      "same_story_key": "straitstimes.com|2026-12-07|district foreign kabukicho police say scam surge target",
+      "sent_at": "2026-12-08T10:52:59+00:00",
+      "source_domain": "straitstimes.com",
+      "title": "Scams surge in Tokyo\u2019s Kabukicho district as touts target foreign tourists, say police - The Straits Times",
+      "url": "https://www.straitstimes.com/asia/east-asia/scams-surge-in-tokyos-kabukicho-district-as-touts-target-foreign-tourists-say-police",
+      "usefulness_category": "Scam development"
     },
     "50f626fbf871c3b18d17dd8a02a25576091061fe386a2065d6bb210f66f1ce3f": {
       "article_type": "News report",
