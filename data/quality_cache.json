@@ -14263,6 +14263,30 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "1c23d8741f043ccca50ec204171639860796bd687b98b2338ae5528b985f157f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US NSA says it is collaborating with AI firms to defend against foreign spies Sign up now: Get ST's newsletters delivered to your inbox The US National Security Agency (NSA) logo and binary code are seen in this illustration taken December 3, 2026. REUTERS/Dado Ruvic/Illustration PHOTO: REUTERS Published Dec 09, 2026, 12:41 AM Updated Dec 09, 2026, 01:25 AM Set as preferred source Listen Summarise The NSA said it is working with AI firms to protect them from foreign spies targeting their technology and staff. It denied slowing AI progress, saying the aim is to keep American technology secure while research continues at full speed. Reuters reported the NSA may still consider tighter rules on cryptography research, including security clearances and first review of major code-breaking findings. AI generated WASHINGTON - The US National Security Agency (NSA) said on Dec 8 that it is collaborating with artificial intelligence companies to defend them against foreign spies \u201cactively targeting\u201d the firms\u2019 technology and people. In a statement, the spy agency said it was \u201cnot slowing down advances in technology, contrary to reports,\u201d but rather was working with the companies to protect them from hostile actors \u201cwhile simultaneously advancing research that improves national security.\u201d \u201cThese companies are building the most consequential technology of this era,\u201d it said, adding that...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:12+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1110
+  },
   "1c2ebd9307487841f29d389460f4637815eb4e8cfc5d28546dfd29d47d71b770": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -17977,6 +18001,38 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 4013
+  },
+  "24e506e818ae2ec68e4a30ea9bf26fd74be7689cc41e4972efc2a891ca7f45dc": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "US tax agency IRS pays record award to whistleblowers in $1.29 billion scam Sign up now: Get ST's newsletters delivered to your inbox The informants helped the IRS recover unpaid taxes from one person who ran a complex tax evasion scheme over several decades. PHOTO ILLUSTRATION: UNSPLASH Published Dec 09, 2026, 10:54 AM Updated Dec 09, 2026, 11:56 AM Set as preferred source Listen Summarise Three whistleblowers helped the IRS recover more than US$1 billion in unpaid taxes from a long-running offshore tax evasion scheme. They received about US$310 million, the largest whistleblower payout in US history, after getting the maximum 30% award. Lawyers said the case shows progress at the IRS Whistleblower Office, though critics still say claims can take a decade or more to process. AI generated WASHINGTON \u2013 Three whistleblowers who helped the US Internal Revenue Service (IRS) recover more than US$1 billion (S$1.29 billion) in unpaid taxes received a payout of about US$310 million in the largest such award in US history, lawyers in the case said on Dec 8. The informants helped the IRS recover unpaid taxes from one person who \u201cran a complex tax evasion scheme over several decades using offshore entities and foreign bank accounts\u201d, said Margaret Finerty, a lawyer for one of the three. Lawyers for the whistleblowers declined to identify their clients or the taxpayer, and offered scant...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:08+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 2077
   },
   "24e8b738899642dd632687c5481aa5be1c554c8d6941e2e7a5cb3add7a8c40e4": {
     "access_status": "available",
@@ -23735,6 +23791,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1312
+  },
+  "3148f285039e7f2ece8ba4b7562df4f8510e2f75341eb6d168af290511c4b2d8": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Run a Workers AI model POST /accounts/{account_id}/ai/run/{model_name} https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model_name} Runs the Workers AI model specified in the URL path. Send the model's inputs directly in the request body, without a model/input/options wrapper. Accepts model-specific JSON or binary input. The response format depends on the model and the requested output. See the model catalog for supported models and their input formats. Accepted token permissions (at least one required): AI Search Index Engine , Auto Rag Write Run Engine , Workers AI Write , Workers AI Read . Terraform This operation is not implemented in Terraform. Authorization One of the following: API Token { 1 property } Authorization HTTP Bearer required Authorization: Bearer The preferred authorization scheme for interacting with the Cloudflare API. Create a token . } API Email + API Key { 2 properties } X-Auth-Email API key in header required X-Auth-Email: The previous authorization scheme for interacting with the Cloudflare API, used in conjunction with a Global API key.",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:14+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4408
   },
   "314c5a717ed6865f44b253f938378218a81bf993ff8d87c8ab1a9d70028d1fb1": {
     "access_status": "available",
@@ -37719,7 +37799,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-01T15:59:22+00:00",
+    "checked_at": "2026-12-09T11:10:18+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -38861,6 +38941,33 @@
     "weak_generic_terms_found": [],
     "word_count": 2495
   },
+  "4e49900a328429828f2801d06c0add0004fa818c6d71c80a309d4c514eb66e7e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Greece flag. Image: Getty Images via Unsplash Greece takes tax portal offline amid investigation into cyberattack Greek authorities are investigating a cyberattack targeting state IT infrastructure that supports the country\u2019s online tax services and hundreds of other government applications. The attack, detected Friday, prompted security measures across government systems, with Greece\u2019s online tax portal, myAADE, temporarily taken offline for nearly three hours on Saturday. Demosthenes Anagnostopoulos, Greece\u2019s secretary-general for information systems and digital governance, told public broadcaster ERT News on Sunday that the attack was ongoing and that authorities were focused on maintaining government services and protecting citizens\u2019 personal information. Officials have so far found no evidence that citizens\u2019 personal data was leaked and have not identified who was behind the attack. Greece\u2019s Ministry of Digital Governance said on Friday that the authorities were working with the National Cybersecurity Authority and other government agencies to determine the nature and scope of the incident. In a separate statement on Saturday, the secretariat attributed the nearly three-hour suspension of online tax services to infrastructure upgrades, without explicitly linking the disruption to the cyberattack. As of Monday, Greek authorities were advising citizens to change their...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:08+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "cybercrime"
+    ],
+    "word_count": 1398
+  },
   "4e5dbb88fca0a1756ed34d6cff845414b7e37c525afa5352da7e7363b80f0334": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -39104,7 +39211,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "US judge bars lawyers from using AI in her courtroom Sign up now: Get ST's newsletters delivered to your inbox A lawyer had repeatedly used AI on his phone to respond to nearly all of the judge\u2019s questions. PHOTO: REUTERS Published Dec 01, 2026, 08:00 PM Updated Dec 01, 2026, 08:02 PM Set as preferred source Listen Summarise Judge Nancy Rosenstengel barred AI use in her East St Louis courtroom after a lawyer relied on a chatbot during an employment hearing. She said lawyers and self-represented litigants must not use AI in arguments or trial, because tools like ChatGPT and Claude are not licensed attorneys. The ruling reflects wider court concerns about AI errors, false citations and poor legal work, after other cases led to fines and sanctions. AI generated NEW YORK - An American judge has barred people from employing artificial intelligence (AI) to craft responses in her courtroom after a lawyer repeatedly used a chatbot during a hearing. AI has made its way into courts with growing use in American legal cases, but the technology has also been blamed for false legal citations, far-fetched case precedents and flat-out fabrications. United States District Judge Nancy Rosenstengel said in an order on Nov 30 that her court in East St Louis, Illinois, had updated its guidelines to \u201creflect what it previously thought went without saying\u201d. Under \u201cno circumstances shall an attorney...",
     "cache_version": 10,
-    "checked_at": "2026-12-01T15:59:11+00:00",
+    "checked_at": "2026-12-09T11:10:10+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -41403,6 +41510,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1626
+  },
+  "53ab1a1f4327db48bb0ebf577c559221f80dde102a7038f7f9a7bc62d2ac8276": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US intelligence chief warns of Iran plots if spy law not passed Sign up now: Get ST's newsletters delivered to your inbox US Director of National Intelligence Jay Clayton stressed the urgency of the timeline in light of a required court review that typically takes at least 30 days. PHOTO: AP Published Dec 09, 2026, 11:12 AM Updated Dec 09, 2026, 11:41 AM Set as preferred source Listen Summarise US intelligence chief Jay Clayton warned that Iran-backed plots could rise if Congress does not renew Section 702 spy powers by year end. Section 702 lets agencies intercept non-Americans\u2019 overseas communications and is seen as vital for national security, but critics say it risks Americans\u2019 privacy. Clayton said the law\u2019s expiry would sharply raise risks at home and abroad, and officials want reauthorisation in the defence Bill or another fast-moving law. AI generated WASHINGTON \u2013 US director of national intelligence Jay Clayton said Iran-sponsored actors would be more likely to ramp up plans for lethal attacks targeting US citizens if a key spy powers tool is not reauthorised by Congress before the end of 2026. Clayton issued the warning at a news conference alongside Treasury Secretary Scott Bessent about measures to pressure Iran\u2019s economy. He and other intelligence community chiefs reportedly urged lawmakers last week to include the reauthorisation in another Bill. \u201cThere is lethal...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:11+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1566
   },
   "53ac4a4e974e9f10b01db0e0519503328f5b2a44a847fdb49a7223cbbd32e138": {
     "access_status": "available",
@@ -44529,6 +44660,30 @@
     "weak_generic_terms_found": [],
     "word_count": null
   },
+  "59862d5af5f2de6609467bac8f18aaf0a3880e7a8c25807f9174d70d1747c7ac": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump\u2019s combative communications chief, Steven Cheung, to leave White House Sign up now: Get ST's newsletters delivered to your inbox Steven Cheung is the latest in a series of high-profile staff departures following heavy Republican losses in the US midterm elections. PHOTO: REUTERS Published Dec 09, 2026, 05:00 AM Updated Dec 09, 2026, 09:55 AM Set as preferred source Listen Summarise Steven Cheung said on X he will leave the White House at the start of the new year after two years there and 10 years with Donald Trump. Cheung was a key Trump aide and a sharp online defender, known for attacking critics and helping shape the White House\u2019s combative social media style. His exit adds to a wave of staff changes after Republican midterm losses, with Susie Wiles, Karoline Leavitt and others also leaving or moving on. AI generated WASHINGTON - White House communications director Steven Cheung, famed for his abusive put-downs of President Donald Trump\u2019s critics on social media, said on Dec 8 he was leaving the job. A distinctive presence at Trump\u2019s side for the past decade, Cheung is the latest in a series of high-profile staff departures following heavy Republican losses in the US midterm elections. \u201cAfter two wonderful years at the White House, and 10 years with President Trump, I have decided at the beginning of the new year to leave the White House for the private sector and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:12+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1945
+  },
   "59a166d32f9d4f6d685026e5cb358fa5ab8433100e723f94c26fd59a6d6036d3": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -44592,6 +44747,33 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1290
+  },
+  "59a759bf7d9d2907f82766b0225c1f3f9504fa2ed8e2a9233b0f9680fe0adfb7": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Protect traffic with post-quantum encryption on Cloudflare Cloudflare protects traffic with post-quantum encryption today. On proxied websites and APIs, Cloudflare automatically negotiates hybrid key exchange with compatible clients when TLS 1.3 is enabled. For origins, workforce connections, and network tunnels, the protection in use depends on how you connect and what the other endpoint can negotiate. Use this guide to verify where your traffic already uses post-quantum encryption and configure the connections that still need it. For the underlying technology, refer to Post-quantum cryptography . For current coverage, refer to PQC in Cloudflare products . Websites and APIs When Cloudflare serves your website or API, the visitor connection and the connection to your origin are protected separately. Start with the traffic reaching Cloudflare, then check how Cloudflare connects to your origin. This lets you see where post-quantum encryption is already in use and where a configuration change would help. Check visitor traffic Select your zone and go to Analytics > HTTP Traffic .",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:14+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 4223
   },
   "59c362b4ef9c9d09f903ce58e95484b8bba9e882b6ffd2ddb029303bda3bcf9c": {
     "access_status": "available",
@@ -47104,6 +47286,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1503
+  },
+  "5ec2f0d5af02841ff455b48b9075b238ea61d4cb60d8241c377c92c27ab0894d": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 8, 2026 Updates to R2 pricing in 2027 R2 R2 Standard storage pricing is changing from $0.015 per GB-month to $0.0185 per GB-month. As hardware costs rise globally, this change lets Cloudflare keep offering R2 without egress fees, delivered over Cloudflare's global network. What is changing New pay-as-you-go subscriptions: If you subscribe or re-subscribe on or after January 1, 2027, you pay $0.0185 per GB-month from the start. Existing pay-as-you-go subscriptions: If your subscription started before January 1, 2027, you keep the $0.015 per GB-month rate until March 15, 2027, then pay $0.0185 per GB-month. Contract customers: You keep your current contract rates until your contract renews. All other R2 rates stay the same, and egress stays free. Item Current New Effective Standard storage $0.015 / GB-month $0.0185 / GB-month January 1, 2027 for new pay-as-you-go subscriptions, March 15, 2027 for existing pay-as-you-go subscriptions. Current contract rates apply until renewal. Infrequent Access storage $0.01 / GB-month $0.01 / GB-month No change Class A operations Standard: $4.50 / million requests, Infrequent Access: $9.00 / million requests Standard: $4.50 / million requests, Infrequent Access: $9.00 / million requests No change Class B operations Standard: $0.36 / million requests, Infrequent Access: $0.90 / million...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:09+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 833
   },
   "5edae8f56914045e6b74738908f482373f9244e5266cf45df6e9695b4087e872": {
     "access_status": "available",
@@ -55307,6 +55513,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2195
   },
+  "6ef24d1ec077b50b36ced80a3ee0bbb85d707ac48744383045e778026de2b903": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Please enable JS and disable any ad blocker",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:15+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 8
+  },
   "6ef256cb8ac08afa9444cba91801f73d2c1a650720be5f208a3cd68969fbcbd1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -56832,6 +57062,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 879
+  },
+  "72588a8e1c26e360c5bdeaa49763af609b67919cc08edd6bcc826016570f0ee8": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump says he does not think Putin will attend G20 summit Sign up now: Get ST's newsletters delivered to your inbox Published Dec 05, 2026, 05:51 AM Updated Dec 05, 2026, 05:51 AM Set as preferred source Listen WASHINGTON, Dec 4 - US President Donald Trump said on Friday he did not believe Russian President Vladimir Putin would attend the G20 summit in Florida later this month, while Russia announced that Foreign Minister Sergey Lavrov would lead its delegation. Putin's absence from the December 14-15 gathering could dampen any prospects for a breakthrough in Russia's war in Ukraine despite US-mediated efforts to arrange a ceasefire in the nearly five-year-old war. Trump told reporters at the White House that Russia and China will be represented at the summit. Chinese President Xi Jinping, who hosted a summit with Trump and Putin in China last month, is expected to attend. The Russian embassy in Washington later announced on social media that Lavrov would head the Russian delegation. Trump said an additional 14 or 15 nations would be represented at the summit beyond the Group of 20 countries. \"Every country wants to be there,\" he said. Russia's inclusion in a meeting of G20 finance leaders in Asheville, North Carolina, in August irked some of the diplomats at that gathering, where a key point of tension was Russia's ongoing war against Ukraine. Trump envoys Steve Witkoff and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:13+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 960
   },
   "7259ec8a6b2e6d8210b7527cb02241c23d0d528c06bfc9e6a71c81ebfdf24a78": {
     "access_status": "unknown",
@@ -60454,6 +60708,30 @@
       "fraud"
     ],
     "word_count": 1585
+  },
+  "796c1ab27979fe2421ecc1898ebfe9ac55e40da78cdadc13c4effdbd455d1f64": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Wall Street indexes advance as tech rebounds, investors await Fed decision Sign up now: Get ST's newsletters delivered to your inbox Traders working on the floor of the New York Stock Exchange, in New York City, on Dec 7. PHOTO: AFP Published Dec 09, 2026, 05:50 AM Updated Dec 09, 2026, 06:35 PM Set as preferred source Listen Summarise Wall Street rose as investors bought tech stocks again before the US Federal Reserve\u2019s Dec 9 decision. The Dow, S&P 500 and Nasdaq all closed higher. Microsoft, Apple, Amazon and Cisco helped lift the market. Nvidia still fell, while investors waited for its delayed 10-Q report and signs on AI demand. Stocks moved on company news too. Tesla fell after a downgrade, Toll Brothers dropped on weak profit, and JPMorgan said it was checking social media claims of a data breach. AI generated NEW YORK - Wall Street\u2019s main indexes closed higher on Dec 8, led by Nasdaq as investors returned to technology stocks after recent declines while awaiting the US Federal Reserve\u2019s next policy decision on Dec 9. The S&P 500 information technology index rose 1.4% led gains among the S&P 500 index\u2019s 11 major industry sectors after selling off recently due to concerns about the sustainability of AI growth. Heavyweight Nvidia gave up earlier gains to close down 0.8% for its fifth straight loss, but the AI chip leader slowed its declines after a more than 16% drop over...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:09+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2927
   },
   "7979bd4ab37ae309792c61812314695742a0812584e034b7f4350db0afbc0784": {
     "access_status": "available",
@@ -69287,6 +69565,30 @@
     ],
     "word_count": 17916
   },
+  "8ac136c4c05a8e6039f128a1e2ebd26c8a177a32ea417e063fe55d2ff0eb2484": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump offers to aid NYC with crime after fatal subway attack Sign up now: Get ST's newsletters delivered to your inbox A 42-year-old Chinese immigrant chef died after he was beaten aboard a train and on a subway platform on Nov 25. PHOTO: AP Published Dec 08, 2026, 10:25 AM Updated Dec 08, 2026, 04:01 PM Set as preferred source Listen Summarise Trump offered federal help to fight subway crime in New York after the fatal beating of Brooklyn chef Liang Jiecai, linking it to his crime crackdown in Washington. Mayor Zohran Mamdani said Trump agreed to visas for Liang\u2019s relatives and for families of people killed in a Brooklyn building collapse, while he thanked him for both requests. The attack has fuelled protests and calls for more patrols, as NYPD data show subway crime rose 3.9% through November even while citywide major crime fell 6.2%. AI generated NEW YORK \u2013 US President Donald Trump offered to help New York City combat subway crime after the fatal beating of a Brooklyn restaurant worker sparked renewed scrutiny over safety on public transit. Trump said the federal government was prepared to intervene in New York to address violence on public transit and elsewhere in the city, pointing to what he described as the success of his crime crackdown in Washington. \u201cIf Mayor Mamdani would call, we will act, immediately,\u201d the President wrote on social media. NYC Mayor Zohran...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:13+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1983
+  },
   "8ac16511b77fcd1eda6b8c37e0ad2a79dd9e9992ea12ee72e67c1be58b0b9968": {
     "access_status": "available",
     "anti_scam_relevance": "irrelevant",
@@ -77795,6 +78097,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 6203
+  },
+  "9d820c06c99e72583c2e7f8944c88378d68e67700a70f7387c2115314a8ca438": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump celebrates Kennedy Center Honors that has moved across town Sign up now: Get ST's newsletters delivered to your inbox US President Donald Trump distributes coins to honourees during the Kennedy Center Honors medallion ceremony in the Oval Office of the White House. PHOTO: EPA Published Dec 08, 2026, 10:53 AM Updated Dec 08, 2026, 12:49 PM Set as preferred source Listen Summarise Trump celebrated the Kennedy Center Honors in Washington after winning a court fight that allows the venue to stay closed for renovations. The ceremony moved to Capital One Arena for the first time, and honoured Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell. Trump said repairs are \u201cfully financed\u201d and the centre will become \u201cthe finest performing arts centre anywhere in the world\u201d when work is done. AI generated WASHINGTON \u2013 US President Donald Trump was in the audience on Dec 7 to help celebrate five recipients of Kennedy Center Honors for careers spanning film, theatre and music, just days after he prevailed in a legal fight over the venue\u2019s future when a federal judge ruled that it can stay closed for renovations. The John F. Kennedy Center for the Performing Arts is surrounded by fencing and closed, with Trump saying the planned work could begin soon. That forced the 49th annual Kennedy Center Honors \u2013 recognising Paul Anka, David Foster, Andy Garcia, David Mamet and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:14+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 3531
   },
   "9d879180c8374f3a7b43ca92cb9058f4ca4a1227390009da7bb0944a97dbb580": {
     "access_status": "available",
@@ -87349,6 +87677,30 @@
     ],
     "word_count": 5612
   },
+  "af967a926ee74fba6e7247cd863ffd7c5d38ecc8d17643ef5b10cbbea00307e1": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "OCBC expands SIT partnership for frontier tech; moves 2,000 staff to Punggol Digital District Sign up now: Get ST's newsletters delivered to your inbox The bank and university have partnered to advance research in three areas: applied artificial intelligence, quantum technologies and smart building solutions. ST PHOTO: KUA CHEE SIONG Tan Nai Lun Published Dec 08, 2026, 02:50 PM Updated Dec 08, 2026, 06:21 PM Set as preferred source Listen Summarise \u4e2d\u6587 OCBC has expanded its three-year partnership with SIT to study frontier technologies, including applied artificial intelligence, quantum technologies and smart building solutions. About 2,000 staff are moving into Punggol Digital District, where OCBC will test new ideas and strengthen its culture of experimentation, said group CEO Tan Teck Long. The bank will assess AI prototypes, train staff in quantum-safe systems, and scale successful smart building solutions; OCBC Punggol should house about 4,000 employees by March 2027. AI generated SINGAPORE \u2013 OCBC has expanded its partnership with the Singapore Institute of Technology (SIT) to advance research and innovation in frontier technologies over the next three years. The partnership comes as the bank moves its first cohort of about 2,000 employees into the Punggol Digital District (PDD), the lender said on Dec 8. The extended partnership builds on OCBC\u2019s Analytics and Innovation...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:15+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1433
+  },
   "afacfbadd6232ef95c90487e48a7cce2b19c9bdf920dbb9fba2799d75205ce25": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -90344,7 +90696,7 @@
     "anti_scam_relevance": "irrelevant",
     "article_excerpt": "Content selection saved. Describe the issue below: Orbit : A Framework for Multi-Agent Safety and Security Evaluations Ben Hagag 1,2,3 William L. Anderson 2,4 1 1 footnotemark: 1 Srija Chakraborty 2 Christian Schroeder de Witt 3 1 Carnegie Mellon University 2 MATS Research 3 University of Oxford 4 Cooperative AI Foundation \u2020 \u2020 thanks: Equal contribution. \u2020 \u2020 thanks: Correspondence to: William L.\u02dcAnderson . Abstract Multi-agent LLM systems are increasingly deployed for complex, long-horizon tasks or emerge as a natural consequence of agents interacting in the wild. Yet, they often give rise to significant safety and security risks: the flexible protocols that enable task generalization also expose novel threats, from cascading prompt injection to inter-agent collusion. Progress in defending against these threats has been slowed by a lack of shared empirical infrastructure, which forces bespoke environment development for every new defense and makes standardized comparison impossible. Existing evaluations address isolated threat models or single-agent settings, but none jointly vary attack, defense, and architecture across realistic multi-agent environments. To address this gap, we introduce Orbit , a configurable evaluation framework for empirical multi-agent safety and security research, built on UK AISI\u2019s Inspect. Orbit lets researchers configure communication topologies...",
     "cache_version": 10,
-    "checked_at": "2026-12-01T15:59:14+00:00",
+    "checked_at": "2026-12-09T11:10:14+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "negative_domain_context",
@@ -98475,6 +98827,33 @@
     "weak_generic_terms_found": [],
     "word_count": 1478
   },
+  "c4ef0e680521ce4ed8a83813f846ca585220f50ad0c9f52a7d419ff2954a95ce": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "US soldier bet on Maduro\u2019s ouster while on ship bound for Venezuela, prosecutor says Sign up now: Get ST's newsletters delivered to your inbox Master Sgt. Gannon Ken Van Dyke, the US soldier accused of betting on the ouster of Venezuelan President Nicolas Maduro using inside information, arriving on the first day of jury selection for his trial in New York on Dec 7. PHOTO: REUTERS Published Dec 09, 2026, 06:07 AM Updated Dec 09, 2026, 09:25 AM Set as preferred source Listen Summarise US Special Forces master sergeant Gannon Van Dyke is on trial in New York for alleged insider trading on Polymarket over Venezuela action. Prosecutors say he made 13 trades, staked about US$32,000 and won more than US$400,000 using sensitive information before the operation. His lawyer says the bets used public reports, not secrets, and argues the military did not ban prediction-market wagering at the time. AI generated NEW YORK - A US Special Forces soldier \u2019s bets on the ouster of Venezuelan leader Nicolas Maduro relied on publicly available information, not military secrets, his lawyer said in an opening statement at the soldier\u2019s trial on Dec 8, adding that the military did not prohibit wagering on prediction markets at the time. Gannon Van Dyke, 38, has pleaded not guilty to charges including wire fraud, theft of non-public government information and use of confidential government information...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:10+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud",
+      "trust"
+    ],
+    "word_count": 1803
+  },
   "c502ec937695ed79c4b4077e1d71dbf0a2484fe8048fa642fe1835c0390dc152": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -99207,6 +99586,30 @@
       "trust"
     ],
     "word_count": 5069
+  },
+  "c62c694480a3a9d46672cd46f5a5c10cd55501d15d2068677c1871e827d858b1": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "New York City teens charged with murder of Chinese chef Jacky Liang on subway, China protests killing Sign up now: Get ST's newsletters delivered to your inbox Three suspects repeatedly kicked and punched 42-year-old Chinese immigrant chef Jie Cai Liang in the face and body before fleeing the scene. PHOTO: REUTERS Published Dec 08, 2026, 07:41 AM Updated Dec 09, 2026, 11:10 AM Set as preferred source Listen Summarise Three New York City teens face murder charges after a subway attack killed Chinese chef Jie Cai Liang. The youngest suspect was 12, which raised anger over light punishment. Thousands marched in Brooklyn and across the Brooklyn Bridge to honour Liang. New York Mayor Zohran Mamdani called the attack \u201chorrific and despicable\u201d. China urged the US to stop discrimination and punish the attackers. Officials and politicians also called for safer subways and possible federal help. AI generated NEW YORK \u2013 New York City teenagers face murder charges after assaulting a Chinese man on the subway who later died of his injuries, a case that sparked a weekend demonstration, prompted protest from China, and led to calls to ensure safety for the millions of daily riders of the subway in the largest US city. The youngest suspect was 12 at the time of the attack. Three suspects repeatedly kicked and punched 42-year-old Chinese immigrant chef Jie Cai Liang in the face and body before...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:16+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2699
   },
   "c636ed49ac7d7a6d6be3f46beed6d78684e5d4b157487555a961226ef8f501e2": {
     "access_status": "available",
@@ -112423,7 +112826,7 @@
     "anti_scam_relevance": "adjacent",
     "article_excerpt": "Verified bots A Verified bot is a bot or agent that Cloudflare has confirmed is transparent about who it is and what it does : it represents itself honestly and does not abuse the access that honesty earns. Examples include search engine crawlers, monitoring services, and user-driven agents. Being Verified means a bot or agent meets two bars: Honest self-identification \u00e2\u0080\u0094 it declares who it is deterministically, through a cryptographic Web Bot Auth signature, a published IP list with a stable user-agent, or reverse DNS. Non-abusive behavior \u00e2\u0080\u0094 it obeys robots.txt and crawl directives, maintains reasonable request rates, and has not been observed evading website owner preferences or attacking sites. Classification Cloudflare classifies each tracked bot by its behavior \u00e2\u0080\u0094 what the bot may do on your site. A single bot can have one or more of the following behaviors: Behavior Description Search Crawling to build search indexes or RAG databases. Agent User-directed agents visiting a page on behalf of a human. Training Crawling to train or fine-tune models. Transact Checkout or other transaction actions on behalf of users. Data Collection Price scraping, competitive intelligence gathering, and third-party analytics.",
     "cache_version": 10,
-    "checked_at": "2026-12-01T15:59:10+00:00",
+    "checked_at": "2026-12-09T11:10:09+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -114085,7 +114488,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Unified Billing Unified Billing allows users to call Workers AI and connect to various AI providers (such as OpenAI, Anthropic, and Google AI Studio) and receive a single Cloudflare bill. To use Unified Billing, you must purchase and load credits into your Cloudflare account in the Cloudflare dashboard, which you can then spend with AI Gateway. A 5% fee is applied to all credits purchased through Unified Billing. For example, a $100 credit purchase will result in a $105 charge. Inference pricing from providers is passed through with no markup \u00e2\u0080\u0094 you pay the same per-token rates as you would directly with the provider. Prerequisites Ensure your Cloudflare account has sufficient credits loaded . Ensure you have authenticated your AI Gateway. To use credits for Workers AI, set your gateway's Workers AI Billing setting to Unified billing . Load credits If the dashboard displays a permission notice, contact your account administrator. Request access to purchase credits and configure auto top-up.",
     "cache_version": 10,
-    "checked_at": "2026-11-22T06:38:39+00:00",
+    "checked_at": "2026-12-09T11:10:09+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -114102,7 +114505,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 3502
+    "word_count": 3508
   },
   "e5be207aaba9bec27b95353ade872b533f025dbdd199527c11ab847bf961c0d3": {
     "access_status": "available",
@@ -117393,6 +117796,32 @@
       "trust"
     ],
     "word_count": 7907
+  },
+  "ecfbe39ed56258fe246fb7185e72e265c99b1f4ab6dab046d1076590e6c666d1": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Please enable JS and disable any ad blocker",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:09+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 8
   },
   "ed1534840e01c43c8885c9b9938da88cce9073f27b65625d3ee9ad3286778560": {
     "access_status": "available",
@@ -121917,6 +122346,38 @@
     "weak_generic_terms_found": [],
     "word_count": 162
   },
+  "f617c1e1768b4b2ef67c8a7843b9611b04643b8344b4c1e0a7993744e2800924": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "US alleges Chinese CEO worked with S\u2019pore-based Megaspeed to divert Nvidia technology to China Sign up now: Get ST's newsletters delivered to your inbox Shuwei \u201cSam\u201d Shao (left) and Yih-Shyan \u201cWally\u201d Liaw, seen in a partially redacted photo taken during their visit to a US manufacturer\u2019s office in California, in or around early January 2025. PHOTO: DEPARTMENT OF JUSTICE INDICTMENT Published Dec 09, 2026, 12:48 AM Updated Dec 09, 2026, 06:51 PM Set as preferred source Listen WASHINGTON \u2013 The United States Justice Department on Dec 8 accused a Chinese businessman of working with Singapore-based cloud firm Megaspeed to divert computer servers with Nvidia technology to China in violation of US export laws. The federal indictment alleges that Megaspeed facilitated the diversion of sensitive artificial intelligence technology to China, despite Nvidia chief executive Jensen Huang\u2019s statements to Congress last week that he had seen no evidence of such a diversion. China\u2019s access to American AI chips has come under intense scrutiny following revelations that Jensen Huang had an affair with Alice Huang, a former Megaspeed executive whom US officials have accused of having links to Chinese intelligence, an allegation China denies. Reuters has been unable to reach her for comment. The US authorities have been investigating Megaspeed since 2024 for potential export control violations, the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:11+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 3574
+  },
   "f6187569caf24b33f0ec3d9f95479512822e4d0d67919c49385705c06e17c912": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -121940,6 +122401,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1687
+  },
+  "f63673ada3c50d9b4a7d34604e2e22cb4c92e0c91557be9b6e4ae346d9b59bb1": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 8, 2026 Updated prompt injection detection for AI Security for Apps WAF We have deployed an updated prompt injection detection model for AI Security for Apps, with improved detection of prompt injection attempts. As a result of this improvement, some changes in observed values of cf.llm.prompt.injection_score are expected. For more information, refer to Prompt injection detection . December 8, 2026 Updated prompt injection detection for AI Security for Apps WAF We have deployed an updated prompt injection detection model for AI Security for Apps, with improved detection of prompt injection attempts. As a result of this improvement, some changes in observed values of cf.llm.prompt.injection_score are expected. For more information, refer to Prompt injection detection . Updated prompt injection detection for AI Security for Apps We have deployed an updated prompt injection detection model for AI Security for Apps, with improved detection of prompt injection attempts. As a result of this improvement, some changes in observed values of cf.llm.prompt.injection_score are expected. For more information, refer to Prompt injection detection .",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:08+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "prompt injection"
+    ],
+    "word_count": 186
   },
   "f63fae668ef9643274afa0023c6c1b172adc3fdbb32e8043e522bad610f928ec": {
     "access_status": "available",
@@ -126139,6 +126626,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "fe8458bed64e73d91d565434d99295ce5bf493c75f2bb055baeb215001425dc3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Nobel laureates urge AI lab employees to define limits of AI development Sign up now: Get ST's newsletters delivered to your inbox Dmitry Muratov, Nobel Peace Prize laureate and co-founder of Russian media outlet Novaya Gazeta, and other Nobel laureates have asked AI lab employees to establish, in writing, what would tell them when the tech becomes too dangerous. PHOTO: REUTERS Published Dec 09, 2026, 04:11 AM Updated Dec 09, 2026, 09:46 AM Set as preferred source Listen NEW YORK - Nobel Peace Prize laureate Dmitry Muratov and the leaders of four Nobel Peace Prize-winning anti-nuclear groups are urging employees of AI labs to define their \u201cred lines\u201d for AI development. In an open letter published on Dec 8 and signed by more than 35 scientists, physicians and peace leaders advocating for nuclear disarmament, the group asked for AI lab employees to establish, in writing, what would tell them when the technology becomes too dangerous to continue building. The letter also urged researchers and engineers at AI labs such as Anthropic and OpenAI to speak out or leave the company if the firms cross those limits. The move comes amid growing concerns that self-improving AI systems could soon slip out of human control and end up posing an existential threat to humanity. Current and former researchers at OpenAI and Google have warned that companies are doing too little to protect the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T11:10:15+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1272
   },
   "fe88c2a877a4f13672db8655995754a49c78db1b3c7f9e02b6c966b9ed2ce33e": {
     "access_status": "available",
