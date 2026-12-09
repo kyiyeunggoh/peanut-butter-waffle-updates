@@ -2,38 +2,6 @@
   "runs": [
     {
       "article_type_distribution": {
-        "News report": 2,
-        "Vendor blog": 1
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 24,
-      "failed_constraints": [
-        "missing_technical_platform_product_or_data_source_if_available"
-      ],
-      "final_mix_constraints_satisfied": false,
-      "query_group_distribution": {
-        "current_affairs": 1,
-        "international": 3,
-        "platform_product": 1,
-        "psychology": 16,
-        "singapore_sea": 3
-      },
-      "shortlist_count": 6,
-      "source_domain_distribution": {
-        "channelnewsasia.com": 1,
-        "straitstimes.com": 2,
-        "technologyreview.com": 1,
-        "therecord.media": 2
-      },
-      "timestamp": "2026-10-16T04:25:39+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Operational intelligence": 1,
-        "Scam development": 2
-      }
-    },
-    {
-      "article_type_distribution": {
         "Enforcement report": 1,
         "Investigative report": 1,
         "News report": 1
@@ -1375,6 +1343,34 @@
       "used_candidate_cache": false,
       "usefulness_category_distribution": {
         "Scam development": 2
+      }
+    },
+    {
+      "article_type_distribution": {
+        "Advisory / guidance": 1,
+        "Investigative report": 1
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 6,
+      "failed_constraints": [
+        "missing_technical_platform_product_or_data_source_if_available"
+      ],
+      "final_mix_constraints_satisfied": false,
+      "query_group_distribution": {
+        "current_affairs": 1,
+        "platform_product": 3,
+        "psychology": 2
+      },
+      "shortlist_count": 2,
+      "source_domain_distribution": {
+        "interaksyon.philstar.com": 1,
+        "wired.com": 1
+      },
+      "timestamp": "2026-12-09T16:32:43+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Operational intelligence": 1,
+        "Scam development": 1
       }
     }
   ]

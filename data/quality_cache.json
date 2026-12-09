@@ -820,6 +820,35 @@
     "weak_generic_terms_found": [],
     "word_count": 13
   },
+  "01bdf114606d12d7ade0ad06f74b77d3ea9a9721dfe8949a3192b9658de1f0e1": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data He Lu Zhiren Gong Fuyao Zhang Tianbing Xia Yufan Huang Wei Yang Bryan Lim \\corresponding Ran Yan \\corresponding Abstract Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifacts in this stream, such as a gap while a vessel sits idle, routinely resemble genuine anomalies. Mistaking one for the other raises false alarms until real anomalies go unnoticed. Existing maritime language models answer questions over cleaned or prepared data, and general agent benchmarks score task completion. Whether an agent can tell the two apart over raw AIS has not been tested. We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. Its 380 cases are drawn from one year of real vessel traffic, with each case spanning up to several days. The records stay hidden behind callable tools, scoring covers the tool-use process as well as the answer, and three levels separate perception, judgment, and action on the same evidence.",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "llm_adverse_use_benchmark",
+    "research_relevance_score": 65,
+    "research_reputation_signals": [
+      "institution_domain:ntu.edu.sg"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 17099
+  },
   "01c60598ed898acdafca0b2f8b49c13a6ae6c684d5e3182fb1c56420ab7736c6": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -2497,6 +2526,51 @@
     "weak_generic_terms_found": [],
     "word_count": 0
   },
+  "0489f04c266f325f42c9d551be5807cd6182974cc54383865d00b188dfcb749c": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Evaluating AI Providers\u2019 Frontier Safety Frameworks Lily Stelling \u2020 \u2020 thanks: Work done while at SaferAI. Affiliation: SaferAI Email: lily@safer-ai.org Malcolm Murray \u2020 \u2020 thanks: Corresponding author: malcolm@safer-ai.org Affiliation: SaferAI Email: malcolm@safer-ai.org Bruno Galizzi Affiliation: SaferAI Email: bruno@safer-ai.org Max Schaffelder Affiliation: SaferAI Email: max@safer-ai.org Sim\u00e9on Campos Affiliation: SaferAI Email: simeon@safer-ai.org Henry Papadatos Affiliation: SaferAI Email: henry@safer-ai.org Abstract Following the AI Seoul Summit in 2024, twelve AI companies published frontier AI safety frameworks (Frameworks) outlining their approaches to managing catastrophic risks from advanced AI systems. Emerging legislation increasingly treats these Frameworks as external accountability mechanisms, incorporating them into reporting requirements. But what do the Frameworks actually commit each company to do? This study assesses 12 Frameworks, using 65 weighted criteria, across four dimensions: risk identification, risk analysis & evaluation, risk treatment, and risk governance. Our criteria adapt established risk management principles from other high-risk industries (e.g. aviation, nuclear power) to the frontier AI context, following Campos et al. (2025) Campos et al. (2025) .",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:33+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": "generic_fraud_ml",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_fraud_ml",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [
+      "institution_domain:mit.edu"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [
+      "organized crime"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "deception",
+      "prompt injection",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "cybercrime",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 260965
+  },
   "048b70e746c09243de734a005d7935fe020a4ec3e3426382e08e4b79ebba1abf": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -3101,6 +3175,34 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": null
+  },
+  "059b1f07d8952c4228d15aa6f305000d2c2fa3dd214894a1057a36cda246652e": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Share site and page insights Share site and page insights is a setting that controls whether Cloudflare shares insights about your domain and its pages with search and AI services. Insights help those services discover your pages and keep up as they change. The goal is for more of your pages to be found, with fewer wasted requests to your site. Search and AI services need to decide which pages to discover, when to revisit them, and where to focus their crawling. They may not know about every page on your domain, such as a new product page or a page describing a tool you offer to agents. They also may not know when a page they have already seen has changed, for example after a price update. Site and page insights give participating search and AI services additional information to help make those decisions. This can help those services find pages they are missing, identify pages worth revisiting, and prioritize their crawling. What happens when insight sharing is on When sharing is on for your domain, Cloudflare shares insights about the domain and its pages with recipients. Insights are metadata.",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "phishing",
+      "identity",
+      "trust"
+    ],
+    "word_count": 4017
   },
   "059d5ea30ed52961181e65cfcba95c149c5bacd82f842c73e4686846e482c907": {
     "access_status": "unknown",
@@ -11407,6 +11509,30 @@
     ],
     "word_count": 8096
   },
+  "160024280d4fe6f68dc9d20ecf070d6eb6d5e0346cc08ab7f7fca9ec3bb819fb": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Singapore\u2019s Temasek plans to add AI exposure after stock sell-off Sign up now: Get ST's newsletters delivered to your inbox Temasek Singapore president Png Chin Yee said the firm\u2019s exposure to AI, at about 8% outside of Singapore, is still quite low. PHOTO: BLOOMBERG Published Dec 09, 2026, 09:58 PM Updated Dec 09, 2026, 10:17 PM Set as preferred source Listen Summarise Temasek sees the US AI stock sell-off as a chance to add exposure, with Png Chin Yee saying the correction is \u201cquite healthy\u201d and valuations are not unreasonable. The Singapore state investor plans to raise AI-related investments from about 8% outside Singapore to as much as 15% by 2031, with the US as a key part of the plan. Other investors warned that heavy US tech and AI concentration could raise bubble risks and make long-term portfolios more vulnerable to sharp market swings. AI generated Singapore\u2019s Temasek Holdings sees the recent sell-off in US artificial intelligence stocks as an opportunity to increase its exposure to the sector, even as other major investors warn about the risks of growing concentration in technology shares. \u201cThis correction in the market has actually been quite healthy and gives us the opportunity to also top up our AI exposure,\u201d Temasek Singapore president Png Chin Yee said at Bloomberg\u2019s Women, Money & Power conference in London. Valuations are not unreasonable, though questions...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1629
+  },
   "160c248c8cf7d850fd458c0438377bece84302335a94c479dbb077cb97debdeb": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -13256,7 +13382,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: \\settocbibname References \\csvreader authors_alphaorder.csvname= \\BeamAuthorName Beam Model Technical Report Thanks: See Section 9 for the full list of authors. Affiliation: Reflection Team Email: research@reflection.ai Abstract Beam is a sparse Mixture-of-Experts (MoE) model with 501.3B total parameters and 23.4B active parameters, specifically built and optimized for coding, reasoning, and agentic workloads. Beam delivers frontier level reasoning, while requiring 3-4x less inference compute than many models of its class. Pretrained on 23.8T diverse, curated, high-quality tokens, Beam features a 1M-token context window achieved through a novel two-stage midtraining phase, built on verifiable, correctness-anchored data. Post-training leveraged a large-scale, fully asynchronous reinforcement learning (RL) campaign across 10.5K GB300 GPUs, generating over 100M rollouts over 4 weeks of training. We believe this is one of the largest scale RL runs conducted by any open lab to date. Across our evaluation suite, capabilities continued to improve as we increased RL compute, with no sign of a plateau. Supported by deep hardware-model co-design, FP8/NVFP4 quantization, and a 1.93B-parameter speculative decoding drafter (DFlash 2), Beam maximizes serving throughput with efficient, flexible deployment. Averaged across conversation turns...",
     "cache_version": 10,
-    "checked_at": "2026-11-25T08:22:39+00:00",
+    "checked_at": "2026-12-09T16:32:36+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -15180,6 +15306,54 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3118
+  },
+  "1e00a8c7157d68f2f880e7c31039112c2a5b38f13d64d7c253a2b430f192fb57": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "He had been lured from India to the Golden Triangle region of Laos with a fake job offer, then trapped and forced to work in a crypto scam compound, becoming one of the hundreds of thousands of enslaved laborers across Southeast Asia coerced into extracting fraudulent investments from Western victims. But Muzahir had other plans: He told me he was determined to leak his captors' secrets and escape. Muzahir would ultimately risk his life to send me dozens of the compound's scam scripts and guides, photos, videos, and screen recordings of its internal WhatsApp chats that we at WIRED converted into thousands of pages of chat logs revealing the internal workings of the compound at a level of detail never seen before. When Muzahir later freed himself from the compound and returned home, he might have felt he'd done more than enough to combat the scam and human trafficking epidemic that has funneled tens of billions of dollars a year from victims to Chinese organized crime. Instead, he's spent the last year working\u2014often unpaid\u2014as a freelance scam-fighting public speaker, researcher, investigator, and even as the co-developer of a video game designed to put players into the experience of an enslaved scammer in a compound on the other side of the world. \u201cMy mom and dad, when I was a child, told me to always choose the right path, and that when you start something in your life, when...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:32+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "fake job",
+      "scam compound"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "fake job",
+      "scam compound"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "fake job",
+      "scam compound"
+    ],
+    "technology_modus_terms_found": [
+      "organized crime"
+    ],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scam compound"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybersecurity",
+      "fraud"
+    ],
+    "word_count": 3888
   },
   "1e05530ab5fd7d70ef308e911ac3b2514403f16aa43a928e83612489ea082715": {
     "access_status": "available",
@@ -54375,6 +54549,32 @@
     ],
     "word_count": 3528
   },
+  "6ce97be68d99c16ccdc0af0ab244ed3ff2d2186b02c7840aea082bbf0061fdaa": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "She was joined by two acquaintances she\u2019d been chatting with on Signal . They were planning to meet up with three others from their group chat at a remote campsite, completely unplugged for the weekend. It had been a tumultuous year in Los Angeles, and Lai, who worked at a local climbing gym, appeared to spend much of it feeling upset and powerless. In January, the Eaton Fire decimated the area near where she grew up. Five months later, ICE agents descended on the neighborhood where she worked. Lai uploaded to Instagram a video of trucks carrying officers in military-like vests and helmets, captioning it: \u201cWhat BS. Are we all just paying them to oppress us?\u201d Now, Lai was on the open road, the hard year drawing to a close. She and her crew had packed the usual gear for a camping trip\u2014tents, tarps, food, and water\u2014along with, federal prosecutors would later allege, some not-so-standard additions: PVC pipes, charcoal, and potassium nitrate. \u201cWhat we\u2019re doing will be considered a terrorist act,\u201d one of Lai\u2019s passengers, 31-year-old Audrey Carroll, allegedly said at one point during the two-hour drive. The comment, according to a criminal complaint, was covertly recorded by Lai\u2019s other passenger: a paid informant working for the FBI.",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity"
+    ],
+    "word_count": 21768
+  },
   "6cf02ceb45a0582e773e848d1f0d6b6d29d5d01908a29ad47c89d84432c6b864": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -56964,6 +57164,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1994
+  },
+  "720862010d8e52bbdb5152c6b9200be54b2b50365574e7b79d9a3abbe6af812f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Spotify to lay off 400 employees, more cuts possible in 2027 Sign up now: Get ST's newsletters delivered to your inbox Spotify\u2019s revenue was up 16% from a year earlier at \u20ac4.97 billion (S$6.98 billion). PHOTO: AP Published Dec 09, 2026, 05:01 PM Updated Dec 09, 2026, 07:26 PM Set as preferred source Listen Summarise Spotify will cut 5% of its staff, about 400 jobs, in a major reorganisation. The co-CEOs said the industry faces its biggest shift since piracy and mobile. More cuts may follow in 2027, with around 250 roles affected after workers\u2019 council talks. Spotify will close its Netherlands office and cut engineering in Germany. The company will focus talent in major cities and form LTeam for long-term strategy. It said the business is strong, with 788 million users and revenue up 16% to \u20ac4.97 billion. AI generated Stockholm \u2013 Music streaming giant Spotify said on Dec 9 that it would reduce its number of employees by 5%, representing around 400 jobs, as part of a broad reorganisation, and warned more cuts could come in 2027 . \u201cOur industry is going through its biggest shift since piracy and the move to mobile,\u201d co-CEOs Alex Norstrom and Gustav Soderstrom said, amid growing concern across the music industry over the impact of AI-generated content overwhelming streaming catalogues. Concerns have grown across the music industry over the impact of AI-generated content...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2271
   },
   "720896bd395d405425970f164c54c0bcce6785300114b35ce8c37f0cad4ccf54": {
     "access_status": "available",
@@ -89505,6 +89729,32 @@
     "weak_generic_terms_found": [],
     "word_count": 129
   },
+  "b2cc9dc9ae72dcef65d2330c272d3c9296ec61c477dd191d8432c4ab90d84b47": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says Sign up now: Get ST's newsletters delivered to your inbox Trump Media CEO Kevin McGurn is courting a new crop of customers to sign up for faster access to the US President\u2019s Truth Social posts. PHOTO: REUTERS Published Dec 09, 2026, 07:14 PM Updated Dec 09, 2026, 11:51 PM Set as preferred source Listen Summarise Trump Media is expanding Truth API, selling faster access to Trump\u2019s posts to news outlets, brokers and AI firms. McGurn said it is moving \u201cfrom Wall Street to Main Street\u201d. The company faces criticism and legal pressure. Democrats and media groups call the paid feed unethical, and Intercept Media and the Freedom of the Press Foundation have sued over Truth Social posts. Trump Media is also broadening into Truth+, Truth.Fi and other deals, while losses and falling bitcoin prices weigh on finances. A shareholder vote on the TAE Technologies merger is due on Dec 14. AI generated NEW YORK \u2013 Donald Trump\u2019s media company is courting a new crop of customers to sign up for faster access to the US President\u2019s Truth Social posts as part of a plan to expand the business before the end of his presidency in January 2029, its top executive said. Trump Media & Technology Group has been in discussions with retail trading brokerage firms, tech companies employing AI agents and news publishers about...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 3693
+  },
   "b2e7ca2ca51e7b971f71f6eb93f11695097115cf4c1218a3be8211c87747960a": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -111033,6 +111283,32 @@
     "weak_generic_terms_found": [],
     "word_count": 3884
   },
+  "de8f7ff9e0ff7141ab958f6daa0a2a553b2743821f9041b1e4577e159777daa1": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Microsoft seeks limits on \u2018most dangerous\u2019 AI capabilities Sign up now: Get ST's newsletters delivered to your inbox Microsoft president Brad Smith said AI technology is \u201cmoving faster than our collective ability to keep the public safe\u201d. PHOTO: REUTERS Published Dec 08, 2026, 11:11 PM Updated Dec 08, 2026, 11:18 PM Set as preferred source Listen Summarise Microsoft wants governments to limit advanced AI models and ban tools that can break encryption, as Brad Smith says AI is moving faster than public safety rules. Smith urged new laws, model checks and cloud provider controls, and said AI should face limits like nuclear power and biology. Microsoft will push for stronger AI safety laws in Washington and more global cooperation, but its stance clashes with Donald Trump\u2019s hands-off approach. AI generated Microsoft called on governments to control the development of cutting-edge artificial intelligence models, including by banning the rollout of technology that could break encryption, adding to a growing chorus of voices calling for stronger regulation. AI technology is \u201cmoving faster than our collective ability to keep the public safe\u201d, Microsoft president Brad Smith wrote in a sweeping, 5,000-word blog post published on Dec 8. New laws should restrict what developers of AI tools can build and launch, and limit systems\u2019 ability to improve without human intervention, according...",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1929
+  },
   "de91184318f85d6fcd15323915ecc5123ef6dad0ac9aac41b7bd27e4e58c5da0": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -111127,6 +111403,48 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 173
+  },
+  "dea310f71f39d89ee3ef5b1647a471f5417fbf3f2c127b198f2cf86a6c9ce196": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Share Facebook Twitter Screengrab from a video posted by Grace Gelig Asaja on Facebook (grace.gelig.asajar via Facebook) SPONSORED ARTICLES How logistics industry experts plan to \u2018move forward\u2019 after COVID-19 Reasons why Filipinos love Korean culture and products Why Batangas is the destination for budget-friendly family holidays A video of an elderly woman nearly falling for an alleged e-wallet scam sparked a reminder for Filipinos to help protect their older loved ones from financial fraud. An X (formerly Twitter) user on Wednesday, October 28, reshared a Facebook clip that captured the moment someone tried to scam a senior by persuading her to send him money through GCash. The senior went to a neighborhood store to ask about a possible transaction on the e-wallet app, bringing her mobile phone, with a man on speaker during a call. The senior then asked the seller to speak with the caller about the transaction. The caller told the seller they wanted to do a P20,000 \u201ccash in\u201d transaction. The seller then asked the senior if she had that amount. The senior paused, but the caller said the seller did not know how to do that kind of transaction. \u201cNaghihingi man ng pera sa iyo! Alis ka diyan, hindi marunong \u2018yan!\u201d the caller said. \u201cIkaw ang tumigil, scammer ka, ang aga-aga, walang hiya ka.",
+    "cache_version": 10,
+    "checked_at": "2026-12-09T16:32:39+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "financial fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "financial fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "financial fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 1135
   },
   "deb729e7675188d55cfbba585ac9dbf0a4346a479e423d27c2da9042ff792698": {
     "access_status": "available",
