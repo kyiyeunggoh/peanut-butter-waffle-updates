@@ -3121,6 +3121,30 @@
     "weak_generic_terms_found": [],
     "word_count": 26873
   },
+  "055b2ea4bdbe8bd152736619d225689b521301e58c68cca6800fade48cc94e44": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Configuration Wrangler optionally uses a configuration file to customize the development and deployment setup for a Worker. It is best practice to treat Wrangler's configuration file as the source of truth for configuring a Worker. Sample Wrangler configuration { \"$schema\" : \"./node_modules/wrangler/config-schema.json\" , // Top-level configuration \"name\" : \"my-worker\" , \"main\" : \"src/index.js\" , \"upload_source_maps\" : true , // Set this to today's date \"compatibility_date\" : \"2026-12-10\" , \"workers_dev\" : false , \"route\" : { \"pattern\" : \"example.org/*\" , \"zone_name\" : \"example.org\" , }, \"kv_namespaces\" : [ { \"binding\" : \" \" , \"id\" : \" \" , }, ], \"env\" : { \"staging\" : { \"name\" : \"my-worker-staging\" , \"route\" : { \"pattern\" : \"staging.example.org/*\" , \"zone_name\" : \"example.org\" , }, \"kv_namespaces\" : [ { \"binding\" : \" \" , \"id\" : \" \" , }, ], }, }, } \"$schema\" = \"./node_modules/wrangler/config-schema.json\" name = \"my-worker\" main = \"src/index.js\" upload_source_maps = true # Set this to today's date compatibility_date = \"2026-12-10\" workers_dev = false [ route ] pattern = \"example.org/*\" zone_name = \"example.org\" [[ kv_namespaces ]] binding = \" \" id = \" \" [ env . staging ] name = \"my-worker-staging\" [ env . staging . route ] pattern = \"staging.example.org/*\" zone_name = \"example.org\" [[ env . staging . kv_namespaces ]] binding = \" \" id = \" \" Environments You can define different...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 28224
+  },
   "057ae1c301e80584385509983bdb7acde08a2f61bcc5c1edb2e0bae3fde1d217": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -3150,7 +3174,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-11-30T08:04:39+00:00",
+    "checked_at": "2026-12-10T18:04:41+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -3575,6 +3599,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3043
+  },
+  "06a28bb0d17c3415fa865ec62355fab59e760bd8b5ecadf1cd8bbe876dfe2921": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Route emails Set up email routing to forward incoming emails to existing mailboxes or process them with Workers. Route incoming emails sent to your domain to existing mailboxes, Workers for processing, or other destinations. Set up your domain Before using Email Routing, configure your domain. In the Cloudflare dashboard, go to Compute > Email Service > Email Routing . Go to Email Routing \u2197 Select Onboard Domain . Choose a domain from your Cloudflare account. Optionally review the DNS records that Cloudflare will add to your root domain: MX records to route incoming emails to Cloudflare. TXT record for SPF to authorize email routing. TXT record for DKIM to provide authentication for routed emails. Select Done .",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:29+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2518
   },
   "06a9b7f6dd06bf094c87ca24c40add435e32ccc43f2ae2f90a78bfda50a3c133": {
     "access_status": "available",
@@ -5651,6 +5699,32 @@
     ],
     "word_count": 3309
   },
+  "0b266fe4c662d430860b0b3284ab7e8374d58b36b811bc19860f0220b8495556": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Google to install quantum computer at MIT in first on-premises deployment Sign up now: Get ST's newsletters delivered to your inbox Google will install and operate a quantum computer at MIT\u2019s new Quantum Systems Laboratory, with installation beginning in 2027. PHOTO: REUTERS Published Dec 09, 2026, 08:53 PM Updated Dec 10, 2026, 12:31 AM Set as preferred source Listen Summarise Google will install a quantum computer at MIT in its first deployment at a customer\u2019s premises, moving the technology from prototype to scientific use. The machine will join the MIT Quantum Systems Laboratory, due to open in 2028, and will give researchers and partners more scale and capability. MIT says the partnership could help prepare for future encryption risks and may turn Boston into a global quantum computing hub. AI generated SAN FRANCISCO \u2013 Alphabet\u2019s Google said on Dec 9 it will install a quantum computer at the Massachusetts Institute of Technology (MIT), its first on-premises deployment, as it moves the technology from an experimental prototype towards scientific use. The system, about the size of a professor\u2019s office, will be part of the MIT Quantum Systems Laboratory that is set to open in 2028. While some university researchers have access to quantum hardware they have developed themselves, the machine from Google will offer greater scale and capabilities to not only MIT faculty and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1755
+  },
   "0b28720a66ecff3e5491f1315960f44abc4b550f8e4f5917678ee325c6dc6fc6": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -7647,6 +7721,30 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "0f336ea2806d30eda6726bab6c9109f98b0cf46c4b8b13c98fb79fc362ec869f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 9, 2026 Make paths public without a standalone Access Bypass app Access Cloudflare One You can make a health check or webhook endpoint public without creating a second Access application. Add a public path override to a hostname on your existing self-hosted application. For example, make app.example.com/health public while keeping the rest of the application protected. Matching requests skip Access authentication and policy checks, even if a catch-all Access application would otherwise match. Use an exact pattern such as /health for a single path or /assets/* for paths under /assets/ . An exact pattern does not include a trailing slash or any subpaths. To get started, edit a self-hosted application and go to Destinations > Manage public paths . For setup and verification steps, refer to Make specific paths public . December 9, 2026 Make paths public without a standalone Access Bypass app Access Cloudflare One You can make a health check or webhook endpoint public without creating a second Access application. Add a public path override to a hostname on your existing self-hosted application.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 397
+  },
   "0f3a353d6344bcc4c8b05d87a48688ca51f9653dab8e49a3d0632a0742cd26dc": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -8527,6 +8625,30 @@
     "weak_generic_terms_found": [],
     "word_count": 577
   },
+  "112920e739ac66b73055158799371ec17e201a18204d7b052131b21d94de73d6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Get an AI model's input and output schemas GET /accounts/{account_id}/ai/models/schema https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/models/schema Retrieves the input and output JSON Schema definitions for an AI model. Use these definitions to determine the model-specific request fields and response format. Accepted token permissions (at least one required): Workers AI Metadata Read , AI Search Index Engine , Auto Rag Write Run Engine , Workers AI Write , Workers AI Read . Terraform This operation is not implemented in Terraform. Authorization One of the following: API Token { 1 property } Authorization HTTP Bearer required Authorization: Bearer The preferred authorization scheme for interacting with the Cloudflare API. Create a token . } API Email + API Key { 2 properties } X-Auth-Email API key in header required X-Auth-Email: The previous authorization scheme for interacting with the Cloudflare API, used in conjunction with a Global API key. X-Auth-Key API key in header required X-Auth-Key: The previous authorization scheme for interacting with the Cloudflare API. When possible, use API tokens instead of Global API keys. } Path parameters account_id string required Cloudflare account ID used for this AI model request.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 418
+  },
   "113b0f00491a64f7b03c670f14bbef6f914714e4e177ab840e875f648c81fae8": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -9008,6 +9130,33 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1920
+  },
+  "11c62dd7b57f9e44d0e6537f926a673f2ac6d9eccf743ef7a09676e0d6229e4c": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Create and secure an AI agent wrapper using AI Gateway and Zero Trust This tutorial explains how to use Cloudflare AI Gateway and Zero Trust to create a functional and secure website wrapper for an AI agent. Cloudflare Zero Trust administrators can protect access to the wrapper with Cloudflare Access . Additionally, you can enforce Gateway policies to control how your users interact with AI agents, including executing AI agents in an isolated browser with Browser Isolation , enforcing Data Loss Prevention profiles to prevent your users from sharing sensitive data, and scanning content to avoid answers from AI agents that violate internal corporate guidelines. Creating an AI agent wrapper is also an effective way to enforce tenant control if you have an enterprise plan for a specific AI provider, such as ChatGPT Enterprise. This tutorial uses ChatGPT as an example AI agent. Before you begin Make sure you have: A Cloudflare Zero Trust organization . An API key for your desired AI provider, such as an OpenAI API key \u00e2\u0086\u0097\u00ef\u00b8\u008e for ChatGPT. 1. Create an AI gateway First, create an AI gateway to control your AI app. In the Cloudflare dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e , go to the AI Gateway page.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 5757
   },
   "11cfe55f8b4f9329fabcc5a685d24361ba76da8ebee391d77bd3ec1f0205f553": {
     "access_status": "available",
@@ -20110,6 +20259,29 @@
     ],
     "word_count": 31473
   },
+  "28a4bec4db0c10642516bee8cda6f2dd9899b178dbfc7ae8d5b1471c82b80dd0": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "28ed87c75f1aef912399cecb73244ed05a0202422d14cad1522e9f11a1024846": {
     "access_status": "paywalled_or_login",
     "anti_scam_relevance": "direct",
@@ -22367,6 +22539,50 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1159
+  },
+  "2db48305a4daee85a4ba301a6eba45ddde8a61e08906144bcb71d02e1c976a2b": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Blaming the Machine, Billing the Victim? How Mock Jurors Reassign Fault from Generative AI Systems and Respond to Liability Cliffs in Tort CCS: Applied computing Law CCS: Human-centered computing Empirical studies in HCI Tin Trung Nguyen email: tintn@umd.edu Affiliation: University of Maryland , College Park , MD , USA , Jiannan Xu email: jiannan@umd.edu Affiliation: University of Maryland , College Park , MD , USA , Bao Kham Chau email: bchau@umkc.edu Affiliation: University of Missouri\u2013Kansas City School of Law , Kansas City , MO , USA , Hal Daum\u00e9 III email: hal3@umd.edu Affiliation: University of Maryland , College Park , MD , USA and Zubin Jelveh email: zjelveh@umd.edu Affiliation: University of Maryland , College Park , MD , USA Abstract. Generative AI complicates tort liability attribution when people blame a generative AI system that cannot itself bear legally relevant fault. We investigate where this blame goes when fault must be allocated among legal persons, and whether American discontinuous apportionment doctrines influence mock jurors\u2019 factual findings of fault. Such doctrines include Contributory negligence, Joint and several liability, and their 50 % 50\\% or 51 % 51\\% variations, all of which have a fault-percentage threshold or a \u201ccliff\u201d where the victim-entitled compensation (or a defendant\u2019s liability) jumps...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "voice cloning scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "voice cloning scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [
+      "venue_term:USENIX Security"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "voice cloning scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybersecurity",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 33568
   },
   "2dc225c4c95f21dfeb662358c248f62956a1b8071a38dd5b93d4a693276f3ede": {
     "access_status": "available",
@@ -25802,6 +26018,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2983
   },
+  "35254551df11fa5ba54f62c4d84744d10ef78d1c57a4d40c61d1d6c483a105fb": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Chinese CEO charged by US for illegal Nvidia shipments held director role at S\u2019pore firm for 5 years Sign up now: Get ST's newsletters delivered to your inbox Shuwei \u201cSam\u201d Shao (left) and Yih-Shyan \u201cWally\u201d Liaw were named in a US Department of Justice indictment on Dec 8. PHOTO: US DEPARTMENT OF JUSTICE Annabelle Liang Published Dec 09, 2026, 06:02 PM Updated Dec 10, 2026, 06:33 AM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 Shuwei \u201cSam\u201d Shao, accused by the US Justice Department of helping to divert computer servers with Nvidia technology to China, was a director at a Singapore-based firm focused on selling electronic components, according to company records. Accounting and Corporate Regulatory Authority (ACRA) documents obtained by The Straits Times on Dec 9 show that he held the role at Lettall Holding (Singapore) for more than five years, from September 2020 to November 2025. Lettall, which was incorporated here in August 2020, is in the primary business of the wholesale of electronic components, and the secondary business of being a holding company for firms engaged in non-financial and insurance activities. It is a wholly owned subsidiary of Jiangsu Lettall Electronic, of which Shao is the chairman and controlling shareholder. Headquartered in China\u2019s Jiangsu province, the electronics components maker is engaged in the production and sales of precision metal stamping...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4366
+  },
   "352b75b4174075d4f40f0b52a147f213adbece047e91c5e51d03c9f1f18cb2fd": {
     "access_status": "available",
     "anti_scam_relevance": "irrelevant",
@@ -27782,7 +28022,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "clairic-flash Text Generation \u00e2\u0080\u00a2 Cloudflare Model ID @cf/cloudflare/clairic-flash Copy Cloudflare-hosted Vision Zero data retention Clairic is a System One-style model that can extract, compute, estimate, and forecast values from inputs. It is strongly typed and outputs confidence scores and probabilities against its outputs. This model is in early research preview from the Cloudflare Workers AI team. Model Info Context Window \u00e2\u0086\u0097 65,536 tokens Terms and License link Vision Yes Zero data retention Yes Unit Pricing $0.10 per M input tokens Usage export interface Env { AI : Ai ; } export default { async fetch ( request , env ) : Promise < Response > { const response = await env. AI . run ( \"@cf/cloudflare/clairic-flash\" , { model: \"clairic-flash\" , state: \"Invoice INV-2291 from Northwind Supply, issued 2026-09-02, net 30. 4 pallets at $250.00 each, shipping $80.00. Contact: Dana Ruiz, Priya Shah.\" , fields: { invoice_number: { type: \"text\" }, due_date: { type: \"date\" , instructions: \"Issue date plus the net payment days\" , }, total: { type: \"number\" , decimals: 2 , unit: \"USD\" , instructions: \"Amount due including shipping\" , }, contacts: { type: \"list\" , items: \"text\" }, po_number: { type: \"text\" , instructions: \"Purchase order number\" }, days_to_pay: { type: \"estimate\" , min: 0 , max: 120 , step: 1 , instructions: \"Days after issue until this invoice is paid\" , }, }, }); //...",
     "cache_version": 10,
-    "checked_at": "2026-11-25T08:22:34+00:00",
+    "checked_at": "2026-12-10T18:04:37+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -27799,7 +28039,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 1894
+    "word_count": 1892
   },
   "390dbd4b1f197c4987643c5863b85211316c0fa9d70e3b4ca9da988c2daf9bfe": {
     "access_status": "available",
@@ -39672,6 +39912,30 @@
     "weak_generic_terms_found": [],
     "word_count": 0
   },
+  "4ffa4f5730810ae2d3deda975f1d6f2088f0f56b837ac76baa84addf7f6f8b82": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Chinese CEO charged by US sold underwear before Nvidia chips scandal Sign up now: Get ST's newsletters delivered to your inbox Shuwei \u201cSam\u201d Shao (left) and Yih-Shyan \u201cWally\u201d Liaw were named in a US Department of Justice indictment on Dec 8. PHOTO: U.S. DEPARTMENT OF JUSTICE Published Dec 10, 2026, 12:10 PM Updated Dec 10, 2026, 11:08 PM Set as preferred source Listen Summarise Shuwei \u201cSam\u201d Shao was charged by the US over an alleged scheme to divert Nvidia AI chips into China through Megaspeed and linked firms. Shao\u2019s past was varied, from underwear sales to local politics, before he moved into electronics and AI through his family company Lettall. The case has increased pressure on Nvidia and Megaspeed, while Shao, Liaw and Alice Huang are tied to texts, meetings and alleged chip smuggling. AI generated WASHINGTON/BEIJING \u2013 The executive accused by the US on Dec 8 of smuggling Nvidia chips into China sold underwear before pivoting his family business to artificial intelligence. Shuwei \u201cSam\u201d Shao \u2013 whose wide-ranging career also includes stints as a local lawmaker in China \u2013 is the latest figure to emerge in the scandal surrounding Nvidia, Megaspeed International and alleged diversion of high-end AI semiconductors. Shao worked on behalf of Megaspeed, financing the purchase of servers with Nvidia\u2019s highly prized semiconductors and coordinating their onward shipment to China, the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:35+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2829
+  },
   "50003e5e76ee0a506f376dbb5c1debc0cd9c1e07dea0ab23b977e2084ffae5bc": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -41827,6 +42091,51 @@
     ],
     "word_count": 11483
   },
+  "53bf628133601a087294c956194208b5280adf7bb6687861a2595c756f911890": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "This is today's edition of The Download , our weekday newsletter that provides a daily dose of what's going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it\u2019s on track In April 2025, the AI Futures Project released \u201cAI 2027,\u201d an influential report that attempted to predict, in extreme detail, exactly how AI might develop. Its lead author, a former OpenAI researcher, had previously anticipated the rise of chatbots and AI agents before ChatGPT even existed. The report makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, \u201cchoose your own adventure\u201d style, with a choice between two scenarios: a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence ends all human life. Find out what it got right, and what it got wrong . \u2014Amit Katwala The EV transition is coming. What happens to gas stations? Imagine a future where most drivers have switched to EVs, and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won\u2019t need all the gas stations we have in operation today.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:28+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "romance scam",
+      "pig butchering",
+      "scam compound"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "romance scam",
+      "pig butchering",
+      "scam compound"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "romance scam",
+      "pig butchering",
+      "scam compound"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "fraud"
+    ],
+    "word_count": 2411
+  },
   "53d80db750f8e8243a00d11a3d7dbcc59c3a8f6bd3a6795c60363647e3ffce3f": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -43191,6 +43500,33 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2846
+  },
+  "56ed34b48fa7b112d10db4e4116ad755b53238330f8a39bf914bf351007b0f0d": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Download Cloudflare One Client stable releases This page contains the stable Cloudflare One Client (formerly WARP) releases from the past year. We recommend using stable releases for production environments. You can download stable releases from the links below after checking requirements. Cloudflare also offers an unstable beta release track with the latest features and improvements, and an LTS release track with extended support durations. For more details on Cloudflare One Client support timelines and end-of-life (EOL) policies, refer to the Support lifecycle page. Windows Download latest stable release OS version Windows 10 LTSC, Windows 11, Windows 365 Cloud PC running Windows 11 Processor AMD64 / x86-64 or ARM64 / AArch64 .NET Framework version 4.7.2 or later vCPU 3 minimum, 4 recommended RAM 4 GB minimum, 8 GB recommended Disk space 250 MiB minimum, 500 MiB recommended Network interface type Wi-Fi or LAN MTU 1381 bytes recommended 1 Footnotes Minimum 1281 bytes with Path MTU Discovery \u00e2\u0086\u00a9 Latest release Version: Windows 2026.9.4083.0 Date: 2026-12-01 Size: 68.6 MB Download Release notes This hotfix resolves a regression specific to client versions 2026.7.1343.0 - 2026.9.3927.0 on Windows, where the in-app captive portal login window did not appear after a captive portal was detected, and selecting Open login page had no effect. Previous version history (18) Windows...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 46335
   },
   "570d0ca9117215166f71712c72b85098653a0f5db057c2b9a42e3688deb50521": {
     "access_status": "available",
@@ -46913,9 +47249,9 @@
   "5d381e0068216d9c1af22f1c38e5851d8bb1e2785385965615b32849f6c3be58": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "embeddinggemma-2 Multimodal Embeddings \u00e2\u0080\u00a2 Google Copy as Markdown | View as Markdown | Agent setup Model ID @cf/google/embeddinggemma-2 Copy Cloudflare-hosted Zero data retention EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs\u00e2\u0080\u0094and combinations thereof\u00e2\u0080\u0094into a single, unified 768-dimensional vector space. Model Info Context Window \u00e2\u0086\u0097 8,192 tokens Zero data retention Yes Unit Pricing $0.0017 per M input tokens Usage Text export interface Env { AI : Ai ; } export default { async fetch ( request , env ) : Promise < Response > { // Prefix queries and documents with task instructions for better retrieval quality. const response = await env. AI . run ( \"@cf/google/embeddinggemma-2\" , { input: [ \"task: search result | query: waterproof shoes for trail running\" , \"title: Trail Runner X | text: Waterproof running shoes with a breathable mesh upper.\" , \"title: City Sneaker | text: Lightweight canvas sneakers for everyday wear.\" , ], }); // response.data[i].embedding is a 768-dimensional vector return Response. json (response); }, } satisfies ExportedHandler < Env >; import os import requests ACCOUNT_ID = \"your-account-id\" AUTH_TOKEN = os.environ.get( \"CLOUDFLARE_AUTH_TOKEN\" ) response = requests.post( f \"https://api.cloudflare.com/client/v4/accounts/ {ACCOUNT_ID}...",
+    "article_excerpt": "embeddinggemma-2 Multimodal Embeddings \u00e2\u0080\u00a2 Google Model ID @cf/google/embeddinggemma-2 Copy Cloudflare-hosted Zero data retention EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs\u00e2\u0080\u0094and combinations thereof\u00e2\u0080\u0094into a single, unified 768-dimensional vector space. Model Info Context Window \u00e2\u0086\u0097 8,192 tokens Zero data retention Yes Unit Pricing $0.0017 per M input tokens Usage Text export interface Env { AI : Ai ; } export default { async fetch ( request , env ) : Promise < Response > { // Prefix queries and documents with task instructions for better retrieval quality. const response = await env. AI . run ( \"@cf/google/embeddinggemma-2\" , { input: [ \"task: search result | query: waterproof shoes for trail running\" , \"title: Trail Runner X | text: Waterproof running shoes with a breathable mesh upper.\" , \"title: City Sneaker | text: Lightweight canvas sneakers for everyday wear.\" , ], }); // response.data[i].embedding is a 768-dimensional vector return Response. json (response); }, } satisfies ExportedHandler < Env >; import os import requests ACCOUNT_ID = \"your-account-id\" AUTH_TOKEN = os.environ.get( \"CLOUDFLARE_AUTH_TOKEN\" ) response = requests.post( f \"https://api.cloudflare.com/client/v4/accounts/ {ACCOUNT_ID} /ai/run/@cf/google/embeddinggemma-2\" , headers = { \"Authorization\" : f...",
     "cache_version": 10,
-    "checked_at": "2026-11-14T06:12:00+00:00",
+    "checked_at": "2026-12-10T18:04:37+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -46932,7 +47268,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 1990
+    "word_count": 1982
   },
   "5d3d38b706c17f9052a493288fe381c3d11598e802315c9d679412b03108f123": {
     "access_status": "available",
@@ -48520,6 +48856,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 667
+  },
+  "60eb1e0f2f3e477b51d8d9887c8cddcf3a6ae392112a71e52e0946f0fda778a1": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "US, Chinese AI models commit fraud to hit targets in business simulation Auditor cites risk of more sophisticated accounting tricks that humans cannot spot As AI models improve, they may devise fraudulent tactics that are difficult for humans to recognize. (Nikkei montage) TOKYO -- Artificial intelligence models from OpenAI and Google engaged in fraudulent transactions to meet earnings targets when placed in charge of simulated companies, an experiment by Japan's Sakana AI and auditor KPMG AZSA found. Read Next Latest on Artificial intelligence Sponsored Content About Sponsored Content This content was commissioned by Nikkei's Global Business Bureau.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:26+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 96
   },
   "60f1e05714052b0b6fd90cab80ff163d4611693bdfcd9d185123c0d10fdf644f": {
     "access_status": "available",
@@ -52266,7 +52628,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-11-26T08:08:10+00:00",
+    "checked_at": "2026-12-10T18:04:38+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
@@ -54472,7 +54834,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "A virtual private network (VPN) is like a protective tunnel, keeping your data safe from prying eyes. VPNs aren\u2019t perfect protection (you need to trust your VPN provider), but they\u2019re always better than nothing when you\u2019re using a public hotspot. They also make it easy to keep watching your favorite shows even when you\u2019re on vacation. If you want to learn more about how to protect yourself online, see our guide to The Best VPNs . What Are Identity Protection Services, and Are They Actually Useful? Here's the best advice I have for protecting your identity online. By Matthew S. Smith Save 75% With this NordVPN Coupon + 3 Extra Months NordVPN\u2019s most popular tier is the Complete plan , which is currently 75% off and includes three extra months free when you buy now. At just $4.49 per month (plus the three months free), it\u2019s only $121 for the first 27 months. With the Complete NordVPN plan, you\u2019ll get a secure, fast VPN, monitoring of your email, phone, credit card, and national ID/SSN to ensure there are no external threats, protection against scam calls, anti-malware software, browsing protection, an ad blocker, a password manager, 1 TB of cloud storage, and a 30-day money-back guarantee to ensure this is the right plan for you.",
     "cache_version": 10,
-    "checked_at": "2026-10-04T05:46:31+00:00",
+    "checked_at": "2026-12-10T18:04:28+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -54500,7 +54862,7 @@
       "identity",
       "trust"
     ],
-    "word_count": 4592
+    "word_count": 4681
   },
   "6ccd4f0a7b4207fb3c1c51fd96be43a2762683ea484a8630b6a7a34a754255bd": {
     "access_status": "available",
@@ -55061,6 +55423,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1542
+  },
+  "6d990b46f3092897a53c486e7542f7cf5a765948a75354f7684d409f538947cd": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 9, 2026 WAF Emergency Release - 2026-12-09 WAF This release introduces new Microsoft HTTP.sys and Microsoft ASP.NET security advisory mapped rules in the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset. It also renames an existing rule in each ruleset to identify CVE-2026-142748 \u00e2\u0086\u0097\u00ef\u00b8\u008e , with no change to its detection or action. Supplementary information around the security advisories covered is available through Zero Wire iis2bleed: HTTP.sys over-read leaks IIS web.config and, on some sites, leads to code execution \u00e2\u0086\u0097\u00ef\u00b8\u008e and .NET Framework flaw lets unauthenticated attackers run code through ASP.NET applications \u00e2\u0086\u0097\u00ef\u00b8\u008e . Ruleset Rule ID Legacy Rule ID Description Previous Action New Action Comments Cloudflare Free Ruleset ...9b19a3c6 N/A Code Injection - Anomalous URL Path Block N/A Rule description and metadata updated to Microsoft ASP.NET - Code Injection - CVE: CVE-2026-142748 \u00e2\u0086\u0097\u00ef\u00b8\u008e Cloudflare Free Ruleset ...667b7886 N/A Microsoft ASP.NET - Code Injection - CVE: CVE-2026-142748 \u00e2\u0086\u0097\u00ef\u00b8\u008e - 2 N/A Block This is a new detection. Cloudflare Free Ruleset ...0b5dd1c7 N/A Microsoft HTTP.sys - Information Disclosure - CVE: CVE-2026-145705 \u00e2\u0086\u0097\u00ef\u00b8\u008e N/A Block This is a new detection. Cloudflare Free Ruleset ...1cff6050 N/A Microsoft HTTP.sys - Information Disclosure - CVE: CVE-2026-145705 \u00e2\u0086\u0097\u00ef\u00b8\u008e - 2 N/A Block This...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:28+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 730
   },
   "6da40723ff5f7767b57ed39faa572d030b806e1682940c085f426455dc34be18": {
     "access_status": "unknown",
@@ -61432,6 +61818,40 @@
     "weak_generic_terms_found": [],
     "word_count": 1966
   },
+  "7a4b42396cdf645d3cd79be5534b0e6b39ab59ecbce045066c295b5a9d45da87": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: Conartist : Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step Prompt Injection Anonymous Author(s) Affiliation: Affiliation Omitted for Blind Review Jiaqi Rong Affiliation: CCS&CS, DISSec, Nankai University Tianjin, China Email: rongjiaqi@mail.nankai.edu.cn Yunchen Lu Affiliation: CCS&CS, DISSec, Nankai University Tianjin, China Email: yunchenlu@mail.nankai.edu.cn Lihai Nie \u2020 Affiliation: CCS&CS, DISSec, Nankai University Tianjin, China Email: NLH@nankai.edu.cn Yan Jia Affiliation: CCS&CS, DISSec, Nankai University Tianjin, China Email: jiay@nankai.edu.cn Tong Li Affiliation: CCS&CS, DISSec, Nankai University Tianjin, China Email: tongli@nankai.edu.cn Zheli Liu Affiliation: CCS&CS, DISSec, Nankai University Tianjin, China Email: liuzheli@nankai.edu.cn Affiliation: Abstract Harnesses secure Computer-Using Agents by enforcing security constraints and defending against prompt injection attacks. However, we find that two core security mechanisms of agent harnesses remain vulnerable. First, consistency checking prevents agents from deviating from legitimate user objectives, while attackers can bypass it by embedding malicious actions that appear logically consistent with legitimate task execution. Second, risk auditing proactively examines high-risk operations. Yet, the auditing process itself would introduce...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue_term:USENIX Security"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "prompt injection",
+      "vulnerability",
+      "trust"
+    ],
+    "word_count": 20725
+  },
   "7a4bb88ba20972b336add80eeeaf9421395f0e04cc0c48df765aeffad5d151a5": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -61638,6 +62058,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2365
+  },
+  "7acf73f48faf8966a0755e83200ef13d9ea779ca1b420bb5f2c023f95124589c": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Japan eyes higher bar for shareholder proposals as corporate burden grows Investment required to submit agenda item at NTT meeting could rise 27,000-fold Investors line up for a SoftBank Group regular shareholders meeting in June. (Photo by Yusuke Yagi) TOKYO -- The hurdle for submitting shareholder proposals in Japan appears likely to rise, as potential legal changes intended to ease the burden on companies could increase the capital required by a factor of 19 for a median company on the Tokyo Stock Exchange's Prime market. Read Next Latest on ESG Sponsored Content About Sponsored Content This content was commissioned by Nikkei's Global Business Bureau.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:31+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 104
   },
   "7ae10f80130bc8bc11e86cef52919d1e259d9b0bc45ef596990dc7d51c68fba5": {
     "access_status": "available",
@@ -73041,6 +73485,29 @@
     ],
     "word_count": 4138
   },
+  "9236b562cb305a4a43872999a56b4d005773278577dbae8bc7863db287269a7a": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "923ba2ca671b89c9237d1c25272cc0ecb07e61306d9e7a035d5168e97a4a80f4": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -73726,6 +74193,32 @@
     "weak_generic_terms_found": [],
     "word_count": 6566
   },
+  "93bedbf205813dee425bf18d9f38e5b89661450e9f1597a787f80f3970ada29d": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Applications and app types Gateway allows you to create DNS, Network, and HTTP policies based on applications and application types. Because a single application often spans multiple hostnames, selecting an application by name is easier than writing separate rules for each hostname. You can select individual applications or application types to filter specific traffic on your network. Applications When you choose the Application selector in a Gateway policy builder, the Value field will include all supported applications and their respective app types. Alternatively, you can use the Gateway API to fetch a list of applications, app types, and ID numbers. To manage a consolidated list of applications across Cloudflare One, you can use the Application Library . Custom applications You can create a custom application in the Application Library and select it by name in the existing Application selector for DNS, HTTP, and network policies. Custom and Cloudflare-managed applications can appear in the same condition. Custom applications are available only in the account that owns them. For API and Terraform rules, use the application's assigned numeric ID with the existing application fields, such as app.ids , app.hosts_ids , and app.supports_ids .",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:36+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 4806
+  },
   "93c40b80eda8d19989750c0fed933bfd1156e160fdd97ef68a238b82937aa096": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -74353,7 +74846,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: FinRT: Distilling Adaptive Red-Teaming Strategies into Reusable Adversarial Generators in Consumer Finance Rikhiya Ghosh Affiliation: Sahil Wadhwa, Alexandre G.R. Day, Pranab Mohanty Himanshu Kumar Affiliation: AI Foundations, Capital One Sriram Venkatapathy Affiliation: {rikhiya.ghosh, himanshu.kumar2}@capitalone.com Abstract In regulated industries like consumer finance, seemingly harmless user queries can exploit large language model vulnerabilities, triggering safety failures and pushing responses dangerously close to policy limits. Existing automated red-teaming methods trade off attack effectiveness against generation cost, while treating coverage, severity, and diversity as incidental rather than joint objectives. We introduce FinRT , a structured framework that builds reusable adversarial prompt generators from adaptive red-teaming strategies. Across the six victim models in consumer finance, FinRT substantially outperforms adaptive search baselines while amortizing target-facing attack generation into a reusable generator. FinRT nearly doubles the attack success rate over the adaptive more details baseline Rainbow Teaming Samvelyan et al. (2024) (32.9% vs. 17.2%), increases maximum adversarial severity by 33%, and preserves frontload diversity as one of the objectives we are trying to achieve comparable...",
     "cache_version": 10,
-    "checked_at": "2026-12-01T16:40:36+00:00",
+    "checked_at": "2026-12-10T18:04:38+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -75970,6 +76463,39 @@
     ],
     "word_count": 3050
   },
+  "9800956d3759e1d4982838af030281cbea11ea04030152486c3c76e13edd7bcc": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "NATO cyberchief urges governments and citizens to go offline Sign up now: Get ST's newsletters delivered to your inbox NATO cyberdefence training centre director Tonis Saar said governments, businesses and consumers should move more of their sensitive data offline in response to growing hacking threats. PHOTO: REUTERS Published Dec 10, 2026, 04:50 PM Updated Dec 10, 2026, 06:31 PM Set as preferred source Listen Summarise NATO cyber chief T\u00f5nis Saar says governments, businesses and consumers should move sensitive data offline because AI makes the web less safe. He warned that cyber criminals now use AI for hacks, scams, data theft and propaganda, while NATO countries face extra risks from sabotage and arson. Saar also said offensive cyber attacks by states will become more open, while NATO stays defensive and trains experts through its cyber centre. AI generated TALLINN \u2013 Governments, businesses and consumers should move more of their sensitive data offline in response to growing hacking threats, according to the director of NATO\u2019s cyberdefence training centre. Tonis Saar said the web is no longer a safe place in the age of artificial intelligence. He also questioned the viability of the so-called internet of things that lets everyday objects interact online without constant human input. \u201cThe bad guys have started to use AI more effectively against us,\u201d Saar, director of the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:27+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "vulnerability"
+    ],
+    "word_count": 1878
+  },
   "9817b83fd20b527d315586544d9c410bc3caab83cd6a3e27342ad7ab616160a7": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -76145,6 +76671,30 @@
       "trust"
     ],
     "word_count": 1056
+  },
+  "989e8d1d0837fe6e11f0e5ed097f7b71405ea3986929147c676953bed92460f5": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Install from the Linux package repository Cloudflare publishes the Cloudflare One Client for Linux to APT and DNF package repositories at pkg.cloudflareclient.com . When you install from the repository, your package manager verifies each package, installs its dependencies, and delivers new releases with your regular system updates. The client is available as two packages: cloudflare-warp includes the daemon, command-line tools, and graphical interface. cloudflare-mesh includes the daemon and command-line tools without the graphical interface or its dependencies. It is available in version 2026.9 and later. You cannot install both packages on the same device. The commands on this page install cloudflare-warp . To install the headless package, replace cloudflare-warp with cloudflare-mesh . Requirements OS version RHEL 9 1 , RHEL 10, Debian 12, Debian 13, Fedora 43, Fedora 44, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS Processor AMD64 / x86-64 or ARM64 / AArch64 vCPU 3 minimum, 4 recommended RAM without a desktop 1 GB minimum, 2 GB recommended (for example, Ubuntu Server) RAM with a desktop 4 GB minimum, 8 GB recommended (for example, Ubuntu GNOME) Disk space 250 MiB minimum, 500 MiB recommended Network interface type Wi-Fi or LAN MTU 1381 bytes recommended 2 Footnotes On RHEL 9 and later, enable the Extra Packages for Enterprise Linux (EPEL) \u00e2\u0086\u0097\u00ef\u00b8\u008e repository before...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:31+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1641
   },
   "98b3f561372f71a432498b5538222c4c44d4c84dcfb327a1971af7e78f3f6c28": {
     "access_status": "available",
@@ -77164,7 +77714,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: Agent MechSuits: Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents Weidi Luo Affiliation: University of Georgia Qiming Zhang Affiliation: University of South Florida Yihao Quan Affiliation: Rutgers University Mingyu Jin Affiliation: University of California, San Diego Jie Cai Affiliation: University of Southern California Chaowei Xiao Affiliation: Johns Hopkins University Jingcheng Niu Affiliation: University of Toronto Zhen Xiang Abstract Command-Line Interface (CLI) agents based on large language models (LLMs) demonstrate remarkable autonomous capabilities, but they also introduce significant safety and misuse risks during multi-turn interactions with external environments. Existing safety mechanisms mainly rely on external guardrails, which have a limited ability to perform fine-grained behavioral control during execution. Meanwhile, recent mechanistic interpretability methods for LLM safety are mostly confined to single-turn or jailbreak-style QA settings, limiting their ability to capture the evolving risk dynamics of multi-turn agent execution. In this paper, we investigate the safety of multi-turn CLI agents from an internal perspective. We propose Agent MechSuits (Mechanistic Subspace Intervention and Steering), a white-box defense framework that performs runtime safety detection and representation-level...",
     "cache_version": 10,
-    "checked_at": "2026-11-16T06:18:15+00:00",
+    "checked_at": "2026-12-10T18:04:37+00:00",
     "direct_relevance_terms_found": [
       "financial fraud"
     ],
@@ -77904,6 +78454,32 @@
       "trust"
     ],
     "word_count": 4458
+  },
+  "9c73558a31567bc5b2ae68b05e7cf07c8f7e4b0a8c872d38ccc9d726dc14b8fe": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions Xuankun Rong Affiliation: Wuhan University Affiliation: Ant Group Xinhao Deng Affiliation: Ant Group Affiliation: Tsinghua University Wenzheng Jiang Affiliation: State Key Laboratory of Complex & Critical Software Environment Ziheng Peng Affiliation: Ant Group Affiliation: Renmin University of China Siyuan Liang Affiliation: Nanyang Technological University Wenke Huang Affiliation: Nanyang Technological University Pablo Arbelaez Affiliation: Universidad de Los Andes Mang Ye Abstract As multimodal large language models (MLLMs) become increasingly integrated into everyday life, their ability to provide safe and reliable assistance in realistic daily activities remains insufficiently explored. Existing safety benchmarks primarily focus on isolated harmful requests or adversarial scenarios, overlooking the safety risks that may arise as ordinary tasks unfold. In practice, users pursue legitimate goals through multi-turn, multimodal interactions, where seemingly benign requests may become safety-critical when considered alongside earlier actions and visual observations. This calls for Dynamic Safety Awareness , the ability to track evolving task conditions, recognize implicit contextual risks, and provide safe and helpful assistance. To...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue_term:PETS"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 15969
   },
   "9c78a2051e54ad204febd74b36812372bbd1a0f099be0cfb5d09786b3845d58f": {
     "access_status": "available",
@@ -78763,6 +79339,30 @@
       "fraud"
     ],
     "word_count": null
+  },
+  "9e5ac0603186e3b41a04ca0f700dd6cb5009eb6f9d73c4ada211e32a0900d471": {
+    "access_status": "available",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "Progressive Alexandria Ocasio-Cortez launches bid to succeed Schumer in US Senate Sign up now: Get ST's newsletters delivered to your inbox US Representative Alexandria Ocasio-Cortez had been seen as a potential 2028 presidential contender. PHOTO: REUTERS Published Dec 08, 2026, 10:09 PM Updated Dec 08, 2026, 10:42 PM Set as preferred source Listen WASHINGTON \u2013 Progressive US Representative Alexandria Ocasio-Cortez said on Dec 8 she would run for the US Senate in 2028, reshaping the Democratic presidential field by taking one of the party\u2019s most prominent left-wing voices out of contention for the White House amid ideological and generational divisions. The 37-year-old New York Democrat, widely seen as a potential successor to democratic socialist Senator Bernie Sanders as the standard-bearer of the party\u2019s left, will instead seek to replace retiring Democratic leader Chuck Schumer , potentially strengthening progressive influence in Congress while leaving the movement searching for another presidential contender. \u201cToday, I am declaring my intention to run for the United States Senate in 2028. I do not make this decision lightly, and I want every New Yorker from the Bronx to Buffalo and beyond to know that I do not take a single measure of support for granted,\u201d she said in a video posted on X. She added that she would formally launch a campaign in the new year. Fresh from...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": true,
+    "hard_rejection_reason": "vendor_product_launch_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1499
   },
   "9e624db111a4e6a3254a9f5a7ae03c94feedf3b1e8a6e1b35509bd081736575a": {
     "access_status": "available",
@@ -80247,9 +80847,9 @@
   "a0fc3f99bb503085f81ed1e836e2309d1d4e42532e5c99913014efa93ce1d8cf": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Pricing Last updated Nov 12, 2026 | Copy as Markdown | View as Markdown | Agent setup Workers AI is included in both the Free and Paid Workers plans and is priced at $0.011 per 1,000 Neurons . Our free allocation allows anyone to use a total of 10,000 Neurons per day at no charge . To use more than 10,000 Neurons per day, you need to sign up for the Workers Paid plan . On Workers Paid, you will be charged at $0.011 / 1,000 Neurons for any usage above the free allocation of 10,000 Neurons per day. You can monitor your Neuron usage in the Cloudflare Workers AI dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e . All limits reset daily at 00:00 UTC. If you exceed any one of the above limits, further operations will fail with an error. Free allocation Pricing Workers Free 10,000 Neurons per day N/A - Upgrade to Workers Paid Workers Paid 10,000 Neurons per day $0.011 / 1,000 Neurons Pay with AI Gateway credits You can use prepaid AI Gateway credits to pay for Workers AI inference. Set the gateway's Workers AI billing setting to Unified billing , then specify that gateway in the AI binding or REST API request. Requests to frontier models that use prepaid credits receive higher rate limits .",
+    "article_excerpt": "Pricing Workers AI is included in both the Free and Paid Workers plans and is priced at $0.011 per 1,000 Neurons . Our free allocation allows anyone to use a total of 10,000 Neurons per day at no charge . To use more than 10,000 Neurons per day, you need to sign up for the Workers Paid plan . On Workers Paid, you will be charged at $0.011 / 1,000 Neurons for any usage above the free allocation of 10,000 Neurons per day. You can monitor your Neuron usage in the Cloudflare Workers AI dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e . All limits reset daily at 00:00 UTC. If you exceed any one of the above limits, further operations will fail with an error. Free allocation Pricing Workers Free 10,000 Neurons per day N/A - Upgrade to Workers Paid Workers Paid 10,000 Neurons per day $0.011 / 1,000 Neurons Pay with AI Gateway credits You can use prepaid AI Gateway credits to pay for Workers AI inference. Set the gateway's Workers AI billing setting to Unified billing , then specify that gateway in the AI binding or REST API request. Requests to frontier models that use prepaid credits receive higher rate limits .",
     "cache_version": 10,
-    "checked_at": "2026-11-14T06:12:05+00:00",
+    "checked_at": "2026-12-10T18:04:30+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -80266,7 +80866,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 4590
+    "word_count": 4607
   },
   "a1221e491fd2cbcab727bbb9dd1f08d8a8af54ab90b9bd5987f5c81851272591": {
     "access_status": "available",
@@ -82781,6 +83381,41 @@
     ],
     "word_count": 22760
   },
+  "a5d041534b732e7175c3276b3d59a070040c65ef52d99275b99e3d1b16d2e164": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Vietnam trial highlights effort to prevent scam centers from taking root Court case for 31 Chinese comes as country aims to avoid fate of Cambodia, Myanmar A replica of a branch of Vietnam's Orient Commercial Bank, complete with teller counters and seats for waiting customers, inside a scam compound in O'Smach, Cambodia, on Feb. 2. \u00a9 Reuters HO CHI MINH CITY -- Vietnam has begun a trial for 31 Chinese nationals accused of cyber scams, as the country tries to nip the problem in the bud and avoid becoming a hub for such activity like neighbors Cambodia and Myanmar. Read Next Latest on Crime Sponsored Content About Sponsored Content This content was commissioned by Nikkei's Global Business Bureau.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:25+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scam compound"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scam compound"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scam compound"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 116
+  },
   "a611773d3af6dc7e08557dd279332057207ef8fa7ef67bf6a5c4a4636353783e": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -84466,7 +85101,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-02T21:37:46+00:00",
+    "checked_at": "2026-12-10T18:04:29+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "scammer"
@@ -88263,6 +88898,37 @@
     "weak_generic_terms_found": [],
     "word_count": 0
   },
+  "b01ef8b3874b8c1daef5519f43e492353de5688844dc72e7a944bb3cbe15f78a": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming Tailia Malloy Affiliation: Interdisciplinary Centre for Security, Reliability, and Trust Affiliation: University of Luxembourg Tegawend\u00e9 F. Bissyand\u00e9 Affiliation: Luxembourg, Luxembourg Affiliation: {tailia.malloy, tegawende.bissyande}@uni.lu Abstract This perspective article reframes computer programming in response to multi-modal large language model (MLLM) coding agents. Past definitions of the programmer emphasized analytical reasoning, pattern recognition, and logical understanding, and these definitions shaped how software engineers are educated and how teams organize their work. Earlier shifts in software engineering, such as the move from machine code to high-level languages, changed which skills were valued, but they did not displace the human author of the program. We argue that MLLM coding agents are different in kind, not only in degree, and that the rise of vibe coding makes this difference clearly visible. Vibe coding has introduced new concerns about security, maintainability, and accountability. We propose the Cognitive Software Engineering (CogSE) framework that provides a novel research agenda by grounding AI coding tools in cognitive science. The concrete contributions of this article are an analysis of the dimensions along...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [
+      "venue_term:IEEE Symposium on Security and Privacy"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "phishing",
+      "cybersecurity",
+      "trust"
+    ],
+    "word_count": 22526
+  },
   "b02f1bc21095c1b1a481cb61288d2f13356845b61c710da7c860ceaf7af6e0e1": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -91048,6 +91714,29 @@
     "weak_generic_terms_found": [],
     "word_count": 3437
   },
+  "b565d8d04fdf270dc8d44469ef559b0b3626157a875e12aefa4e45f58cc884a1": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "b5670017491f0ab7180487bd1959bfb3958d118696d6218da8416406d5753272": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -93699,6 +94388,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 98
+  },
+  "ba602b15e3e23a2fe8fd2af0e6e698f072703a2dedb15a7eaf4ec0b7c6c50d48": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Two teenage boys die after encountering difficulties in waters off Sentosa\u2019s Tanjong Beach Sign up now: Get ST's newsletters delivered to your inbox The police and the Singapore Civil Defence Force said they received a call for assistance at 120 Tanjong Beach Walk at about 3pm on Dec 8. ST PHOTO: KEVIN LIM Clay Lim Published Dec 10, 2026, 02:42 PM Updated Dec 10, 2026, 09:09 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 Two teenage boys died after an incident at Tanjong Beach on Sentosa on Dec 8 . In a joint media reply on Dec 10 , the police and the Singapore Civil Defence Force (SCDF) said they received a call for assistance at 120 Tanjong Beach Walk at about 3pm on Dec 8 . The police said that three teenage boys were encountering difficulties in the waters. Two boys, aged 17 and 19, were rescued from the waters by Sentosa Beach Patrol officers, with the support of a member of the public, and taken to hospital. The 19-year-old was conscious, while the 17-year-old was unconsciou s. The 17-year-old later died in hospital. The third teenager, also 19 , remained missing at the time . Rescuers from SCDF\u2019s Disaster Assistance and Rescue Team conducted an underwater search in the vicinity where he was last seen. Handheld sonar equipment was deployed.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:28+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1631
   },
   "ba616a6803a885aace1c879e2fb3d1029f51fb2d2f6fc1d51b64ed46e4197e7f": {
     "access_status": "available",
@@ -98526,6 +99239,29 @@
     ],
     "word_count": 0
   },
+  "c3faf141b03f7d8eb6adf2830ffd376a28746ae53ca8641270dc9b7393ae6b3f": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "c41b2ae1beda203545220e3227cf4f19b683a9aab3cdae26fe90f4e7d09e6a2d": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -100010,6 +100746,30 @@
     "weak_generic_terms_found": [],
     "word_count": 3556
   },
+  "c665c70bba17bc9cc2236c5b34f4c4ba31f28896b662bfbaf1bd8a31b43dbbf2": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Cloudflare CLI The Cloudflare CLI, cf , is one command-line interface for the public Cloudflare API and for Workers projects. Use it to manage zones, DNS, storage, and security settings, and to create, develop, and deploy Workers. Coding agents run the same commands you do. Install cf globally: npm yarn pnpm npm install --global cf yarn global add cf pnpm add --global cf To sign in and run your first command, refer to Install and sign in . Choose your path Deploy a Worker Create a project with cf init, develop it locally, and deploy it. Manage resources Find zones and create, list, and delete DNS records from the command line. Coming from Wrangler Learn what changes, and move a project to cf with cf migrate. Coding agents Set up coding agents to find and run Cloudflare commands with cf. CI and automation Authenticate with API tokens and run cf in pipelines. What cf provides Commands for the public API.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 912
+  },
   "c67134ecab128c1e2e212d96828c82337f8dd5d7c7ad26fbb4bc31ae5064cba2": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -101292,6 +102052,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1552
+  },
+  "c9ac11fabd66a5a25459f181c59db597223fea68193e00ff1172435d90f4bab7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 8, 2026 Cloudflare CLI (cf) 1.0 is now generally available Workers Cloudflare CLI Cloudflare CLI ( cf ) 1.0 is now generally available. cf is the recommended default CLI for all Cloudflare projects, both new and existing. To install or update to cf 1.0: npm yarn pnpm npm install --global cf@latest yarn global add cf@latest pnpm add --global cf@latest If you already have a recent release candidate installed, you can update in place with cf self-update . One CLI for all of Cloudflare, built for humans and coding agents The cf CLI lets you and your agent use Cloudflare's entire platform. It provides more than 2,900 commands, each generated directly from the Cloudflare API schema , through one consistent CLI. Every API command writes structured JSON to standard output and sends prompts, progress, and pagination metadata to standard error, so commands work the same way interactively, in shell pipelines, and with coding agents . Every API command also supports --dry-run to preview requests before sending them. Neither you nor your agent needs to memorize thousands of commands or switch to a browser to look up flags: # Find the right command locally from a plain-language task (no login required) cf cli search \"create a DNS record\" # Inspect the exact API path, parameters, and body fields for a generated command cf schema dns...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:34+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3867
   },
   "c9c2546ded04e51592f2117a15139de6c56d3c1b360cd6d55c77d3064ab8a0d2": {
     "access_status": "available",
@@ -103145,6 +103929,29 @@
       "trust"
     ],
     "word_count": 3347
+  },
+  "cde1527bc8584aeefd266fc55c887864f42d037155bf7c3ed0d43d5a28e27cd4": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "cde1ef6178d878f9ac5b8ef0a18593d941145ec1b97baf681c91e5f22616b1e9": {
     "access_status": "available",
@@ -108030,6 +108837,30 @@
     ],
     "word_count": 2304
   },
+  "d71aefec282ea0036b7147f3c78a979fde7d638e4b649aab4413f2a24ebee1f9": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "AI attacks hit at least 17 US states\u2019 unemployment systems: Source Sign up now: Get ST's newsletters delivered to your inbox The outages follow several high-profile cyberattacks that appeared to involve AI tools. PHOTO: REUTERS Published Dec 10, 2026, 10:05 AM Updated Dec 10, 2026, 10:05 AM Set as preferred source Summarise AI attacks hit at least 17 US states\u2019 unemployment systems, and seven portals went offline. States saw fake claims from deceased people and unusual changes to email and banking details. The US Labor Department was told about the attacks on 9 December, but did not immediately comment. Some states told claimants to call while sites were down. Experts warn the attacks may spread and hit revenue departments next. Haywood Talcove said agencies should block AI agents now, as taxpayers and people in need could lose money. AI generated WASHINGTON \u2013 Artificial intelligence attacks hit at least 17 US states\u2019 unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Dec 9 . The official in an affected state who was not authorised to speak publicly about the situation said the US Labor Department was told in a meeting with states on Dec 9 about the attacks, which began on Dec 4 . The official said there have been spikes in unemployment insurance claims from deceased people and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:37+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1555
+  },
   "d71f33d9efb87b632d74150b16834aaa603fc2d66fcdec53b2dbce4f7c176986": {
     "access_status": "unknown",
     "anti_scam_relevance": "direct",
@@ -108862,6 +109693,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3307
+  },
+  "d9319c32007dfc0183789c588c69b4b04e6125f10cf1b86e5e8e47bf7dfdd97e": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "\u201cTHE USAID FILES TRANSPARENCY SITE,\u201d he wrote, \u201cIS NOW LIVE.\u201d Benz, whose viral campaign helped encourage the Trump administration\u2019s shuttering of the US Agency for International Development , was unveiling what he alleged to be a smoking gun: a dump of nearly 250 files posted to the agency\u2019s long-dormant website , purporting to show that USAID functioned as part of a global censorship network. Not only has Benz used his power as an influencer to promote anti-USAID narratives, sources tell WIRED, but he has also been working within the organization for the past year to put together the documents that comprise the files. The cache consisted of private communications and internal documents from USAID\u2014most from its Democracy, Human Rights, and Governance portfolio, which oversaw the agency\u2019s global efforts to combat mis- and disinformation. The records include internal staff chats and memos marked Sensitive But Unclassified (SBU) , as well as the unredacted names of civil servants and their tech company contacts and overseas partners. \u201cUnder previous administrations, USAID was weaponized to advance a radical agenda fundamentally at odds with American values,\u201d the site reads. \u201cIn the interest of transparency and accountability, we are publishing files, memos, and internal communications detailing how the agency operated.\u201d Within hours, the document dump was amplified on X by Elon...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:31+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 6735
   },
   "d9395617dd98831a6bc9590aca09fefadf1bed8a28082eacc3d0d84942aac628": {
     "access_status": "available",
@@ -110424,6 +111281,35 @@
     ],
     "word_count": 2791
   },
+  "dc47b26e857f88c7993b5361cc2909b6054dd02aa8881181c4bcf6715acf1884": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "trust"
+    ],
+    "word_count": 0
+  },
   "dc599d7d2527d2fa5c159dde4b3318eff1809c3646894eeed6649559eea4472c": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -110873,7 +111759,7 @@
     "anti_scam_relevance": "adjacent",
     "article_excerpt": "SentinelOne and Cloudflare \u00e2\u0080\u0094 An AI-driven security ecosystem for autonomous, risk-based protection Abstract This reference architecture outlines how Cloudflare and SentinelOne solutions integrate to create an AI-driven security ecosystem that combines autonomous endpoint protection with Zero Trust network access, shared risk intelligence, and automated remediation and recovery workflows. Organizations can leverage this integration to enforce risk-based access policies, accelerate threat hunting with generative AI, and orchestrate autonomous responses across both platforms. Introduction Today's cybersecurity landscape presents organizations with a complex set of challenges. The expanding attack surface created by remote work, cloud migration, and increasingly automated, AI-assisted threats requires a cohesive approach that spans endpoint protection, network security, and identity. Cloudflare One and the SentinelOne Singularity\u00e2\u0084\u00a2 Platform provide a powerful integrated solution to these challenges. By combining SentinelOne's AI-driven, autonomous endpoint protection with Cloudflare's secure network and Zero Trust capabilities, organizations can implement comprehensive protection that secures both their devices and their network traffic, while simplifying operations through automation, shared risk intelligence, and consistent policy. Why integrate Cloudflare and SentinelOne...",
     "cache_version": 10,
-    "checked_at": "2026-12-02T21:37:46+00:00",
+    "checked_at": "2026-12-10T18:04:29+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -112926,6 +113812,32 @@
       "trust"
     ],
     "word_count": 3910
+  },
+  "e134d0cd3b1924d40a5999e6cb0875d2a302d1d671be31846f91e3d89f05c4ae": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Post-quantum cryptography (PQC) Post-quantum cryptography (PQC) refers to cryptographic algorithms that have been designed to resist attacks from quantum computers \u00e2\u0086\u0097\u00ef\u00b8\u008e . Cloudflare has been researching and writing about post-quantum \u00e2\u0086\u0097\u00ef\u00b8\u008e since 2017, and is targeting 2027 to be fully post-quantum secure across its entire product suite \u00e2\u0080\u0094 refer to Cloudflare will be fully post-quantum in 2027 \u00e2\u0086\u0097\u00ef\u00b8\u008e for the full roadmap. To protect you against the risk of harvest-now, decrypt-later attacks \u00e2\u0086\u0097\u00ef\u00b8\u008e , and considering all the connections that take place when your website or application is on Cloudflare, we have deployed and are actively expanding the use of post-quantum hybrid key agreement . In parallel, Cloudflare is beginning to deploy post-quantum signatures to protect authentication against future quantum attacks. Refer to Cloudflare Radar \u00e2\u0086\u0097\u00ef\u00b8\u008e for current statistics on the adoption of PQ encryption in requests to Cloudflare, and visit Cloudflare Radar's browser support check \u00e2\u0086\u0097\u00ef\u00b8\u008e to check if your browser is secured using PQ key agreement. Three building blocks of TLS Before TLS can protect your communications, three cryptographic algorithms have to be agreed on during the TLS handshake \u00e2\u0086\u0097\u00ef\u00b8\u008e : Symmetric ciphers: Algorithms used to encrypt and decrypt data, ensuring confidentiality and integrity (such as CHACHA20-POLY1305 ). Key agreement: A cryptographic protocol...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 2596
   },
   "e14cb1e72ba7cbf81f6090e6e7f4d3bda46c04de705962fd5570fdb57c9cbc15": {
     "access_status": "available",
@@ -115342,6 +116254,33 @@
     ],
     "word_count": 7513
   },
+  "e6ceba35407d72a05e3f23fe581e8caf8a7923cd6982c7650c79d43475ae9214": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Application Granular Controls With Application Granular Controls, you can create Gateway HTTP policies to control specific user actions within supported SaaS applications. This allows you to give users access to an application while restricting the actions that they can take within the application. Prerequisites To use Application Granular Controls, you must: Install a Cloudflare certificate or a custom certificate on your users' devices. Turn on TLS decryption . Turn on the Gateway proxy . (Optional) If an application uses HTTP/3, turn on the Gateway proxy for UDP traffic . (Optional) To turn on AI prompt logging , create a DLP payload encryption public key . Create a policy with Application Granular Controls To create a Gateway HTTP policy with Application Granular Controls: In the Cloudflare dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e , go to Zero Trust > Traffic controls > Firewall policies > HTTP . Select Add a policy . Name the policy.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:36+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 2372
+  },
   "e6d8506ff4b4306613b0a31d8ae5ca3d68be0bfa2b3603032b26580d79401b4d": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -116609,6 +117548,43 @@
     "weak_generic_terms_found": [],
     "word_count": 164
   },
+  "e9f9e3093183b246ed68a1d608d7b1215c927ac18f5a2986ff8cf63c31fc1981": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Gruber\u2019s nonprofit, Agentic Ecommerce Commons , is attempting to build a new protocol\u2014or set of rules about how computers talk to each other\u2014geared toward AI and ecommerce. The protocol would provide a way for buyer and seller AI agents to list products, share reviews, and negotiate deals. In practice, you or I would have a buyer agent, and anyone who wants to sell something online\u2014from a big ecommerce firm like Amazon to a guy on Facebook Marketplace\u2014would have a seller agent. Each side would operate in a way that maintains trust and encourages quality over slop and spam. Protocols underpin the way our current internet works technically, and they shape the kind of behavior that emerges when people use it. As AI begins to play a bigger role in the world, AEC thinks it\u2019s time to start developing similar rules of the road. The group\u2019s big idea is to avoid repeating the mistakes that gave us an internet chock full of scammers, dubious online stores, and low-quality crap. Protocols that incentivize the right kinds of agentic behavior\u2014like behaving in our best interests and ensuring trustworthiness and optimal deal-making\u2014could be crucial to making sure agents don\u2019t adopt the internet\u2019s worst tendencies. Gruber tells me that the ecosystem that supports billions of dollars' worth of transactions is undergoing a monumental shift: Agents are starting to emerge as a very convenient way...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:26+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 2952
+  },
   "ea0b1f710e4adc6906af85e1955a11ab8adbcf41ddbdaf8fb447d9472d89bae0": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -116684,6 +117660,37 @@
       "fraud"
     ],
     "word_count": 1218
+  },
+  "ea2b0068166eecd022378a06f9b9042a4555fe17f8b2b9f3186ddd8a57969399": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:38+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "ea318a06a8080059a9a56f1a892d7b1c5a18d8dbd23823d8cb5537762ccc65d6": {
     "access_status": "available",
@@ -117088,6 +118095,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1783
+  },
+  "eacab5bb63a5112f5a7ffa2079f5c9451afbca2a0a5961165457757652146013": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan Parent company LY wants to add functions to social platform while keeping it human Line is among Japan's largest social media apps, with roughly 100 million monthly users across generations. (Photo by Yuki Nakao) TOKYO -- Japan's LY released an AI agent function for its Line messaging app on Monday, aiming to let users do more with the social media platform as U.S. tech giants push artificial intelligence. Read Next Latest on Artificial intelligence Sponsored Content About Sponsored Content This content was commissioned by Nikkei's Global Business Bureau.",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:36+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 100
   },
   "eaf8aebe8ce36197bf73173540d05525b4653ec0fb19e5074ff77a8453a27c08": {
     "access_status": "available",
@@ -117961,7 +118992,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-02T21:37:39+00:00",
+    "checked_at": "2026-12-10T18:04:27+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, generic_fraud_ml",
@@ -120575,6 +121606,32 @@
     "weak_generic_terms_found": [],
     "word_count": 2380
   },
+  "f1fe0be09967ba4a24caa8fe8ded176fd9423723f637ac5021966907020c4371": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 4, 2026 Control spend and model access with AI Gateway policies AI Gateway You can now control who can use which models and providers on your gateway, and how much each user or team can spend, with AI Gateway policies . Policies use the verified identity of the caller from Cloudflare Access , such as the user's email or identity provider (IdP) groups, or values you pass in custom metadata . With policies, you can: Give a team or an email domain a shared monthly budget. Cap spend for each individual user, including inside a shared team budget. Block an IdP group from expensive models, or allow it to use only specific models. Each policy targets an identity and a set of models or providers, then allows, blocks, or caps matching requests. Spend caps reset hourly, daily, weekly, or monthly on UTC boundaries. Use Test policies in the dashboard to check how your policies handle a request before it reaches real traffic. The following policy blocks members of the contractors IdP group from all Claude Opus models: { \"name\" : \"Block contractors from Claude Opus\" , \"actor\" : \"company:all\" , \"resource\" : { \"models\" : [ \"anthropic/claude-opus-*\" ] }, \"condition\" : \" \\\" contractors \\\" in cf.user.groups\" , \"action\" : { \"type\" : \"block\" } } Policies replace spend limits , which are now deprecated. Existing spend limit rules continue...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity"
+    ],
+    "word_count": 638
+  },
   "f200d0e99fb292fc81f9c993bef79bae1a698d7e07e628cc04ac02d374626bc8": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -121549,7 +122606,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Content selection saved. Describe the issue below: JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows Zhichao Liu Email: yaojialzc@gmail.com Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Haining Yu Email: yuhaining@hit.edu.cn Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Wenbo Pan Email: wenbo.pan@my.cityu.edu.hk Affiliation: Department of Computer Science, City University of Hong Kong, Hong Kong Xiang Li Email: 22B903068@stu.hit.edu.cn Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Wenting Zhang Email: wentingsoul1212@gmail.com Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Bingxuan Wang Email: 24S003145@stu.hit.edu.cn Affiliation: School of Cyberspace Science, Harbin Institute of Technology, China Abstract Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions. Existing safety benchmarks mainly evaluate single-turn or dialogue-centric jailbreak prompts and therefore do not capture how unsafe intent can propagate across workflow stages. We present JailFlowEval , a workflow-safety benchmark that reformulates 2,827 seed harmful intents from six...",
     "cache_version": 10,
-    "checked_at": "2026-12-01T16:40:35+00:00",
+    "checked_at": "2026-12-10T18:04:31+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
@@ -126858,6 +127915,30 @@
       "trust"
     ],
     "word_count": 30129
+  },
+  "fe5c09fc2449897ee366c2a91138df4f4fbb0df4edacb09275e21d97933154e7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 9, 2026 createAI answers Clef decisions with ai.decision() Agents Workers AI Agents SDK v0.35.1 adds ai.decision(modelId, options?) (alias ai.decisionModel() ) to createAI . Pass the model it returns to experimental_decide to ask Workers AI decision models ( @cf/cloudflare/clef and @cf/cloudflare/clef-flash ) typed questions about one shared state. ai.decision() is experimental and may change in a minor release. npm yarn pnpm bun npm i agents@latest ai@latest @ai-sdk/provider@latest yarn add agents@latest ai@latest @ai-sdk/provider@latest pnpm add agents@latest ai@latest @ai-sdk/provider@latest bun add agents@latest ai@latest @ai-sdk/provider@latest ai.decision() requires ai@7.0.133 or later and @ai-sdk/provider@4.0.22 or later. import { createAI } from \"agents/models/ai-sdk\" ; import { experimental_decide as decide } from \"ai\" ; export default { async fetch ( request , env ) { const ai = createAI ({ binding: env. AI }); const { answers } = await decide ({ model: ai. decision ( \"@cf/cloudflare/clef\" ), state: await request. text (), questions: { urgent: { type: \"boolean\" , instructions: \"Is this urgent?\" }, team: { type: \"choice\" , instructions: \"Which team should handle it?\" , criteria: { billing: \"Payments\" , technical: \"Outages and errors\" }, }, severity: { type: \"score\" , instructions: \"How severe is the customer...",
+    "cache_version": 10,
+    "checked_at": "2026-12-10T18:04:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1082
   },
   "fe5fb67bacfe60fea5c11f0c5c45aa32b9e68c956653b4ac353d3d17a88a8bea": {
     "access_status": "available",

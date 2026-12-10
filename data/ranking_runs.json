@@ -2,40 +2,6 @@
   "runs": [
     {
       "article_type_distribution": {
-        "Enforcement report": 1,
-        "Investigative report": 1,
-        "News report": 1
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 22,
-      "failed_constraints": [
-        "missing_technical_platform_product_or_data_source_if_available"
-      ],
-      "final_mix_constraints_satisfied": false,
-      "query_group_distribution": {
-        "international": 2,
-        "investigative": 1,
-        "platform_product": 3,
-        "psychology": 15,
-        "singapore_sea": 1
-      },
-      "shortlist_count": 4,
-      "source_domain_distribution": {
-        "straitstimes.com": 1,
-        "surreynowleader.com": 1,
-        "technologyreview.com": 1,
-        "therecord.media": 1
-      },
-      "timestamp": "2026-10-17T04:18:47+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Local Singapore / Southeast Asia relevance": 1,
-        "Operational intelligence": 1,
-        "Scam development": 1
-      }
-    },
-    {
-      "article_type_distribution": {
         "Deep analysis": 1,
         "Enforcement report": 1,
         "Research paper": 1
@@ -1371,6 +1337,34 @@
       "usefulness_category_distribution": {
         "Operational intelligence": 1,
         "Scam development": 1
+      }
+    },
+    {
+      "article_type_distribution": {
+        "Deep analysis": 1,
+        "Investigative report": 1
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 13,
+      "failed_constraints": [
+        "missing_technical_platform_product_or_data_source_if_available"
+      ],
+      "final_mix_constraints_satisfied": false,
+      "query_group_distribution": {
+        "current_affairs": 1,
+        "international": 1,
+        "platform_product": 8,
+        "psychology": 3
+      },
+      "shortlist_count": 2,
+      "source_domain_distribution": {
+        "technologyreview.com": 1,
+        "wired.com": 1
+      },
+      "timestamp": "2026-12-10T18:04:44+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Operational intelligence": 2
       }
     }
   ]
