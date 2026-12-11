@@ -2919,10 +2919,6 @@
     "canonical_url": "https://www.ft.com/content/2e10851c-9f47-410d-b46e-2a617118b05a?syn-25a6b1a6=1",
     "resolved_at": "2026-07-07T04:16:07+00:00"
   },
-  "26c209a2751895318f36c48132f6154670c1636e4f4afd1e486a97ad9d8561e0": {
-    "canonical_url": "https://www.wired.com/story/anthropic-responds-to-backlash-on-claudes-secret-sabotage-on-ai-research/",
-    "resolved_at": "2026-06-12T05:01:12+00:00"
-  },
   "26c79bead967c8ef3e860899183579e6fdfbec7ae6c94b54bd9c254658a5ac0c": {
     "canonical_url": "https://www.reuters.com/legal/government/us-government-rescinds-10-billion-freeze-5-states-governed-by-democrats-2026-07-14/",
     "resolved_at": "2026-07-15T03:30:55+00:00"
@@ -5015,6 +5011,10 @@
     "canonical_url": "https://www.abc.net.au/news/2026-06-20/ai-porn-website-our-dream-potential-child-sex-abuse-material/106791410",
     "resolved_at": "2026-06-22T05:28:49+00:00"
   },
+  "429e5a54d7e95bd6c6519463976b29ab3327b1f8a7c415d533c23ec946ff4cb7": {
+    "canonical_url": "https://arxiv.org/html/2612.09408v1",
+    "resolved_at": "2026-12-11T19:26:08+00:00"
+  },
   "42a25e8bb798eeff9901c26a8362f091ba4aa81d47ce6db8cb58925c40cfb758": {
     "canonical_url": "https://apnews.com/article/top-20-global-concert-tours-from-pollstar-2efac577f9bec34a43f28f36dca33b98",
     "resolved_at": "2026-06-29T04:58:12+00:00"
@@ -6190,6 +6190,10 @@
   "5107bc70053ec6ae1841d98f657aac43e34aa602c1e3f3e9b34c7c80e2e56edc": {
     "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRVNHUWVHSGNvNTMwSEF5RUE5UmtQVXJQY1E2SUVVSElZRkQ1UmFNdGd5Y0dsT01nei14NUJPMGxJVDFpMVlzSUwyMll3WE1pOFlFOEsyOEpTem1IbkxMM2NJalhvdW9yV2RETGRYWDZybFF1RmxIN2QtcFlSZ0FWRm0xbWgxZUE?oc=5",
     "resolved_at": "2026-10-30T05:41:11+00:00"
+  },
+  "510934c15e1ce08391bccc602883a2547e935678e510a11f622e85942d5cef14": {
+    "canonical_url": "https://www.straitstimes.com/world/openai-reveals-extent-of-chatgpts-water-electricity-consumption",
+    "resolved_at": "2026-12-11T19:26:11+00:00"
   },
   "510b01c95bbb5d792881305afce13afad7fef36e3a77ee3cc2f90c0f616ec01b": {
     "canonical_url": "https://www.reuters.com/legal/litigation/baby-formula-maker-nara-issues-us-wide-recall-after-fda-cdc-flag-infant-botulism-2026-06-15/",
@@ -7541,15 +7545,11 @@
   },
   "638c064ad2bd5bc15ceb483ada93e68807232c98d06ca872a31a070fc28d326a": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7155958",
-    "resolved_at": "2026-12-01T16:40:16+00:00"
+    "resolved_at": "2026-12-11T19:26:16+00:00"
   },
   "638c2242a5b2e5541a2d6b01c6aef30d7f8b829a5d4942940969d3c9e8958b32": {
     "canonical_url": "https://www.straitstimes.com/life/entertainment/not-worth-it-selena-gomez-admits-stupid-vaping-habit-permanently-changed-her-voice",
     "resolved_at": "2026-10-21T04:37:33+00:00"
-  },
-  "6391169be5d9ae85907d17ae0c4a834e80336e8929b52bfa65b04b6a191f214b": {
-    "canonical_url": "https://arxiv.org/html/2606.10484v1",
-    "resolved_at": "2026-06-12T05:01:14+00:00"
   },
   "6394a51a1fbfba9fe42263b15c9f07e40da3658ae7465070f617bb1b59a62b47": {
     "canonical_url": "https://developers.cloudflare.com/ai-gateway/features/routing/",

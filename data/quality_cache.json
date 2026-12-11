@@ -72106,6 +72106,30 @@
     "weak_generic_terms_found": [],
     "word_count": 1962
   },
+  "8ea6c1c89e238abdc8eb323007d82ae4c204b2b90a6e4ef375bd22237abedc60": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "OpenAI reveals extent of ChatGPT\u2019s water, electricity consumption Sign up now: Get ST's newsletters delivered to your inbox An average query consumes 2.9 watt-hours of electricity and requires nearly 1ml of water. PHOTO: AP Published Dec 10, 2026, 08:15 AM Updated Dec 10, 2026, 02:19 PM Set as preferred source Listen Summarise OpenAI released its first detailed study on ChatGPT\u2019s water and electricity use. An average query uses 2.9 watt-hours of power and nearly 1ml of water at data centres. The report says each query also needs 11ml of water to make the electricity used by OpenAI\u2019s US sites. OpenAI said use depends on the task, with coding needing more than simple advice. The findings add to concern over AI data centres, which use large amounts of power and water. Experts called the report a major step, but said OpenAI\u2019s full environmental impact is still unclear. AI generated SAN FRANCISCO \u2013 OpenAI on Dec 9 unveiled its first detailed study on ChatGPT\u2019s energy and water consumption, revealing that an average query consumes as much electricity as slightly more than two minutes of television viewing. An average query \u2013 which OpenAI defined as a single request and all the resources needed to process it, including cooling and backup equipment \u2013 consumed 2.9 watt-hours of electricity. On average, each query also required nearly 1ml of water \u2013 about one-fifth of a teaspoon \u2013 at...",
+    "cache_version": 10,
+    "checked_at": "2026-12-11T19:26:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1598
+  },
   "8eababfd222984367976b47ed4f1178753e9ebebabe54802955818d711a32823": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -123753,6 +123777,42 @@
       "trust"
     ],
     "word_count": 17805
+  },
+  "f4f827f43cc2d9a2225b35fcc19bfb5cdfe71ba045c4f33adb31a6096429d41c": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: SHIBA : Benchmarking In-Database ML Inference over Images and Relational Data Douglass Oscarson, Jaykumar Tandel, Lulu Xie, Jia Zou Affiliation: Arizona State University, US Arun Iyengar Affiliation: Intelligent Data Management and Analytics LLC, US Abstract Emerging applications such as identity-document fraud detection require SQL queries that invoke machine learning inference over image data and tabular metadata together, nesting predictions in SELECT , WHERE , HAVING , and ORDER BY clauses. Modern database systems support such workloads through Python user-defined functions (UDFs), but their UDF execution models differ substantially in how inference is batched, parallelized, cached, and moved between the query engine and the Python runtime. No existing benchmark evaluates these design choices on realistic multi-modal AI/ML inference queries. We present SHIBA , a benchmark for in-database inference over images and relational data. SHIBA builds on the IDNet identity-document dataset [ 1 ] and a synthetic toll-audit table, scaled to 1k, 10k, and 100k unique documents, and defines ten query templates instantiated as 20 queries with models spanning an XGBoost classifier, a customized CNN, ResNet50, and ViT. We evaluate five systems (Spark, PostgreSQL, EvaDB, DuckDB, and ClickHouse) with both naive and optimized Python UDF...",
+    "cache_version": 10,
+    "checked_at": "2026-12-11T19:26:42+00:00",
+    "direct_relevance_terms_found": [
+      "identity fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "identity fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "llm_adverse_use_benchmark",
+    "research_relevance_score": 55,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "identity fraud"
+    ],
+    "technology_modus_terms_found": [
+      "synthetic identity"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 25729
   },
   "f4fbff7cce70cf9b18dfa4a10219deec9a0ef42dcd20275facc9827fa13cc2d4": {
     "access_status": "available",
