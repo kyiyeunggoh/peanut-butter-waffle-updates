@@ -107,10 +107,6 @@
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7243239&mirid=1",
     "resolved_at": "2026-11-22T06:37:25+00:00"
   },
-  "01c60598ed898acdafca0b2f8b49c13a6ae6c684d5e3182fb1c56420ab7736c6": {
-    "canonical_url": "https://www.bbc.co.uk/news/articles/c2ky0pqz8kzo",
-    "resolved_at": "2026-06-12T05:02:37+00:00"
-  },
   "01c7027352f392dee70e0112613557d53dfb4bbf82214eb53acea7ec45811485": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7519118",
     "resolved_at": "2026-11-28T07:39:48+00:00"
@@ -414,6 +410,10 @@
   "054ef1e5de5f2d7c748dcbe84912ee70ed69f98ff9b708ae04d5db06648e2e6f": {
     "canonical_url": "https://arxiv.org/pdf/2602.00851",
     "resolved_at": "2026-10-27T04:57:54+00:00"
+  },
+  "056665ae0b12c1a4bdbec7ae043b4d227187dec9a4bd2b3bb48bb9cd90ee27e6": {
+    "canonical_url": "https://www.straitstimes.com/world/jacky-liangs-death-prompts-reckoning-as-many-search-for-who-to-hold-accountable-for-the-crime",
+    "resolved_at": "2026-12-13T17:32:06+00:00"
   },
   "0579f2f5eea040fc8e2055445a8097f27d7c324c372a9e566d90371d4bdd1532": {
     "canonical_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UcW52dl9YblJZRzB1eHVTZUNmY2xIODJWanRqc2Q5MmtrWU50WHR5QVpBSU02eTJlVGMtMkRTaDBKNFZwemFGSm90X2R2VmJ3N2RZNFZxc2tjQQ?oc=5",
@@ -852,8 +852,8 @@
     "resolved_at": "2026-07-07T04:16:53+00:00"
   },
   "0bf54c518c26a52d07deada57b227145647cd69334f42b5d8d7fc71123ea5fce": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbmU5aGFxUGp1eGtPRm1leDFwTkpoOVZ2SzdpRHJQdE5DaEJxcWdHSXVabzByT2M4M0lFRTl3M1ZveEtKR2pWOElSeVhNdDlXTzFCSVU5S090eXhodmdMUTNaUGY2eGIwdkNRdQ?oc=5",
-    "resolved_at": "2026-12-06T07:22:56+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7434863",
+    "resolved_at": "2026-12-13T17:32:37+00:00"
   },
   "0bfd530ad541a4eb9274045a8bead406d23b4a8c355a9502ef87cfd7f444bf3a": {
     "canonical_url": "https://www.404media.co/ypsilanti-michigan-data-center-vote/",
@@ -883,13 +883,17 @@
     "canonical_url": "https://www.wired.com/story/livestream-book-club-inside-the-world-of-online-romance-scams/",
     "resolved_at": "2026-07-05T04:20:24+00:00"
   },
+  "0c5d147e1504afed36c945c7ce0a68b5deda5bdcce60e2eb5c862d62311630ae": {
+    "canonical_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-emergency-waf-release/",
+    "resolved_at": "2026-12-13T17:31:55+00:00"
+  },
   "0c5f9d10ca10dbb1ad84cc97e5702435fb88d09f903f7dbbaa32c2fea9817add": {
     "canonical_url": "https://www.straitstimes.com/singapore/health/new-mrna-vaccines-to-be-developed-produced-in-spore-to-develop-expertise-prepare-for-disease-x",
     "resolved_at": "2026-09-25T04:51:42+00:00"
   },
   "0c66be941169c9246c92660590602222a4380e2a91b5463af03398d09571b009": {
     "canonical_url": "https://arxiv.org/pdf/2610.24468",
-    "resolved_at": "2026-12-06T07:22:34+00:00"
+    "resolved_at": "2026-12-13T17:32:11+00:00"
   },
   "0c6ef70437f60e20ca7646b0a7df773f9f526cde330e7b9acb165f4484bbf4df": {
     "canonical_url": "https://www.theguardian.com/uk-news/2026/jul/08/police-hunting-man-wife-two-daughters-found-dead-bedfordshire",
@@ -1191,6 +1195,10 @@
     "canonical_url": "https://www.straitstimes.com/world/panama-canal-begins-reducing-crossings-due-to-el-nino",
     "resolved_at": "2026-09-06T04:31:23+00:00"
   },
+  "0fb353685eac65df36fb99e0f70d2b9b52a3938b76c482f36825bf0fb890e897": {
+    "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpRFJ1VExvMnpjVkhyOEdfUlZfRGdxRUtMMGU0M200RHZoaS16dmUtbHowS2NTekw3b09qck10V0tkb0VZSldOdUR6dUo3dEMzVDRiWHBkZ0h5ekhxNFVrN00zVExseXltSFZYTW1qOGpKY1o3OTdv?oc=5",
+    "resolved_at": "2026-12-13T17:32:38+00:00"
+  },
   "0fbec7f12a5ca9ac05da6428d3568d1eb269ce295e79edad0aa937bc2e775b61": {
     "canonical_url": "https://www.wired.com/story/spotify-streaming-manipulation-prediction-markets-polymarket-kalshi/",
     "resolved_at": "2026-07-03T04:08:17+00:00"
@@ -1220,8 +1228,8 @@
     "resolved_at": "2026-06-22T05:29:15+00:00"
   },
   "101708ee9136968e8f983cbe8d7c6d6aec8806ac870dd1c1c215417230a208e4": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWVUJsZHBKWmZsbWlrYnFMVGtnWHhBak9TX3k4M1ltZ1liUW5CbVlkS29IaXQwcjJtblNBTGpIRl9mc0Rlc3FHQ0FFWnJ0WmdIaGJYQkp6X2RPVTA4QlJOSGJRZDdtbmV2eVFYYw?oc=5",
-    "resolved_at": "2026-12-06T07:23:07+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7451942",
+    "resolved_at": "2026-12-13T17:32:27+00:00"
   },
   "101e93d10eaaf2a1503b148786a354c0785d5fb1001e98c99b99643755a73c7d": {
     "canonical_url": "https://www.straitstimes.com/asia/se-asia/not-all-data-centres-need-to-declare-gpus-under-new-us-rule-malaysian-minister",
@@ -1635,10 +1643,6 @@
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm/7544718.pdf?abstractid=7544718&mirid=1",
     "resolved_at": "2026-10-22T04:36:49+00:00"
   },
-  "159597f36f1a7ca86ded36859ff8b4dc22120119a388a7f9fb37783c14deecd8": {
-    "canonical_url": "https://www.abc.net.au/listen/programs/nightlife/brushing-scams/106793460",
-    "resolved_at": "2026-06-13T04:48:35+00:00"
-  },
   "1595e0391ae5d6c3dea28be8d3c9e1c6ff76846944d65a2116a90d51dac207ee": {
     "canonical_url": "https://www.bbc.com/news/topics/cvwydw4g8pzt",
     "resolved_at": "2026-06-15T05:26:56+00:00"
@@ -1747,14 +1751,6 @@
     "canonical_url": "https://www.abc.net.au/news/2026-07-05/investor-class-action-super-trustees-first-guardian-shield/106876602",
     "resolved_at": "2026-07-08T03:42:36+00:00"
   },
-  "1705ce965cbc8dd6637c32880955d85f432697fb001e451c294bf7fad9e1b281": {
-    "canonical_url": "https://www.theguardian.com/uk-news/2026/jun/12/fraudster-jailed-scamming-london-renters",
-    "resolved_at": "2026-06-13T04:48:20+00:00"
-  },
-  "170ac3c6fe346143b73e6be729e0b3eab1c640eec4a6ca94f9f3800ecd8236b8": {
-    "canonical_url": "https://www.reuters.com/legal/government/vietnam-police-bust-group-planning-large-scale-online-scam-centre-2026-06-12/",
-    "resolved_at": "2026-06-13T04:48:25+00:00"
-  },
   "170ba8c9c769a1993c9f137cf0bc39327404d89c00c6cf08ada0703327d4d3db": {
     "canonical_url": "https://www.straitstimes.com/asia/se-asia/cambodia-says-no-online-scam-compounds-remain-experts-skeptical",
     "resolved_at": "2026-09-01T05:02:27+00:00"
@@ -1828,8 +1824,8 @@
     "resolved_at": "2026-11-12T07:03:18+00:00"
   },
   "1817fc0d246ce8de1a7c6f7a05644486445b6379ee6a99289a0814ac71d23028": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOa0poek1qM0cxUnZOamtYUUg1eFN1WVNTUDJjZnFMZzlvR3p1aEtXN3BpSWdRdHdGaC13SXBvSjFtNjVaYkJNdlFVQWV1amY3dEVyOERYUm5mSE5JTXNSMlZfUmV4MHZxRW1j?oc=5",
-    "resolved_at": "2026-12-06T07:23:27+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7544022",
+    "resolved_at": "2026-12-13T17:32:45+00:00"
   },
   "1848623e2cfc225ed02772364bea3a44e721f48a0293fe937bccc61e694bcb26": {
     "canonical_url": "https://www.straitstimes.com/asia/south-asia/workplace-safety-to-home-loans-asian-start-ups-rewarded-for-deploying-ai-for-social-good",
@@ -1980,8 +1976,8 @@
     "resolved_at": "2026-06-25T04:22:16+00:00"
   },
   "1a9f7023b04719772f2e404e631087c5573d0f54c2c5b0f043f74b8e65496a3e": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aaXB4UDgzRkJiWUhHdXZjUE1jaU5LR2dHN2xEb3FRV3ZxUTltdDZwNGN5YkVHXzROblhkQTF1dlhHNHBvbktzWExUWURHMVNPSVVwRWxOMnJENnFWekZ5aDIwQ1dZWVg1Ql9uTA?oc=5",
-    "resolved_at": "2026-12-06T07:23:23+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7259501",
+    "resolved_at": "2026-12-13T17:32:35+00:00"
   },
   "1ab2a8fc4e2724f2433c518223bdea7e66fa3c85bd0c8ecbb43c67828eab19b7": {
     "canonical_url": "https://www.straitstimes.com/tech/why-data-breaches-are-surging-in-singapore-and-why-firms-owe-victims-more-than-an-apology",
@@ -2120,8 +2116,8 @@
     "resolved_at": "2026-12-06T07:22:38+00:00"
   },
   "1c8372c896c0b98239b7d822e90e28d1278c5bede44ed863070647e458376cb5": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pZ0x5Z2JXLTlJMFl0STNuWlRFcFlHUklUZjJGMFRvSWZSOVBmZDVjc3NnVXVOYVdBdUc0VjN0bk02dV9wMlV3OFBJUQ?oc=5",
-    "resolved_at": "2026-12-06T07:23:01+00:00"
+    "canonical_url": "https://arxiv.org/html/2604.10577v2",
+    "resolved_at": "2026-12-13T17:32:23+00:00"
   },
   "1c896c9cf5b95cad3f4ee4715576f32cb773683adf29a909e122dc0818a06665": {
     "canonical_url": "https://arxiv.org/html/2104.09656v1",
@@ -2591,6 +2587,10 @@
     "canonical_url": "https://arxiv.org/pdf/2512.01166",
     "resolved_at": "2026-12-09T16:31:54+00:00"
   },
+  "229480f8cb3571278a268fc33090832b507bf8f75f67013e59fcbe22c6e46054": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/us-congress-passes-funding-bill-to-avert-government-shutdown",
+    "resolved_at": "2026-12-13T17:31:58+00:00"
+  },
   "229548206c92c8fb71c54998b83bbf2eb54c473f7403dd3de4b7510c0a7ef9d3": {
     "canonical_url": "https://apnews.com/article/australia-antisemitic-massacre-inquiry-youtube-5b8b2bf01c13ce4d15a49605844161cc",
     "resolved_at": "2026-07-08T03:40:51+00:00"
@@ -2625,7 +2625,7 @@
   },
   "233d8c206d19865ec621a32c545e6bf3a527cb3a39bfe1620640cef4266bbe4c": {
     "canonical_url": "https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts",
-    "resolved_at": "2026-12-06T07:22:36+00:00"
+    "resolved_at": "2026-12-13T17:32:15+00:00"
   },
   "2345531d5c7818d563a5fdbf7c703da34baf05bb434fc1ff8c76a9d6b0658815": {
     "canonical_url": "https://www.wired.com/story/some-kids-will-never-think-ai-is-cool/",
@@ -2790,6 +2790,10 @@
   "257c9fd901a7f22f507aebc0e701a434e9e74d9676792a2a7ccc6e9d4deaa681": {
     "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DODFBZ1dJQUVhbUdXek43LXJRNGpXUU8zbkVZanJLQl9CY21zRTV3SXRKbEYycXNLUEhvOTI4b0R2V2xmWHBVVXc4YjI4OU0xdzVVYXBLR09sQ01ZWFB2WklNaUdiUGEwOGFqRVNHUUZiQ21qQnc?oc=5",
     "resolved_at": "2026-08-28T11:19:09+00:00"
+  },
+  "2586bde304190cc859f6a6706a796a60fd38a5966b2ce7a25c5e8a8316f3b791": {
+    "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdlhMbFRtLURsYlY3Wjk2dzdraHBsNzBlMnpkREZFLW9FS3ZkZGVIaUFEcDBJbUVTYzlMNHJ4Z0RYRTkwT2syY3RwOUJOMjFDNXJBTHBSMmxQRENfZ2NmUjloWTFpb3JaZkI2R3FFRm9vRFNqTTB2ZnVfTC1qRXc1b20tQk9GRXc2S0UtWGozU1o?oc=5",
+    "resolved_at": "2026-12-13T17:32:56+00:00"
   },
   "25893eea97190a98ec42a117383044d04e3382dd2e272ab4a7fb219f3b1b4d70": {
     "canonical_url": "https://www.straitstimes.com/business/companies-markets/nvidia-pays-16-4b-for-hugging-face-and-an-open-ai-future",
@@ -3643,10 +3647,6 @@
     "canonical_url": "https://www.straitstimes.com/world/united-states/us-air-force-restricts-software-delivery-platform-after-chinese-code-discovery-sources",
     "resolved_at": "2026-12-11T16:21:28+00:00"
   },
-  "30dbe33f92f1ab6825aa9ce5a5ed444809b07cceb44c53a1067ee3e7740addab": {
-    "canonical_url": "https://www.theguardian.com/world/2026/jun/12/former-spain-pm-zapatero-faces-tax-fraud-inquiry",
-    "resolved_at": "2026-06-13T04:48:32+00:00"
-  },
   "30e7d9fcdc947caf3b655cf00204cf99212fd8385d3db85d78412ab215d7e182": {
     "canonical_url": "https://apnews.com/article/uganda-army-media-freedoms-kainerugaba-0d3a99b5f8afb709d28517b7c44ad204",
     "resolved_at": "2026-06-30T04:24:25+00:00"
@@ -3810,10 +3810,6 @@
   "337f06285e917b1389c9eb84f4918f623b4a58b78cf6c14d64a9f91f9cbfc400": {
     "canonical_url": "https://www.reuters.com/legal/government/cambodia-says-no-online-scam-compounds-remain-experts-skeptical-2026-08-28/",
     "resolved_at": "2026-08-29T07:00:48+00:00"
-  },
-  "3398f06797c0f8e610af5c537dd7a3cb579c6bcebd37ade9c917e446fb7283bc": {
-    "canonical_url": "https://thediplomat.com/2026/06/as-cambodia-cracks-down-cyberscam-networks-test-sri-lanka/",
-    "resolved_at": "2026-06-13T04:48:22+00:00"
   },
   "33ad0bf9b34f7336d7790216a09eb3c89e3b379d7b9348a81c3777c700825d8e": {
     "canonical_url": "https://www.wired.com/category/cyberattacks-hacks/?page=64",
@@ -4273,7 +4269,7 @@
   },
   "39791540ac2f431bb9572f57e9a0279b5e98705e1b36280fb39601b58ef767c8": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7155958&mirid=1",
-    "resolved_at": "2026-12-06T07:22:54+00:00"
+    "resolved_at": "2026-12-13T17:32:21+00:00"
   },
   "39865ae5f05ce34f63421e227ae7f671ed9d2b54d79203fc8d98c37de83a774c": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm/7419978.pdf?abstractid=7419978&mirid=1",
@@ -4695,10 +4691,6 @@
     "canonical_url": "https://www.wired.com/story/for-taylor-swift-madison-square-gardens-controversial-cameras-briefly-went-dark/",
     "resolved_at": "2026-07-28T03:30:44+00:00"
   },
-  "3e869c6247ccabd8ceb1f7d9d55156e39aef858c02170f4eb26c278576152076": {
-    "canonical_url": "https://www.reuters.com/legal/government/us-appeals-court-tests-limits-1986-computer-fraud-law-amazon-perplexity-ai-2026-06-11/",
-    "resolved_at": "2026-06-13T04:48:28+00:00"
-  },
   "3ea5d265f44658f7021bd0fc798841d33127876501f954d4bf71b69a93164c9b": {
     "canonical_url": "https://developers.cloudflare.com/workers-ai/models/clef/",
     "resolved_at": "2026-10-09T06:02:18+00:00"
@@ -4991,6 +4983,10 @@
     "canonical_url": "https://www.abc.net.au/news/2026-06-20/ai-porn-website-our-dream-potential-child-sex-abuse-material/106791410",
     "resolved_at": "2026-06-22T05:28:49+00:00"
   },
+  "42783874abdb7ef9e55dd8eb79bd3cb26fab6dadb74fdc430e1a3a75767d28ae": {
+    "canonical_url": "https://asia.nikkei.com/business/technology/artificial-intelligence/panasonic-enjoys-tailwind-from-nvidia-ties-battery-capacity",
+    "resolved_at": "2026-12-13T17:32:16+00:00"
+  },
   "429e5a54d7e95bd6c6519463976b29ab3327b1f8a7c415d533c23ec946ff4cb7": {
     "canonical_url": "https://arxiv.org/html/2612.09408v1",
     "resolved_at": "2026-12-11T19:26:08+00:00"
@@ -5054,6 +5050,10 @@
   "43525f8ed39e05bb79c171c8c5d029009f39ac208e123150106e154beef64fc8": {
     "canonical_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WU3d0Y0drcGVZZklOcjBvbU5WdUJFWXAydVc1ejZMLUdPazR4S3BsTk15RW1LQTFQRjJBZzlsVHVKanNTUmo4?oc=5",
     "resolved_at": "2026-11-25T08:22:44+00:00"
+  },
+  "4364f95d5208e654da55d6d2373dd1cfa38fe52d807f56527da163cd33845506": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/trump-signs-bill-to-avert-government-shutdown",
+    "resolved_at": "2026-12-13T17:32:01+00:00"
   },
   "4366ddc7922cf3e8e608aca0cb07c3434471dcb550213b4a4b1f8217973192f7": {
     "canonical_url": "https://www.wired.com/story/openai-anthropic-ai-hacking-sprees-illegal/",
@@ -5599,10 +5599,6 @@
     "canonical_url": "https://apnews.com/article/rocchi-referee-scandal-serie-a-italy-eca72ffb0bafadc4dfa18c41dab47ed4",
     "resolved_at": "2026-07-16T03:33:12+00:00"
   },
-  "4a0063b0c0a39ac1f1d2955d5e9076994ee9bbe078303c4627faa55db7885192": {
-    "canonical_url": "https://www.wired.com/story/youtube-appears-to-be-making-money-off-of-sanctioned-iranian-accounts/",
-    "resolved_at": "2026-06-12T05:02:37+00:00"
-  },
   "4a02566188b7e67e99419e84e0622d4883852272724ba1d494d51b301b3f146c": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm/5263103.pdf?abstractid=5263103&mirid=1",
     "resolved_at": "2026-09-06T04:31:46+00:00"
@@ -5872,8 +5868,8 @@
     "resolved_at": "2026-08-25T01:50:21+00:00"
   },
   "4d82e8954f5a2b44dec0a4b9e99266dc315c44ccd224b85ddd240c26ac16da95": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lbXpYU3dmNV82RmtyYks1U0ViazlWN2ZjUlNOXzBJM2RSZWE2WXRsZXZYTGRFYWJCOTlSZHA2N2FoWl82TlNWZXNCdw?oc=5",
-    "resolved_at": "2026-12-06T07:23:17+00:00"
+    "canonical_url": "https://arxiv.org/html/2610.26474v1",
+    "resolved_at": "2026-12-13T17:32:30+00:00"
   },
   "4d83b770a7c60b5c37a01a7f72263dd7c50d2cac08a91707762ca23f34764eb7": {
     "canonical_url": "https://arxiv.org/pdf/2605.21246",
@@ -5886,6 +5882,10 @@
   "4da24100159414f6d18f9fded51de85a26a2914e9ad130c2b6e23ac91770ea82": {
     "canonical_url": "https://www.straitstimes.com/world/microsoft-abandons-personal-ai-chatbot-race-with-copilot-reboot",
     "resolved_at": "2026-09-26T04:51:37+00:00"
+  },
+  "4da45ddf17db3330ad43ce1044ee35461817d89cc6b6945eef4fd99a32ca8f66": {
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3826736&mirid=1",
+    "resolved_at": "2026-12-13T17:32:03+00:00"
   },
   "4daf7ed8700387510f5a754ccd540efaa2a7cbca7f2c6794e14ffd729f9819f0": {
     "canonical_url": "https://www.straitstimes.com/business/companies-markets/singapore-based-billionaire-leo-koguan-vows-to-halt-nvidia-buys-after-jensen-huang-exit",
@@ -6339,10 +6339,6 @@
     "canonical_url": "https://www.wired.com/story/its-the-presidents-fault-the-white-house-blame-game-starts-early-ahead-of-the-midterms/",
     "resolved_at": "2026-10-24T04:30:21+00:00"
   },
-  "531ecd7aa975c8c16ecbe640e8e024301fb0da55d72c4062d80d6c136c7108db": {
-    "canonical_url": "https://www.channelnewsasia.com/east-asia/china-animal-rights-chongqing-dog-abuse-protests-6178916",
-    "resolved_at": "2026-06-13T04:48:40+00:00"
-  },
   "53222bc7172adc1fcb72c903ea410bb286f730ee746403d4ba62fb0b0ccede92": {
     "canonical_url": "https://www.straitstimes.com/life/travel/race-to-kl-bus-train-and-plane-which-mode-is-the-best-we-tried-them-all",
     "resolved_at": "2026-11-18T07:17:35+00:00"
@@ -6548,8 +6544,12 @@
     "resolved_at": "2026-06-14T05:05:52+00:00"
   },
   "55bc859ee5df6aea65b9e5bb003a7bc1331a66b2a6bd9bd93a873aeb36577a56": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CSnZkZ2ZtblU1OFNzb0RBWnlSSkFfcTdWVVNuNUtMVEo2OTNtRUJzcmY5bGZkQ19iNUVoYy1zTEhYZEtyYVRkTnI5eEIzcHdXTFJXZWdpRnpFS0FadE5RX015Wm5Ub055eS1TRG5TNmFFWF9rYzlV?oc=5",
-    "resolved_at": "2026-12-06T07:23:03+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5258921&mirid=1",
+    "resolved_at": "2026-12-13T17:32:25+00:00"
+  },
+  "55c615d440c4b7a6d20cc041e5424003a1da771e83b4e7d936d14abbf99fc8c1": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/maryland-becomes-first-us-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
+    "resolved_at": "2026-12-13T17:31:50+00:00"
   },
   "55ee437b08828476f6db0867b987cec49311e6226306c112bff4ab69865b66a8": {
     "canonical_url": "https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/linux-package-repository/",
@@ -7008,8 +7008,8 @@
     "resolved_at": "2026-09-01T05:01:17+00:00"
   },
   "5c019f7fdc9d10c38231cec8df6f74151d3c83e82f9a4effd94fe5e1d83f486f": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01R3N0X0p2V3NBLWNVczYyZkZwNEZjOFk0WmxNX1RVRDFOOVpZMTZCblgzY0xlNV9zQzg5TWlIM1UtMmZiVEtPV1BkRjNOb0Nuay1JX1NaQjhEN1V5VnFVeQ?oc=5",
-    "resolved_at": "2026-12-06T07:23:21+00:00"
+    "canonical_url": "https://dl.acm.org/doi/full/10.1145/3785651.3831521",
+    "resolved_at": "2026-12-13T17:32:33+00:00"
   },
   "5c0ad8239630631ec437e44e6a79be8dde0be1b2b352b48574fe36a0fc8ff03d": {
     "canonical_url": "https://www.wired.com/story/plastic-free-coffee-makers/",
@@ -8291,10 +8291,6 @@
     "canonical_url": "https://www.straitstimes.com/paid-press-releases/physical-ai-leader-agile-robots-raises-500-million-series-f-at-85-billion-valuation-to-accelerate-global-growth-20261117",
     "resolved_at": "2026-11-22T06:37:19+00:00"
   },
-  "6e057e0bdec14ea1ca67feb0ec9bad1593259c881c6caa4e839f39a63031edcb": {
-    "canonical_url": "https://arxiv.org/pdf/2601.19342",
-    "resolved_at": "2026-06-12T05:02:37+00:00"
-  },
   "6e3100b5ac71bcc20ef77cb6cde4f3b4fef5d2b1f18bed9e8bf8978cfb07fec5": {
     "canonical_url": "https://arxiv.org/html/2607.18488v1",
     "resolved_at": "2026-07-25T16:25:40+00:00"
@@ -8529,7 +8525,7 @@
   },
   "711c24217d31cf85ea4a6d595876a303c318c6c2fe8cf01ff61991f660d2d5b0": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5245138&mirid=1",
-    "resolved_at": "2026-11-22T06:37:27+00:00"
+    "resolved_at": "2026-12-13T17:32:20+00:00"
   },
   "711d04b171e625404f5938ecfaf177a1e67f63ebafa04caac0ef792ab1ab6c77": {
     "canonical_url": "https://www.abc.net.au/news/2026-06-18/hsbc-bank-federal-court-hearing-scam-text/106772268",
@@ -8792,8 +8788,8 @@
     "resolved_at": "2026-11-18T07:17:38+00:00"
   },
   "74a5d9a18afbe1310099f1a63db2b1c2341d16eaaa7b60ccfff4c12b345ced26": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDdYYm44SWhta3g5S1dUblNDanB0N0ZuT05XZGctd0VVWlNmTlZVeUV3MTZ3c3cyTkdSWHpaTkRrVUlxRmx2VmpsX0RZNXZYTEpEU2lUSmhLWTBoSmNFRGl5ak1rekJrQkZsNTdqYVpfMVdPNENBUzBLRkRrcHFVV2VidGJlejQ?oc=5",
-    "resolved_at": "2026-12-06T07:23:19+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm/7660180.pdf?abstractid=7660180&mirid=1",
+    "resolved_at": "2026-12-13T17:32:32+00:00"
   },
   "74d13814183e4d2b19e9b7e1d686f6e11ab67296130f0e49102613165fd03a21": {
     "canonical_url": "https://www.theguardian.com/us-news/2026/jun/19/trump-scientific-research-cuts",
@@ -9320,8 +9316,8 @@
     "resolved_at": "2026-07-12T03:52:24+00:00"
   },
   "7ba27a9a648e062e32d17fc6e5c828e03b6b8b7710550e5fdbc90d98aecaa287": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NkhaNzgxby1aMTlSUFpvWDUyLW13VXVuRm8wMGxXa3lQdHhrTXlnYUVnemJoYl9LQVlIaHBZblBsaU9ZSFV4RTRQMHhXaXd3LUVScDlkZzJxeFBpMXZ3cDE0LU1DOUJrNHE1dw?oc=5",
-    "resolved_at": "2026-12-06T07:23:33+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7659599",
+    "resolved_at": "2026-12-13T17:32:49+00:00"
   },
   "7ba52a2896d962216a0e2336126c88b20e861f6c0eb5183337a6705f9cb254b0": {
     "canonical_url": "https://jobs.theguardian.com/job/10149174/senior-principal-consultant-fraud-risk-services/",
@@ -9663,6 +9659,10 @@
     "canonical_url": "https://www.straitstimes.com/opinion/know-your-agent-will-be-the-new-rule-of-the-ai-age",
     "resolved_at": "2026-10-31T05:30:08+00:00"
   },
+  "7fe7a9220c6f14495de33b062c6de481243a1984a7b5ccb08da04bc6a9654bcd": {
+    "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYMGMzalJ6YTJTUHNlbVFyaUc3TXpMbjN2bFBreHZEZXE3WGwwdHlVcmdVeDFLYkY2eUlMaE9GVUl6Q0RmM2xzclJCanRlZE9pbDFaaTVYUjVGR1BLRWN0Yl9CT2FXQ3MyOWRaMVBXZXpUSEhqWm4w?oc=5",
+    "resolved_at": "2026-12-13T17:32:51+00:00"
+  },
   "7fe84ded7c438e1be4e4ca16aacdad8ba3a21ae8c43d2e0303abf16742c3905c": {
     "canonical_url": "https://arxiv.org/html/2606.15517",
     "resolved_at": "2026-06-27T04:16:25+00:00"
@@ -9761,7 +9761,7 @@
   },
   "80dda8880f7f1e350747788fe80c914e3fd762598cae33cd2464264f152479a3": {
     "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rV3VzMlF5M01TY29KSFZ1YlRFMWo0UnVlNHBhUDVEd19uVWFqazFPWVNXU09Iam1XMmtQSklrMWc4TE9acjVsbjhua1U0dVZxT2hKMkpjVlNIRWcxdUY0T01kdw?oc=5",
-    "resolved_at": "2026-12-06T07:23:11+00:00"
+    "resolved_at": "2026-12-13T17:32:54+00:00"
   },
   "80ea4f905f459597217531ae25738cd7314e7494a4c9904786e525f1b58dedc5": {
     "canonical_url": "https://www.straitstimes.com/business/brutal-session-for-chip-stocks-shows-ai-trade-is-turning",
@@ -10315,6 +10315,10 @@
     "canonical_url": "http://news.bbc.co.uk/news/articles/czdm143nn9go",
     "resolved_at": "2026-07-19T03:48:52+00:00"
   },
+  "87c337be9f1c0e3742b8e0322c92a3cd47c3680ece5dd1955fc99e165ca60a94": {
+    "canonical_url": "https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/",
+    "resolved_at": "2026-12-13T17:32:13+00:00"
+  },
   "87dc3ffb2cad9db319f232dbffdfe9fa57d4e0ace646c0f69bf12b17511b52a1": {
     "canonical_url": "https://www.bbc.com/pidgin/articles/c1myvx0g02eo",
     "resolved_at": "2026-07-10T04:12:31+00:00"
@@ -10491,10 +10495,6 @@
     "canonical_url": "https://arxiv.org/html/2608.05418v1",
     "resolved_at": "2026-08-10T02:31:16+00:00"
   },
-  "89e5468f69839a0ad761b552e81c30b392f8909d044a57d5df7e7f2699f0d54d": {
-    "canonical_url": "https://www.reuters.com/legal/government/sam-bankman-fried-loses-bid-overturn-crypto-fraud-conviction-2026-06-12/",
-    "resolved_at": "2026-06-13T04:48:37+00:00"
-  },
   "89ea16db052d808797dafba03c27865cf1d68ee8d0f12ffa3f729a1e05f2706f": {
     "canonical_url": "https://www.straitstimes.com/paid-press-releases/iqiyi-revives-90-year-old-lost-film-with-nadoupro-shortlisted-for-the-ai-unit-at-the-golden-rooster-awards-20261106",
     "resolved_at": "2026-11-07T05:52:14+00:00"
@@ -10538,10 +10538,6 @@
   "8a51564067c8412104b765caafa8c82f5f26be78c3d432986d5d4ede1bde95c3": {
     "canonical_url": "https://www.graphika.com/blogs/yandex-strikes-russian-influence-operations",
     "resolved_at": "2026-10-17T04:18:04+00:00"
-  },
-  "8a618712e898d95ded6a7eba4d20401f881e1bb81214c2138d46e676bb2e42e3": {
-    "canonical_url": "https://www.ft.com/content/adbf76dc-c476-4f8f-9a6e-3bea0a5c24a6?syn-25a6b1a6=1",
-    "resolved_at": "2026-06-13T04:48:36+00:00"
   },
   "8a6a643d659b5cc461e28431b5ef0b3ea6e89cb85fb474450909624068e24278": {
     "canonical_url": "https://apnews.com/article/foundations-philanthropy-trump-america-250-4a029fe83aff2e587487610e6d783c7b",
@@ -10736,8 +10732,8 @@
     "resolved_at": "2026-11-17T07:48:55+00:00"
   },
   "8c65f30237ea4c983b41fb917f7a761f723af2d9598ca3115a122f7f05f79f59": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SWkxfSDBRcjZFcXl0a0RrS1JnallQUWpyTTJhczRSNG5TMGRJVG9PaGtFTjlkNy1ITjIzWVNGSWI0MXVUV29ZdWNrTnVqeUFqc1NYUU5DUDd1b0VhY3dF?oc=5",
-    "resolved_at": "2026-12-06T07:23:09+00:00"
+    "canonical_url": "https://dl.acm.org/doi/abs/10.1145/3820253.3820258",
+    "resolved_at": "2026-12-13T17:32:28+00:00"
   },
   "8c67415fde8c11ca2eee65773c666fe5b18365152fa266264bc7a9de67129c93": {
     "canonical_url": "https://apnews.com/article/venezuela-earthquake-us-united-states-aid-donations-ebd85d82ef5af24419eb8a4c417b57dc",
@@ -10913,7 +10909,7 @@
   },
   "8e706f1f056423824e89addb3831538d66f254e5aa2e8a5645f015eac91f6756": {
     "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2bWh3SXMxclBFM2d3TkxsWkRpOTNadjBMVE1JUy0wV1E5dlRBbUlSTVB3SGVIUUF0Mk1vTkdYMEhTeUVEUUExX0l2bzRheVRaZzh0cFpRRUx6Y08weFdraVVqVFdXRVFvcGYxU0lQNVBxZUxPX0Vz?oc=5",
-    "resolved_at": "2026-11-20T07:05:34+00:00"
+    "resolved_at": "2026-12-13T17:32:40+00:00"
   },
   "8e7d48375c4e871d37a3c6cd39f3eea2216a6e46807ef94087aebfbcfd87ba5c": {
     "canonical_url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
@@ -11571,6 +11567,10 @@
     "canonical_url": "https://arxiv.org/html/2609.07079v1",
     "resolved_at": "2026-09-10T04:35:06+00:00"
   },
+  "96a7f7c6567cab3f1699cce8e1bec862c5494241b71f24dc8e71de7568030682": {
+    "canonical_url": "https://www.straitstimes.com/asia/se-asia/sarawak-election-polls-close-as-gps-seeks-another-sweeping-mandate",
+    "resolved_at": "2026-12-13T17:32:09+00:00"
+  },
   "96ab11bb6a814dfa0640b94b05426da1a283c344fbf41e3d2fd81c1f2005151d": {
     "canonical_url": "https://www.foley.com/p/102mlzl/prompt-injection-social-engineering-attacks-on-ai/",
     "resolved_at": "2026-08-23T02:00:20+00:00"
@@ -11871,6 +11871,10 @@
     "canonical_url": "https://www.straitstimes.com/asia/east-asia/deepseek-to-brief-un-security-council-on-ai-this-week-sources-say",
     "resolved_at": "2026-09-23T04:40:46+00:00"
   },
+  "9a36a8bcaeeacf56505eb84af9dc5db5ff2cae3faa36ed2c9f032a726d57c7ea": {
+    "canonical_url": "https://www.straitstimes.com/tech/singapore-cyber-defenders-cancel-year-end-leave-work-longer-as-ai-fueled-attacks-surge",
+    "resolved_at": "2026-12-13T17:31:48+00:00"
+  },
   "9a3d9764d77ab45b16129904c697d87a614f2a22a1f3d5cb31ec8e77b075b758": {
     "canonical_url": "https://the420.in/ai-powered-cryptocurrency-scams-deepfake-fraud/",
     "resolved_at": "2026-11-11T06:02:42+00:00"
@@ -12062,6 +12066,10 @@
   "9cf5ba130d71c8002496b8c4d719f6dbb767494d7b0b390273405b5c81b61a79": {
     "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm/7004779.pdf?abstractid=7004779&mirid=1&type=2",
     "resolved_at": "2026-08-04T03:33:42+00:00"
+  },
+  "9d088ac7b07a75eae4efe809eea9c54be20e99fd60ec467659e83ad53972f9e7": {
+    "canonical_url": "https://www.straitstimes.com/tech/singapore-cyber-defenders-cancel-year-end-leave-work-longer-as-ai-fueled-attacks-surge",
+    "resolved_at": "2026-12-13T17:33:32+00:00"
   },
   "9d0f6fb33203a7d5302b29b8f4d83374e18b2a582176b9faab4eb05cc50c08ad": {
     "canonical_url": "https://arxiv.org/html/2604.26494v2",
@@ -12356,8 +12364,8 @@
     "resolved_at": "2026-06-22T05:30:19+00:00"
   },
   "a00b489e0691e05865bf218f58dd63d117a69ddb00d42e9988621037556ac4be": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fQUFoUks4SGlGWWdDUG91ai1DenFuWG9mX2xHU1Z3ZmhYOXRzV0F4bkJCTGNsdmZkRnlpQ093WDFqZkc5ZVgteE5TdEMza2Jzdlo0R09pc0VPSDZKaDdXVlJvTVMxdkhtdzRQYw?oc=5",
-    "resolved_at": "2026-12-06T07:23:37+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7598878",
+    "resolved_at": "2026-12-13T17:32:52+00:00"
   },
   "a012fa2bcb878890ff873e5cb4c13652d3c9084e1cf013cefbb9ac4816bd8a7e": {
     "canonical_url": "https://www.reuters.com/legal/government/imf-world-bank-launch-bangkok-blueprint-fight-cyber-fraud-2026-10-14/",
@@ -13140,8 +13148,8 @@
     "resolved_at": "2026-07-28T03:31:12+00:00"
   },
   "aa19e8cc10f5ec5397245bd0bd04e4af1da9f560bfd625910b23312f85eca7e2": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByUjNfVlMyeDgyenZnNFNWLWJRSkxubm9uYTRwYTdTcElZNzdrVVJtSXdTb2pBemNJalFLZ3hUR1FOUnVyMVRvX0U5X2tYZ1NXNGdGdjNDTjVzZVU4QWEyQ3k1bWdnOUdZQklldQ?oc=5",
-    "resolved_at": "2026-12-06T07:22:59+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7419138",
+    "resolved_at": "2026-12-13T17:32:43+00:00"
   },
   "aa1c9a6bb26c5fae2757ccde505bc906e169d4fc13c1c1d008edc7ec24488b30": {
     "canonical_url": "https://www.straitstimes.com/life/style/ai-can-handle-the-paperwork-the-imagination-stays-human-patek-philippe-president",
@@ -13274,10 +13282,6 @@
   "ab8cf726210c8d897d4bea1ac5547338536a70e832307c98218ab179d5e185dd": {
     "canonical_url": "https://www.reuters.com/world/china/us-mexican-officials-discuss-agriculture-energy-trump-casts-doubt-trade-deal-2026-06-16/",
     "resolved_at": "2026-06-17T05:11:58+00:00"
-  },
-  "ab9913d420e758d5235613bf3d1a88416f4d23fdad2b2479ce11fda35ff40e84": {
-    "canonical_url": "https://www.bbc.co.uk/news/articles/cwyex8lk70jo",
-    "resolved_at": "2026-06-13T04:48:33+00:00"
   },
   "aba7b0f8f9012618b8eaf1e946e0e609cf7389bf210f003b639ba82f91136d9c": {
     "canonical_url": "https://www.reuters.com/world/uk/london-shares-slip-after-pm-starmer-says-will-resign-2026-06-22/",
@@ -13484,8 +13488,8 @@
     "resolved_at": "2026-08-14T02:41:49+00:00"
   },
   "adbcc6e0e07fee6eeb78d0ac18fe77227f689d5f70053b4bb12265e6cb06ceea": {
-    "canonical_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KV0pnQVRGdVJseVNzVTUxanBENnVMTDJBclhiNC1hWjRhXzlRVnVaMWlNSF9XbTg1M3J2aW5PV045aHh0OTFMNHJHOExMaTNvb1hneHd2UDk0QUYzREo0MTY3Q3RHWlUyZGtFTFZqWS1VSXNxRDZn?oc=5",
-    "resolved_at": "2026-12-06T07:23:25+00:00"
+    "canonical_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5748325&mirid=1",
+    "resolved_at": "2026-12-13T17:32:42+00:00"
   },
   "adc4d37302aff35600923e6602fb7c3358884468eddf77c2852e293f22135e9c": {
     "canonical_url": "https://www.404media.co/apple-is-entering-its-slop-era/",
@@ -13606,10 +13610,6 @@
   "aefc9064de7a9dad4a508374c4f0d1b0a5657d202f3be004abb67d55cd862035": {
     "canonical_url": "https://www.404media.co/dhs-said-they-searched-man-who-wiped-grapheneos-phone-for-child-abuse-material-they-lied/",
     "resolved_at": "2026-10-22T04:36:00+00:00"
-  },
-  "af07337cbd4fc517c425dbfb5c69724be363e45bd5f453d1b300d770ffd3321b": {
-    "canonical_url": "https://www.bbc.com/news/articles/c8d2qp9ev9ro",
-    "resolved_at": "2026-06-13T04:48:24+00:00"
   },
   "af11af7cde14bd0407b429cff4886f1eac477aafa98cf7bb69d3712cf63e74ad": {
     "canonical_url": "https://therecord.media/texas-cyberattack-environmental-outage",
@@ -13938,10 +13938,6 @@
   "b2e821ac9ccea8abb5424ad2d3024ef282baf8fa3cbd360941a625d487a39375": {
     "canonical_url": "https://arxiv.org/html/1908.05434v2",
     "resolved_at": "2026-08-17T01:52:58+00:00"
-  },
-  "b2f04cf8724ccf08bad1ba6fc729ac2d10b9243cf770b9180f6cc927504f664e": {
-    "canonical_url": "https://www.abc.net.au/news/2026-06-13/tony-abbott-pauline-hanson-feud-one-nation-liberals/106789796",
-    "resolved_at": "2026-06-13T04:48:29+00:00"
   },
   "b2f38b18f1dec9e2da7b11e6e2e7e3093143a9f8693193b110f48d9a9eb004ae": {
     "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLUZDTmdKaEpBVy1qLUM5VXJiRnBBTDhoUVd2bUE3WXgzQUV2T09pdDhWeC1zTjBJdG16S2p4dTVfd0RCNm01ZE5FQ1AwckNTTjdKRHY0WlNXQlJBTkU4Rkstdk5TSGpaTDNMb1A5WEdxN2YxdkVKalZ5bmVuLTVpTkRKVUJyVFJGV0M2TUo1Umx4OFNsV3RMOWpjeWRtMnVUbzVGVmdDYm4tMDhZZTk0OHA3WUJ6dEJkUVNzOA?oc=5",
@@ -14555,6 +14551,10 @@
     "canonical_url": "https://therecord.media/olvx-cybercrime-marketplace-arrest-north-macedonia",
     "resolved_at": "2026-10-15T04:30:00+00:00"
   },
+  "ba1ae8a5442dc4c845eb3d5e7b58461590e2a8e50b25258802414011c90389c3": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20",
+    "resolved_at": "2026-12-13T17:31:53+00:00"
+  },
   "ba1e560b73fdeb74f62a3c340220d2b0bf9c82ec16402fca9b024297b310d46d": {
     "canonical_url": "https://arxiv.org/pdf/2602.05056",
     "resolved_at": "2026-06-22T05:30:26+00:00"
@@ -14874,10 +14874,6 @@
   "be385d473c266326594e75f608bccccfb86cb36435b321ac872158a93a1bcc71": {
     "canonical_url": "https://arxiv.org/html/2606.29887v1",
     "resolved_at": "2026-07-07T04:16:15+00:00"
-  },
-  "be3cb63d59d01d61d2a8defd5b23db3086010afcdea3b644b39c20ef4c1cc801": {
-    "canonical_url": "https://www.bbc.com/news/articles/cx2ky50jrjpo",
-    "resolved_at": "2026-06-13T04:48:21+00:00"
   },
   "be7c21db815a2765bbccaa7ff2558b0f507c62b7fcca939e4aff0870cf9e97f7": {
     "canonical_url": "https://apnews.com/video/watch-the-moment-powerful-earthquake-rocks-venezuela-2588a06411ce410c98f9abdf4f4e5c41",
@@ -17155,6 +17151,10 @@
     "canonical_url": "https://www.cbc.ca/news/canada/toronto/fraud-manipulation-how-to-protect-yourself-9.7224976",
     "resolved_at": "2026-10-13T06:44:06+00:00"
   },
+  "dca6a5703e0a77aaf02a32d0b1573b8e95dcf4accde59fc251c38a748cf0377b": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/tiktok-halted-in-texas-from-promoting-app-for-13-year-olds",
+    "resolved_at": "2026-12-13T17:32:05+00:00"
+  },
   "dcb12ec1e419fd8b8252439d8472955556b31590bfaf67c0f0b753643015d3af": {
     "canonical_url": "https://arxiv.org/html/2301.07829v2",
     "resolved_at": "2026-11-24T09:46:59+00:00"
@@ -17190,10 +17190,6 @@
   "dd106b9d6ce0080065cc22234772aac1afcefe6b730cf74362729d541788ea73": {
     "canonical_url": "https://www.theguardian.com/us-news/2026/jun/29/supreme-court-trump-lisa-cook-ruling",
     "resolved_at": "2026-06-30T04:24:30+00:00"
-  },
-  "dd26b6c5387f1aa3c777a33c112cf608cb379e1c589b3f2a23872e2113b68e79": {
-    "canonical_url": "https://www.theguardian.com/business/2026/jun/12/sam-bankman-fried-loses-appeal",
-    "resolved_at": "2026-06-13T04:48:39+00:00"
   },
   "dd3d74ec574e23eb8c1a1081f31f8a4fc3f8e3818135db83b645aca12a55e8a3": {
     "canonical_url": "https://www.wired.com/story/this-is-not-a-drill-2-php-vulnerabilities-are-setting-the-internet-on-fire/",
@@ -17435,10 +17431,6 @@
     "canonical_url": "https://apnews.com/article/high-temperatures-heat-heat-dome-be7a9d14b03d482aca406fc09fa1757f",
     "resolved_at": "2026-06-26T04:39:32+00:00"
   },
-  "e044538f0a8596187091bb98dcb35c1af0cf670e8e2a0028a6463c6e55b76332": {
-    "canonical_url": "https://www.bbc.com/news/articles/cgrprx55zpvo",
-    "resolved_at": "2026-06-13T04:48:31+00:00"
-  },
   "e06f426fd664ec656a5b580cb46f2ece87890cb1278d03de50251dcc0d88651d": {
     "canonical_url": "https://www.theguardian.com/artanddesign/2026/jun/18/wiltshire-village-lacock-exhibits-martin-parr-final-photos",
     "resolved_at": "2026-06-22T05:29:03+00:00"
@@ -17486,6 +17478,10 @@
   "e114938435927b4d73c00c02fd8d1498d3f3ebd4ab2b2904c7be69a81dbcd2bb": {
     "canonical_url": "https://www.reuters.com/world/us-judge-blocks-texas-attorney-general-paxtons-lawsuit-against-democratic-2026-06-11/",
     "resolved_at": "2026-06-15T05:27:26+00:00"
+  },
+  "e11f52a39ca7b423ffee50838768acd96c191179fe7ec127bf430959ce07f839": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
+    "resolved_at": "2026-12-13T17:31:59+00:00"
   },
   "e12bdd894c6101d1ebae54d822aaa76d619e0c81c43bc43efe4db11f3b4cfcab": {
     "canonical_url": "https://arxiv.org/html/2602.11483v2",
@@ -18331,6 +18327,10 @@
     "canonical_url": "https://dl.acm.org/doi/10.1145/3774761.3774918",
     "resolved_at": "2026-07-25T16:30:00+00:00"
   },
+  "eb13d05e42988b0b9b59801d09c3a541e44852850e8e12de01a76e0cbf4ca892": {
+    "canonical_url": "https://www.straitstimes.com/world/united-states/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports",
+    "resolved_at": "2026-12-13T17:32:18+00:00"
+  },
   "eb1c4b0ef978824aebc76c5b699bc530c7de1527d9228ecf63071e5ab1286ecc": {
     "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ZHVmSmN1UkJBNWJqN1V4bUdVYWRHZlhDY1NJbjk4WkxOMHVqZU1KSnB2RS1pN2dQTi00YlJZcDZJd201MjVLUzloRC1lQTFIc0gzVUN4M21BSTNzNWdSY3ZVU3BWcUxTbzNQdQ?oc=5",
     "resolved_at": "2026-12-06T07:23:43+00:00"
@@ -18645,7 +18645,7 @@
   },
   "eecbf3c7bc6e113db5a7e74241061a36ce5af06c1a5c3a54d6c08425c4237e66": {
     "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81OFNGaXdqS3dyR2RraWE5UGtOczlBc01fWWw2OE5lYXg5TnZDTWxFWVNzM2xfZTUxdExIYXhtMDM4ZklJakV2ZnRGOE5LUVRNYzZJY2YwQXo3eHJSVjJ5RnhmVVNSdXF6dlZpVQ?oc=5",
-    "resolved_at": "2026-12-06T07:23:31+00:00"
+    "resolved_at": "2026-12-13T17:32:47+00:00"
   },
   "eed6a17a21ffa884512cd01a1899a32507eafa06e67192f8e2644bca671b4ed1": {
     "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdHJLemdjOVF4aG5ycHplUWdaYmZLU1J6LTdlcnpFWGt3cUY1bG0zcUxGWFM4TnB6R1UxOE03MTROZ2RLNmNWaEkzcw?oc=5",
