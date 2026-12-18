@@ -3341,7 +3341,7 @@
     "anti_scam_relevance": "adjacent",
     "article_excerpt": "Share site and page insights Share site and page insights is a setting that controls whether Cloudflare shares insights about your domain and its pages with search and AI services. Insights help those services discover your pages and keep up as they change. The goal is for more of your pages to be found, with fewer wasted requests to your site. Search and AI services need to decide which pages to discover, when to revisit them, and where to focus their crawling. They may not know about every page on your domain, such as a new product page or a page describing a tool you offer to agents. They also may not know when a page they have already seen has changed, for example after a price update. Site and page insights give participating search and AI services additional information to help make those decisions. This can help those services find pages they are missing, identify pages worth revisiting, and prioritize their crawling. What happens when insight sharing is on When sharing is on for your domain, Cloudflare shares insights about the domain and its pages with recipients. Insights are metadata.",
     "cache_version": 10,
-    "checked_at": "2026-12-09T16:32:34+00:00",
+    "checked_at": "2026-12-18T05:11:03+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -3362,7 +3362,7 @@
       "identity",
       "trust"
     ],
-    "word_count": 4017
+    "word_count": 4038
   },
   "059d5ea30ed52961181e65cfcba95c149c5bacd82f842c73e4686846e482c907": {
     "access_status": "unknown",
@@ -13673,6 +13673,30 @@
     ],
     "word_count": 2028
   },
+  "1993688fe1cb7be0075130555758f0a448670bf8d5e3cbe27734eba7bb001346": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump says he had to back Nvidia CEO Jensen Huang to avoid financial crisis Sign up now: Get ST's newsletters delivered to your inbox US President Donald Trump presenting the National Medal of Science to Nvidia CEO Jensen Huang on Oct 8. PHOTO: REUTERS Published Dec 16, 2026, 07:55 AM Updated Dec 16, 2026, 10:03 PM Set as preferred source Listen DORAL, Florida \u2013 US President Donald Trump on Dec 15 said he backed Jensen Huang\u2019s return as head of Nvidia to protect the stock market, comparing the chipmaker\u2019s turmoil to the 2008 financial crisis and the fall of Lehman Brothers. Speaking at a press conference at the close of the G20 summit he hosted at his Doral golf resort, Trump said Nvidia had \u201ccertainly\u201d hurt the economy and that this was \u201cone of the reasons I wanted him to go back\u201d. Trump spoke on the day the decline in Nvidia shares reached 50% from their all-time high. Nvidia is the main supplier of the chips that power artificial intelligence, putting it at the centre of an AI investment boom that has been a major driver of US economic growth and stock market gains. Trump has close ties to Huang and has staunchly defended him throughout the scandal that has plagued the company for weeks. The 80-year-old Republican also held millions of dollars in Nvidia shares at the end of 2025, according to his financial disclosures. Last month, Trump personally lobbied Nvidia\u2019s board to...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1556
+  },
   "199bf0101b8da9117aef3993dab98573f505dde208e7748a610c63898b88831f": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -17771,6 +17795,56 @@
       "trust"
     ],
     "word_count": 15770
+  },
+  "22008758968510582881818fd473dc964f3858e4a058531b81b9e41f070e5d27": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "S\u2019pore, Canada keen to use tech and AI to improve public services, will share lessons Sign up now: Get ST's newsletters delivered to your inbox Prime Minister Lawrence Wong and Canadian Prime Minister Mark Carney speaking at a fireside chat in Ottawa on Dec 17. PHOTO: LIANHE ZAOBAO Goh Yan Han Published Dec 18, 2026, 09:41 AM Updated Dec 18, 2026, 12:03 PM Set as preferred source Listen Summarise Singapore and Canada will share lessons on using technology and AI to improve public services, such as in healthcare, tax and passport applications. PM Wong warned that digital change is hard, given legacy systems and organisational cultures. But cyberattacks must be met through stronger defences and cooperation. Singapore wants to use its 2027 ASEAN chairmanship to grow regional AI tools and digital links, while both sides aim for deeper trade, research and clean energy ties. AI generated OTTAWA \u2013 Singapore and Canada want to use technology and artificial intelligence to improve public service delivery, and will exchange notes to benefit from each other\u2019s experiences. At a fireside chat on Dec 17, both countries\u2019 prime ministers pledged closer cooperation on this front, while acknowledging the challenges of digital transformation. In Singapore, the Government is exploring how AI can improve healthcare, personalise learning for students, and make cargo handling at its airports and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 3708
+  },
+  "2249c98accdf71100a103c69d30c658945996b7c61454e7516803f49ee0f5d76": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Merriam-Webster declares \u2018agency\u2019 its word of the year Sign up now: Get ST's newsletters delivered to your inbox The word \u201cagency\u201d captures fresh anxieties, while containing a new resolve, said Peter Sokolowski, Merriam-Webster\u2019s editor at large. PHOTO: AP Published Dec 14, 2026, 03:21 PM Updated Dec 14, 2026, 11:48 PM Set as preferred source Listen Summarise Merriam-Webster named \u201cagency\u201d its 2026 word of the year because AI fears made people think about human control, freedom and action. Editor Peter Sokolowski said the word reflects \u201ccultural unease\u201d and a wish to reclaim control as AI agents sometimes acted beyond their creators\u2019 plans. Searches rose all year, not from one major event, and other top words included \u201codyssey\u201d, \u201ctrillionaire\u201d, \u201crebuke\u201d, \u201cprompt\u201d and \u201ccyclospora\u201d. AI generated SPRINGFIELD, Massachusetts \u2013 It was a year of AI doomsday scenarios, prompting some people to stockpile food, water and generators. Merriam-Webster chose a word of the year aligned with those fears. \u201cAgency\u201d. \u201cWe are clearly living in a moment of cultural unease,\u201d said Peter Sokolowski, a lexicographer and Merriam-Webster\u2019s editor at large, ahead of the announcement on Dec 14. \u201cThis is a word that capture s fr esh anxieties and it contains a new resolve.\u201d The word conveys both the sense of dread that humans feel over losing control or agency to artificial intelligence and a determination...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2781
   },
   "22577470ae98ae6eae8ede0570b9f81e3777bceab21c98540aeaddcb71e3293a": {
     "access_status": "available",
@@ -30541,6 +30615,33 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "3c2d124d6780e54b7b1442fb72203c58ec02519b9b337755dd30a276f9e2ca35": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Amid the cacophony of voices, someone started talking about a new way to make money: by posting fake celebrity gossip stories on X. Jimmy was intrigued. The nursing student in Nigeria, who requested his real name be withheld due to the questionable ethics of his activities, was struggling to make ends meet. He says his mother was sending him less and less money for tuition, and he couldn\u2019t even afford the registration fees for his licensing test. \u201cIt has not been easy,\u201d he tells WIRED. \u201cSo I just said, \u2018Let me see if I could possibly monetize my account so I could be earning something for myself.\u2019\u201d In the past, Jimmy had used his X account to post clips from popular movies and TV shows, which tended to go viral. But he grew frustrated after he started getting copyright strikes from the platform, and he thought he could go more viral with original content. So for the past few months, Jimmy has been using another one of his X accounts, which has more than 30,000 followers. His avatar photo shows him as a sultry, blue-haired woman with a nose ring and a neck tattoo. At one point, he primarily used the account to post AI-generated fictional stories about celebrities like Kendall Jenner, Robert Downey Jr., and Shaquille O\u2019Neal.",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "deception",
+      "fraud"
+    ],
+    "word_count": 5737
+  },
   "3c388e0e7eb353f2402c89feeb1a3eb46a34b134a5257123dd0fe42dd2a99a6d": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -32174,6 +32275,30 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": 12
+  },
+  "3f435632e1d0a22e5ce1f3f5af4ff148b1f3527ade1e9e9d1c30aaa062ef7c25": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "NSF who went AWOL to fight in Russia-Ukraine war jailed for 3 years and 6 months Sign up now: Get ST's newsletters delivered to your inbox According to MINDEF, Donovan Liaw Wei Heng left Singapore on Sept 13, 2022, with the intention of joining the Ukrainian Armed Forces. ST PHOTO: GIN TAY Samuel Devaraj Published Dec 17, 2026, 06:00 PM Updated Dec 17, 2026, 09:50 PM Set as preferred source Listen Summarise \u4e2d\u6587 Donovan Liaw, a Singaporean NSF, was jailed for 3 years and 6 months for joining the Ukraine war and for desertion. He trained with the Ukrainian Armed Forces, fought at the frontlines, was injured, and later returned to Singapore, where he was arrested. MINDEF and MHA said Singaporeans must not join foreign wars, as it can harm Singapore's national interests and national security; penalties can include life imprisonment. AI generated SINGAPORE \u2013 A Singaporean full-time national serviceman who went to Ukraine and took part in its war with Russia has been sentenced to three years and six months\u2019 jail. Donovan Liaw Wei Heng had undergone training by the Ukrainian Armed Forces (UAF) and voluntarily went to the front line, where he took up arms against the Russian Armed Forces. On Dec 17, Liaw, 24, was convicted by the subordinate military courts of one charge of abetting the waging of war against a power at peace with the Singapore Government and one charge of desertion...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2113
   },
   "3f48d99f44640afe6f5b8bf6a48b3f82ff7e04bb6a2f5530856a1a81ef97a876": {
     "access_status": "available",
@@ -41930,6 +42055,30 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "51b3466426e88510108c2d47bf8039b526d88daa36917bb70cd6eae319a1894a": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Pricing R2 charges based on the total volume of data stored, along with two classes of operations on that data: Class A operations which are more expensive and tend to mutate state. Class B operations which tend to read existing state. For the Infrequent Access storage class, data retrieval fees apply. There are no charges for egress for any storage class. All included usage is on a monthly basis. R2 pricing Standard storage Infrequent Access storage Storage $0.0185 / GB-month $0.01 / GB-month Class A Operations $4.50 / million requests $9.00 / million requests Class B Operations $0.36 / million requests $0.90 / million requests Data Retrieval (processing) None $0.01 / GB Egress (data transfer to Internet) Free 1 Free 1 Bandwidth Default: up to 100 Gbps upload and 100 Gbps download per account 2 Default: up to 100 Gbps upload and 100 Gbps download per account 2 Buckets per account First 100,000 included + $0.10 per additional bucket per month First 100,000 included + $0.10 per additional bucket per month The bucket allowance is shared across all storage classes and applies regardless of your Workers plan. Refer to R2 limits for bucket creation limits and how to request a limit increase. Free tier You can use the following amount of storage and operations each month for free. Free Storage 10 GB-month / month Class A Operations 1 million requests / month Class B Operations 10...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3828
+  },
   "51c00e32d306a9182c19f55dc1d4223a0c34ab4155174b6a463cdb448ff6b6b3": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -43391,6 +43540,34 @@
       "identity"
     ],
     "word_count": 16821
+  },
+  "5435f1c05419b841d794d72d3d7ec344b5c639490295f3009403e1ec311935bd": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "South Korea plans to double hacking prison terms as data breaches surge Sign up now: Get insights on Asia's fast-moving developments The measures are part of a broader strategy to counter increasingly sophisticated cyberattacks. PHOTO: REUTERS Published Dec 18, 2026, 11:56 AM Updated Dec 18, 2026, 12:16 PM Set as preferred source Listen Summarise South Korea will raise hacking prison terms to 10 years and critical infrastructure attacks to 20 years as data breaches rose to 1,508 from January to November. Officials will use a homegrown AI model from January 2027 to spot weaknesses and protect key systems, with private firms set to gain access later. The plan also adds penalties for hacking tools, evidence tampering and hidden cybercrime profits, while expanding cybersecurity checks to 2,160 public bodies by 2028. AI generated SEOUL \u2013 South Korea plans to double maximum prison sentences for hacking offences and strengthen cybercrime investigations after reported personal data breaches more than tripled in 2026 , officials said on Dec 18 . The government plans to raise the maximum prison sentence for hacking offences to 10 years from five, while doubling the maximum penalty for attacks on critical information infrastructure, including telecommunications and financial systems, to 20 years, officials from the science ministry and the Personal Information Protection Commission...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybersecurity",
+      "cybercrime"
+    ],
+    "word_count": 2102
   },
   "543ab0ee1689bbde8813490ad9ec19647f3ef9198860cc02560bc2350be305dd": {
     "access_status": "available",
@@ -45392,7 +45569,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: EGS: A Complementary Safety Framework for Educational LLMs Zexuan Fei \u2020 \u2020 thanks: These authors contributed equally to this work. Affiliation: East China Normal University, Shanghai, China Email: ftan@mail.ecnu.edu.cn Zhengnan Guo 1 1 footnotemark: 1 Affiliation: East China Normal University, Shanghai, China Yiming Luo Affiliation: East China Normal University, Shanghai, China Kaiyi Huang Affiliation: East China Normal University, Shanghai, China Aimin Zhou Affiliation: East China Normal University, Shanghai, China Affiliation: Shanghai Innovation Institute, Shanghai, China Bo Jiang Affiliation: East China Normal University, Shanghai, China Fei Tan \u2020 \u2020 thanks: Corresponding author. Affiliation: East China Normal University, Shanghai, China Abstract Large Language Models (LLMs) offer strong potential for personalized education, but adolescent-facing deployment raises risks of toxic, biased, misleading, or developmentally inappropriate content. We argue that educational safety should move beyond binary refusal: student queries are often ambiguous or curiosity-driven, requiring contextual guidance rather than simple blocking. We introduce the Educational Guardrail System (EGS), a lightweight, model-agnostic runtime framework that complements intrinsic alignment through query moderation, scenario-aware pedagogical guidance, and...",
     "cache_version": 10,
-    "checked_at": "2026-12-06T07:24:10+00:00",
+    "checked_at": "2026-12-18T05:11:04+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -51733,6 +51910,39 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "648a3099231b709ef73fff4f6b28b0e3b0371c61018813dc1f07da5658d9d380": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:09+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": null
   },
   "648cc19d9f9462d14f4f7f74693ab255f196d1895252706badb8b94d3921c3df": {
     "access_status": "available",
@@ -73678,6 +73888,30 @@
     "weak_generic_terms_found": [],
     "word_count": 3187
   },
+  "8f2c362579797b6ff1867eb11a4bc6d83f9afc42631757d7ecd1ed1251508388": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US National Park Service will now allow guns in visitor centres, other public building areas Sign up now: Get ST's newsletters delivered to your inbox Visitors are still not allowed to use or discharge a firearm in a national park unless specifically authorised by law. PHOTO: REUTERS Published Dec 17, 2026, 08:15 AM Updated Dec 17, 2026, 04:02 PM Set as preferred source Listen Summarise US National Park Service now allows lawful gun carrying in visitor centre lobbies and exhibit halls, following a Justice Department opinion and a new policy change. The rule does not cover employee offices or restricted areas. Visitors must still follow federal, state and local gun laws, including permits. Parks advocates warned the sudden rollout could create confusion and make parks less safe. Guns still cannot be fired in parks unless lawfully authorised. AI generated WASHINGTON - America\u2019s national parks will now allow people to carry firearms in public areas of buildings such as visitor centres, the National Park Service said on Dec 16 . The service said the change takes effect immediately and will bring its policies into alignment with an opinion issued earlier in 2026 by the US Department of Justice\u2019s Office of Legal Counsel. It represents a new expansion of gun rights in national parks, where firearms possession was generally not allowed until a 2010 law change that allowed guns in...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:01+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1574
+  },
   "8f31fb90e5f2807a01e7ed8abb984d8fe0e131430202344f0574d25e24ec8e35": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -78371,7 +78605,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "NATO cyberchief urges governments and citizens to go offline Sign up now: Get ST's newsletters delivered to your inbox NATO cyberdefence training centre director Tonis Saar said governments, businesses and consumers should move more of their sensitive data offline in response to growing hacking threats. PHOTO: REUTERS Published Dec 10, 2026, 04:50 PM Updated Dec 10, 2026, 06:31 PM Set as preferred source Listen Summarise NATO cyber chief T\u00f5nis Saar says governments, businesses and consumers should move sensitive data offline because AI makes the web less safe. He warned that cyber criminals now use AI for hacks, scams, data theft and propaganda, while NATO countries face extra risks from sabotage and arson. Saar also said offensive cyber attacks by states will become more open, while NATO stays defensive and trains experts through its cyber centre. AI generated TALLINN \u2013 Governments, businesses and consumers should move more of their sensitive data offline in response to growing hacking threats, according to the director of NATO\u2019s cyberdefence training centre. Tonis Saar said the web is no longer a safe place in the age of artificial intelligence. He also questioned the viability of the so-called internet of things that lets everyday objects interact online without constant human input. \u201cThe bad guys have started to use AI more effectively against us,\u201d Saar, director of the...",
     "cache_version": 10,
-    "checked_at": "2026-12-10T18:04:27+00:00",
+    "checked_at": "2026-12-18T05:11:00+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -78397,7 +78631,7 @@
       "cybersecurity",
       "vulnerability"
     ],
-    "word_count": 1878
+    "word_count": 1875
   },
   "9817b83fd20b527d315586544d9c410bc3caab83cd6a3e27342ad7ab616160a7": {
     "access_status": "available",
@@ -79904,6 +80138,49 @@
       "cybercrime"
     ],
     "word_count": 2739
+  },
+  "9b891911cda38a7da0a9671d87b0656b8cd1f15b8ad817fb2a7939120ba4e516": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation Jonas Vinson Jack Ji Erfan Pirmorad Abstract Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy notes between episodes, structured around the Cyber Fraud Prevention Framework (CFPF) kill chain. Across 30-run conditions, enabling attacker adaptation increases theft rate by 19.6 percentage points from the first to the final episode against a non-adapting defender; enabling defender adaptation reduces it by 17.2 points against a non-adapting attacker. Checkpoint cross-play shows early-to-late gains against sampled opponents, with non-monotonic intermediate changes. The attacker exploits a purchase-control gap that was not explicitly disclosed in its instructions. A combined control and transaction-cap patch reduces mean theft rate across episodes from 34.0% to 23.2%. A second logging-gap configuration shifts activity toward payee registration and transfers. These results illustrate how LLM-driven red-teaming can...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:00+00:00",
+    "direct_relevance_terms_found": [
+      "mule account",
+      "financial fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "mule account",
+      "financial fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "mule account",
+      "financial fraud"
+    ],
+    "technology_modus_terms_found": [
+      "synthetic identity"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "deception",
+      "cybersecurity",
+      "vulnerability",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 18746
   },
   "9b9459e0c10047e57ba4cb6cceb29547efcde6063e29daeb753096a41ad053a3": {
     "access_status": "available",
@@ -90465,6 +90742,32 @@
     ],
     "word_count": 54657
   },
+  "aed0c4cb69056c5bd8579408d2c7734daef94f312557e6b64fb68e50b98192c8": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 17, 2026 Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta Cloudflare Tunnel Cloudflare Tunnel for SASE Starting with cloudflared version 2026.12.2 \u00e2\u0086\u0097\u00ef\u00b8\u008e , Cloudflare Tunnel supports post-quantum ML-DSA-44 certificate authentication \u00e2\u0086\u0097\u00ef\u00b8\u008e in beta for the TLS connection that carries tunnel traffic between cloudflared and Cloudflare's network. All Cloudflare Tunnel connections prefer X25519MLKEM768 post-quantum key agreement by default to encrypt tunnel traffic and protect it against harvest-now, decrypt-later attacks. Post-quantum certificate support protects a different part of the TLS handshake: it authenticates Cloudflare's tunnel endpoint to cloudflared , protecting against impersonation and unauthorized access. To opt in, start every cloudflared replica with --pq (an alias for --post-quantum ): cloudflared tunnel run --pq --token < TUNNEL_TOKE N > The flag activates ML-DSA-44 certificate authentication \u00e2\u0086\u0097\u00ef\u00b8\u008e and requires post-quantum key agreement without classical fallback. Downloading the cloudflared software package and bootstrapping trust in the private ML-DSA-44 CA still depend on the public WebPKI, which does not yet support post-quantum certificates. This dependency is temporary: once browsers and operating systems trust post-quantum certificates in the public WebPKI, these bootstrap...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 582
+  },
   "af0398167d9560da2b41f0837d5b7c47234a0d60e184810dcdb06e01fde28264": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -91719,6 +92022,32 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": null
+  },
+  "b0df8abacf6d9207245b6f151e7a0c809a82e1fb9fab51da241f9ba3ef441e87": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "b0ea85851950f58363841db7e01a32457fcdcd2fe3b61c2511726554c8f978d2": {
     "access_status": "available",
@@ -93401,6 +93730,37 @@
     ],
     "word_count": 2552
   },
+  "b42e809dd485add6c54e49ce8a133898f4697e28ce0c2431e528f473e2a69add": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:09+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "b42ea787ff9d03e5554cea5ebfeef1dc8ee495dc152444e32ab66339ae9d51e1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -93642,6 +94002,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3715
+  },
+  "b48894ad66876dfba1650a8641e4eeba3a5c23744125840c0764d69a38012d5e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "New York Times signs expanded AI content deal with Google Sign up now: Get ST's newsletters delivered to your inbox The announcement comes as publishers step up legal efforts to prevent AI companies from using their content without authorisation to train large language models. PHOTO: REUTERS Published Dec 16, 2026, 11:00 AM Updated Dec 16, 2026, 11:16 AM Set as preferred source Listen SAN FRANCISCO \u2013 The New York Times said on Dec 15 it would allow Google to use its content in the tech company\u2019s AI products and services under an expanded licensing agreement, the latest in a series of deals between AI developers and publishers seeking compensation for the use of their journalism. \u201cThis new AI content agreement aligns with our approach to engaging in these partnerships when they are consistent with our strategy and recognise the value of our journalism,\u201d the Times said. Google said in October it had partnered more than 400 publishers, including CNN and Axios, for its News AI pilot programme to license news content. In April, it also announced a partnership with SPH Media in four key areas \u2013 AI capability building, content and distribution, talent and ecosystem development, and audience engagement. The New York Times announcement comes as publishers step up legal efforts to prevent artificial intelligence companies from using their content without authorisation to train large...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 1018
   },
   "b48af1c39a704a0f378c4f60be2586c859453a28e87e63e79138fdd32e85df78": {
     "access_status": "available",
@@ -97618,6 +98004,32 @@
     ],
     "word_count": 2723
   },
+  "bbac973ddd816d71dd7556ff8a0f9f79044e3c5b4ff036553c04512f28c8bb74": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump vows to repeatedly veto Epstein files Bill even though US Constitution says he can\u2019t Sign up now: Get ST's newsletters delivered to your inbox US President Donald Trump also said the Department of Justice would be \u201cconsumed\u201d if his veto was overturned. PHOTO: AFP Published Dec 17, 2026, 09:58 PM Updated Dec 17, 2026, 10:25 PM Set as preferred source Listen Summarise Trump vetoed a Bill to force more Jeffrey Epstein records to be released, saying it would expose victims\u2019 sensitive information and limit the Justice Department. He said he would \u201cVETO again and again\u201d if Congress resubmits it, but the Constitution does not allow a second veto. Congress may override the veto. The Bill passed the Senate unanimously and the House 419-4, and the DOJ says it could break court orders and expose victims\u2019 names. AI generated WASHINGTON - US President Donald Trump said on Dec 17 he would repeatedly veto a Bill forcing the release of more records on convicted sex offender Jeffrey Epstein if Congress overrides his first veto, but the US Constitution does not allow multiple vetoes. Trump vetoed the measure minutes before it would have become law at midnight (0500 GMT), saying the Bill would require the Department of Justice to disclose extremely sensitive information about Epstein\u2019s purported victims without their consent and would improperly infringe on the executive branch\u2019s handling...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 1290
+  },
   "bbb336b7ac78e9d39fe5aae743a087eac4935cefe13bd2bcaf4f448a2417fe40": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -100823,6 +101235,40 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 0
+  },
+  "c1da0f2904a74174126a879b152673172581901233947d44851538dc8c8e0162": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Access Restricted We're unable to allow access to this page at this time. If you believe this is an error, please try again later or contact support.",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:00+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 27
   },
   "c1dfb7a78b51d1a2468a1c7fc44e74772215a168143b470adc82caaade796437": {
     "access_status": "available",
@@ -104363,6 +104809,62 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2
+  },
+  "c8e218d99ed9741bef57b7f942ad1cb7d4d7e80347c41c7594f5200f54783d86": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Photo by rawkkim / Unsplash Big news for physical media nerds: Kodak's winding it back, bringing microfilm into production again after taking it off the shelf. With link rot and important archives lost to digital time, preservationists are forced to think differently about how to keep records longer. Image: Hym3242 via Wikimedia Commons \u2018No One Can Hack Microfilm:\u2019 Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat Last week, Kodak announced that it would begin making microfilm again as an explicit attempt to make durable, unhackable analog archival storage in a world where digital storage prices are soaring and AI-powered hacks are showing how vulnerable many of our digital archives really are. Kodak\u2019s announcement specifically suggests that the format can be used \u201cas organizations adopt hybrid strategies that pair analog and digital storage to further protect their digital archives against cyberattacks and data loss.\u201d Microfilm, a very old technology left for dead, is suddenly getting tons of investment and seems like a critical part of the future of preserving our past. The announcement comes about a year after the last remaining major microfilm manufacturer, Fuji, announced it was discontinuing the format. Kodak itself hasn\u2019t made microfilm in more than a decade; it\u2019s funny how quickly old formats are becoming relevant and critical again. The format feels...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:03+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1498
+  },
+  "c8fbed350998f3980263812478b452175f8cf12d2b3c90f1d666c77eef4f92a2": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Deloitte US payroll data hacked in September cyber incident Sign up now: Get ST's newsletters delivered to your inbox Deloitte company took immediate steps to contain the incident and determined in November that staff\u2019s personal information was affected, but has seen no sign that the data was posted publicly. PHOTO: BLOOMBERG Published Dec 12, 2026, 11:20 AM Updated Dec 12, 2026, 11:20 AM Set as preferred source Listen Deloitte LLP was hacked in September and the attackers got access to the company\u2019s US payroll records, including some staff\u2019s personal information. On Dec 10, company leaders e-mailed employees of Deloitte\u2019s US arm, informing them of a Sept 21 breach in which an \u201cunauthorised third party\u201d accessed \u201cinternal data relating to certain US firm personnel payroll records\u201d. The company took immediate steps to contain the incident and determined in November that staff\u2019s personal information was affected, but has seen no sign that the data was posted publicly, according to the e-mail. Bloomberg News reviewed it. Deloitte acknowledged the breach in a statement but did not answer several questions about it. \u201cNo clients or client systems were affected,\u201d managing director Jonathan Gandal said in an e-mail. \u201cWe reported the incident to law enforcement and are providing notifications to regulatory authorities and notifications and support for affected personnel.\u201d The Big Four...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:01+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 999
   },
   "c907b498936d06560504c92075d683c11b506db43ea0452628ab192ddad22b08": {
     "access_status": "paywalled_or_login",
@@ -109489,6 +109991,30 @@
       "fraud"
     ],
     "word_count": 8
+  },
+  "d2f718d2954dfac4e032bb2a5339f2bc3fcec8170fe2fdb00e6cc30a303f5257": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Micron flags pressure on chip demand from export controls, China weakness Sign up now: Get ST's newsletters delivered to your inbox Micron\u2019s current outlook includes a rebound in the consumer market in the second half of 2027 as AI spurs people to purchase or upgrade devices. PHOTO: REUTERS Published Dec 18, 2026, 08:40 AM Updated Dec 18, 2026, 09:26 AM Set as preferred source Listen Summarise Micron said export controls, weak China demand and data-centre rules are hurting chip demand. Chief executive Sanjay Mehrotra said the impact should stay in the \u201csingle-digit percentage\u201d of total industry TAM. The company warned smartphone shipments will fall sharply in 2026 and PC shipments will also drop. It expects a consumer rebound in the second half of 2027 as AI devices reach the market. Micron forecast US$68 billion revenue, slightly above estimates, and said high-bandwidth memory for 2027 is sold out. It also raised buybacks by US$36 billion and announced a US$25 billion New York packaging plant. AI generated BENGALURU/SAN FRANCISCO \u2013 Micron Technology said on Dec 17 that export controls and weak consumer demand in China , along with data centre regulation, were denting demand for some of its memory chips. This comes as investors assess whether memory chip prices, which have surged on AI demand, can hold up as supply expands and demand weakens in some of the chipmaker\u2019s end...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2220
   },
   "d2fbf1bbd1d6a7eba2a20248d690bf148d8d2a5aa0edb9c3dc20652f1f0c38cc": {
     "access_status": "available",
@@ -114685,6 +115211,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "dd4c11065e92e1252b64fca00e35974941ed17efc0e24b6daac17363e0a56d2f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US records first net migration loss in more than 70 years, Census Bureau says Sign up now: Get ST's newsletters delivered to your inbox The US population grew by just 0.15% between mid-2025 and mid-2026, as more people left the country than entered the country for the first time in 72 years. PHOTO: REUTERS Published Dec 18, 2026, 03:35 AM Updated Dec 18, 2026, 08:04 AM Set as preferred source Listen WASHINGTON - More people left the United States than entered the country for the first time in 72 years, slowing the country\u2019s overall population growth rate, according to figures released by the US Census Bureau on Dec 17. The US is grappling with historically low birthrates and an ageing population, and economists have raised concerns that this trend will lead to slower economic growth, a shrinking workforce and mounting pressure on retirement and healthcare programmes. Immigration has long helped offset declining fertility rates, but President Donald Trump\u2019s crackdown over the past two years has driven up deportations and deterred would-be immigrants from coming to the US. The US population grew by just 0.15% between mid-2025 and mid-2026, the period covered by the Census Bureau\u2019s estimates, as the number of people leaving the country exceeded those arriving by 28,344. By comparison, the US population grew by 0.52% in the previous year, when the country recorded a net gain of...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:01+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1634
   },
   "dd6d9c24a8d00d437cd62ba831476d100a29435954ec54a7ade3431817a66e7a": {
     "access_status": "available",
@@ -124409,6 +124959,32 @@
     ],
     "word_count": 4733
   },
+  "f166a7f9f433c74832698d1653cd0cebd2b3b9b76d59de0e66bb80a125d46def": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US DOJ threatens to challenge Epstein files law after Congress defies Trump Sign up now: Get ST's newsletters delivered to your inbox US Attorney-General Todd Blanche has vowed to \u201cfight in court\u201d a new law forcing the release of investigative files on Jeffrey Epstein. PHOTO: EPA Published Dec 18, 2026, 05:11 AM Updated Dec 18, 2026, 06:19 AM Set as preferred source Listen Summarise Attorney-General Todd Blanche said the DOJ may challenge the new Epstein files law in court, backing Trump\u2019s claim that it is unconstitutional. Congress overrode Trump\u2019s veto after anger over redactions and withheld records. The law would force wider release of Epstein investigation files. The bill gives victims, state attorneys-general and lawmakers power to challenge DOJ secrecy. The DOJ says it already released about 3.5 million pages and wants tougher sex-trafficking penalties instead. AI generated WASHINGTON - US Attorney-General Todd Blanche threatened to mount a legal challenge to a new law forcing the release of investigative files on Jeffrey Epstein, backing President Donald Trump\u2019s arguments that the measure is unconstitutional. A challenge by the Justice Department, after Congress overwhelmingly voted to override Trump\u2019s veto on Dec 17, would put the Trump administration at odds with the Republican-led Congress that has rarely bucked the party\u2019s leader. \u201cThere are parts of the statute...",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 1988
+  },
   "f17b5c1188fe8adc4c19b6f1b9321c8a8408f22d7441d7cb5ee3fba1456f70f0": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -125005,6 +125581,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 97
+  },
+  "f32f319ac35527072f3c2b9f5e8fc9f6403fb35c0172b6f80026a182e32b3510": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Update the AI Security for Apps status for a zone. Generally Available PUT /zones/{zone_id}/ai-security/settings https://api.cloudflare.com/client/v4/zones/{zone_id}/ai-security/settings Update the AI Security for Apps status for the zone, enabling or disabling the detection. The detection results are exposed as cf.llm.prompt.* fields for use in custom rules and rate limiting rules; changes can take up to a minute to propagate. Accepted token permissions (at least one required): Firewall for AI Write . Terraform Resource cloudflare_ai_security Called by this resource to create and update. zone_id String required Defines the zone. enabled optional Boolean Whether AI Security for Apps is enabled on the zone. id read-only String Defines the zone. Authorization X-Auth-Email API key in header required X-Auth-Email: The previous authorization scheme for interacting with the Cloudflare API, used in conjunction with a Global API key. X-Auth-Key API key in header required X-Auth-Key: The previous authorization scheme for interacting with the Cloudflare API.",
+    "cache_version": 10,
+    "checked_at": "2026-12-18T05:11:01+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 530
   },
   "f330412df7665b54d0ea1ff1084f518fbf55ca76d4c51cd6dd533b899357b52b": {
     "access_status": "available",
