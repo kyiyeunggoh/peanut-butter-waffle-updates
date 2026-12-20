@@ -5628,6 +5628,30 @@
     ],
     "word_count": 28754
   },
+  "0a172e4e637b29487f3cdf09589936ee37b5fe172fcecc70548f3e11e9177939": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Asked recently about why he\u2019s been hosting livestreams on Kick and Twitch , he launched into a thumbnail history of recent US presidential campaigns. \u201cIn politics, whoever dominates the latest form of communication wins,\u201d McEntee told Axios last week. \u201cFDR and the radio, JFK and the television, Trump and Twitter, Obama and the millennials with Facebook. In 2024, Trump and the podcast bros.\u201d On TikTok, where McEntee has more than 3 million followers and his videos about politics and culture war topics regularly rack up tens of millions of views, McEntee said : \u201cIf Ted Cruz is allowed to run for president, I think a TikToker is.\u201d McEntee is no ordinary TikToker: The clean-cut former college football quarterback served as President Donald Trump\u2019s personal aide during his first term, before he was escorted from the White House in 2018 after a background check raised red flags about his gambling winnings and taxes. (He later testified that he resigned.) He then tapped right-wing billionaire Peter Thiel to fund a conservative dating app called The Right Stuff, eventually returning to the White House in 2020 as director of personnel. He currently works as a lobbyist for Chinese tech firms that have been added to a Pentagon trade blacklist. And he is quickly emerging as the 2028 Republican presidential candidate of choice for a group of far-right influencers plotting to seize control...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:23+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 5797
+  },
   "0a1d2b62750a894255d4f9de5b357a018e63e7a60c6ec22015a5e9f21a9c251c": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -7788,7 +7812,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-12T14:44:33+00:00",
+    "checked_at": "2026-12-20T04:52:30+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "investment scam"
@@ -7956,6 +7980,33 @@
       "cybercrime"
     ],
     "word_count": 0
+  },
+  "0efb64c412821a818f5b796d4381e4d1f82ae58dae1e7c6e568c5effef83c5d4": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Second Google engineer resigns publicly amid AI concerns Sign up now: Get ST's newsletters delivered to your inbox Neel Nanda\u2019s resignation follows that of Jeff Klingner, who left Google earlier in December after 14 years with the company. PHOTO: AFP Published Dec 19, 2026, 10:30 AM Updated Dec 19, 2026, 05:13 PM Set as preferred source Listen SAN FRANCISCO \u2013 A second Google engineer has resigned because of concerns about artificial intelligence safety. Neel Nanda, who said he ran Google\u2019s interpretability team for three years, said on social media on Dec 18 that he does not think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happens inside AI models. \u201cAI is going too fast,\u201d Nanda wrote on X. \u201cWe urgently need to slow AI development and speed up safety. I\u2019m shifting focus to buying us time.\u201d Nanda, like other Big Tech employees who have resigned in recent months, expressed grave concern about the pace of AI development and AI companies\u2019 ability to keep models under human control. \u201cModels are getting better and better at hiding their thinking, planning and deception,\u201d he wrote. \u201cWe\u2019re rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security.",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:25+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "deception",
+      "trust"
+    ],
+    "word_count": 1360
   },
   "0f00b087e09bfa78084682c01cba880cfbbafe67de24c037dec690775387aaa0": {
     "access_status": "available",
@@ -22293,6 +22344,32 @@
     ],
     "word_count": 403
   },
+  "2b1fbe02d9c8f0089b027bbabf6aa676e982317999defec1d5049003cdf706e0": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 18, 2026 WAF Emergency Release - 2026-12-18 WAF This release introduces new rules in the Cloudflare Managed Ruleset for Node.js CVE-2026-143945 \u00e2\u0086\u0097\u00ef\u00b8\u008e . Supplementary information around the underlying vulnerability is available through Zero Wire Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code \u00e2\u0086\u0097\u00ef\u00b8\u008e . Ruleset Rule ID Description Previous Action New Action Comments Cloudflare Managed Ruleset ...ee639fae NodeJS - DoS - CVE: CVE-2026-143945 \u00e2\u0086\u0097\u00ef\u00b8\u008e N/A Block This is a new detection. Cloudflare Managed Ruleset ...dfed6ed0 NodeJS - DoS - CVE: CVE-2026-143945 \u00e2\u0086\u0097\u00ef\u00b8\u008e N/A Block This is a new detection. December 18, 2026 WAF Emergency Release - 2026-12-18 WAF This release introduces new rules in the Cloudflare Managed Ruleset for Node.js CVE-2026-143945 \u00e2\u0086\u0097\u00ef\u00b8\u008e . Supplementary information around the underlying vulnerability is available through Zero Wire Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code \u00e2\u0086\u0097\u00ef\u00b8\u008e . Ruleset Rule ID Description Previous Action New Action Comments Cloudflare Managed Ruleset ...ee639fae NodeJS - DoS - CVE: CVE-2026-143945 \u00e2\u0086\u0097\u00ef\u00b8\u008e N/A Block This is a new detection. Cloudflare Managed Ruleset ...dfed6ed0 NodeJS - DoS - CVE: CVE-2026-143945 \u00e2\u0086\u0097\u00ef\u00b8\u008e N/A Block This is a new detection. WAF Emergency Release - 2026-12-18 This release...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:23+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "vulnerability"
+    ],
+    "word_count": 252
+  },
   "2b26b1e02b4482494adca88a4796eda53e3577c9b38b9b0cc6be86a4b10cd72e": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -22861,6 +22938,30 @@
       "trust"
     ],
     "word_count": 2000
+  },
+  "2c7d005c9a3ffd3d72d24033e29f396dffac0128af0a01f7c30762917cc3435c": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Get the AI Security for Apps custom topics of a zone. Generally Available GET /zones/{zone_id}/ai-security/custom-topics https://api.cloudflare.com/client/v4/zones/{zone_id}/ai-security/custom-topics Get the custom topic categories defined for the zone. While AI Security for Apps is enabled, it scores every incoming prompt against these topics and writes the scores to the cf.llm.prompt.custom_topic_categories field, keyed by topic label. Topics can be configured while the detection is disabled, but no prompt is scored until you enable it. Terraform Resource cloudflare_ai_security_custom_topics Called by this resource to read and import. zone_id String required Defines the zone. topics optional Attributes List { 2 attributes } Custom topic categories for AI Security for Apps content detection. label String Unique label identifier. Must contain only lowercase letters (a\u00e2\u0080\u0093z), digits (0\u00e2\u0080\u00939), and hyphens. topic String Description of the topic category.",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:21+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 892
   },
   "2c7eb7db9bb8f5cba9445283310ca2782791565ff7d4aad7d1e8c7c4667b6616": {
     "access_status": "available",
@@ -35706,6 +35807,30 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "451b6a253f05b5ef6f13130ef709765f3bfcd087488203c5da029ca3621d66a7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "S\u2019pore\u2019s first F-35B jet unveiled at ceremony in Texas; will be based in Arkansas Sign up now: Get ST's newsletters delivered to your inbox The first F-35B jet for the Republic of Singapore Air Force was unveiled in Texas on Dec 19. PHOTO: MINDEF Aqil Hamzah Published Dec 19, 2026, 09:46 AM Updated Dec 19, 2026, 11:01 PM Set as preferred source Listen Summarise Singapore unveiled its first F-35B in Texas, marking a key step in the RSAF\u2019s plan to build a future fighter fleet and replace ageing F-16s. The jet will be based at Ebbing Air National Guard Base in Arkansas, where Singapore pilots will train with US Air Force instructors and other F-35 users. Singapore has ordered 20 F-35s in total. Deliveries continue in 2028 and 2030, and the programme is worth US$4.06 billion, says a US Department of War report. AI generated SINGAPORE \u2013 The first of Singapore\u2019s F-35 fighter jets has rolled off the production line, bound for a United States airbase. This marked a milestone in the Republic of Singapore Air Force\u2019s (RSAF) F-35 programme and an important step in building its future fleet of fighter jets, the Ministry of Defence (MINDEF) said in a statement on Dec 19. The F-35B \u2013 a variant of the fifth-generation stealth fighter that comes equipped with short take-off and vertical landing capabilities \u2013 was unveiled at manufacturer Lockheed Martin\u2019s production facility in Fort Worth...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:24+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2467
+  },
   "45255de51aa8fe13b17a1e4d3775f2755e07dae8f24648649f4ca74a5e24e4bf": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -44365,7 +44490,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts November 24, 2026 Updated prompt logging for AI Security for Apps WAF To log prompt content for AI Security for Apps, configure payload logging and use a WAF custom rule that references a field with the cf.llm.prompt prefix. When a custom rule matches, payload logging stores the extracted prompt. If no prompt is extracted and analysis falls back to the full request body, payload logging stores the full request body. This workflow replaces the previous AI Security Log Mode Ruleset procedure. For more information, refer to Log prompts for matching rules . November 24, 2026 Updated prompt logging for AI Security for Apps WAF To log prompt content for AI Security for Apps, configure payload logging and use a WAF custom rule that references a field with the cf.llm.prompt prefix. When a custom rule matches, payload logging stores the extracted prompt. If no prompt is extracted and analysis falls back to the full request body, payload logging stores the full request body. This workflow replaces the previous AI Security Log Mode Ruleset procedure. For more information, refer to Log prompts for matching rules .",
     "cache_version": 10,
-    "checked_at": "2026-12-12T18:03:42+00:00",
+    "checked_at": "2026-12-20T04:52:23+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -47958,6 +48083,30 @@
       "trust"
     ],
     "word_count": 2646
+  },
+  "5bba4da8a3203fb96fd6fc2c5caa7498ed52b8d2c32d2809cb7a0206462fb214": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Taiwan rejects Trump\u2019s remarks on \u2018made in China\u2019 AI chips Sign up now: Get insights on Asia's fast-moving developments Taiwan pushed back on Dec 19 against \u201cfalse\u201d remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \u201cmade in China\u201d. PHOTO: REUTERS Published Dec 19, 2026, 04:13 PM Updated Dec 19, 2026, 04:20 PM Set as preferred source Listen Summarise Taiwan rejected Donald Trump\u2019s \u201cfalse\u201d claim that advanced chips made on the island were \u201cmade in China\u201d. Taipei said \u201cmade in Taiwan\u201d reflects its \u201ctechnological capabilities\u201d and \u201cinternational reputation for reliability and security\u201d, and it will keep explaining this to the US and allies. The US is tightening export controls on Nvidia chips and has blacklisted 10 Taiwanese companies and two people over suspected illegal transshipment to China. AI generated TAIPEI - Taiwan pushed back on Dec 19 against \u201cfalse\u201d remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \u201cmade in China\u201d. Trump was discussing US export controls on advanced semiconductors, a day after US Commerce Secretary Howard Lutnick faced criticism from senators over efforts to prevent Nvidia chips from reaching China. \u201cThe chips are made in the country that everyone\u2019s talking about. They\u2019re made in Taiwan, to be exact \u2013 they\u2019re made...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:23+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1494
   },
   "5bc1551bf629c8d0899c284a4cd0ea67ba27fd45d865fa58f0f57094a7886f77": {
     "access_status": "available",
@@ -52125,6 +52274,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1385
+  },
+  "6422994c39a5017068dde5195878a54d6ec96ef93e60dff3007e5f7fc00144e6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 50,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "642d8de8e110453e8063cec6480ac051743de3e1478e04769537bf4dd93b7723": {
     "access_status": "available",
@@ -57193,6 +57368,49 @@
     ],
     "word_count": 21262
   },
+  "6d625fe23c30f05c6d26bc3dde5183bedcb2ecb3991d3a43cfec43eb93b1625b": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation Jonas Vinson Jack Ji Erfan Pirmorad Abstract Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy notes between episodes, structured around the Cyber Fraud Prevention Framework (CFPF) kill chain. Across 30-run conditions, enabling attacker adaptation increases theft rate by 19.6 percentage points from the first to the final episode against a non-adapting defender; enabling defender adaptation reduces it by 17.2 points against a non-adapting attacker. Checkpoint cross-play shows early-to-late gains against sampled opponents, with non-monotonic intermediate changes. The attacker exploits a purchase-control gap that was not explicitly disclosed in its instructions. A combined control and transaction-cap patch reduces mean theft rate across episodes from 34.0% to 23.2%. A second logging-gap configuration shifts activity toward payee registration and transfers. These results illustrate how LLM-driven red-teaming can...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:20+00:00",
+    "direct_relevance_terms_found": [
+      "mule account",
+      "financial fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "mule account",
+      "financial fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "mule account",
+      "financial fraud"
+    ],
+    "technology_modus_terms_found": [
+      "synthetic identity"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "deception",
+      "cybersecurity",
+      "vulnerability",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 18746
+  },
   "6d6d370e1384d7351df9720c956c84ef2f749923a9ba37c638b326df2a5a3434": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -61508,6 +61726,30 @@
     ],
     "word_count": 2181
   },
+  "762e3ebbd3453cf3937c625e9a8c29bbd19c49912ac72c019b5c56a61fdc48de": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content Blocked",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2
+  },
   "7645c9451a4829fca6b7c22c7f87d038424fb70e708db690791cf8eba630dadb": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -63234,6 +63476,44 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1263
+  },
+  "791d876ac1c45b0710a78facd689c80fedf4b45257f2b5972322e0cbe23d2f9e": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Printable PDFs Consumer Advocate Scammers like to find victims through social media",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:25+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 12
   },
   "7934498ee8cce5149d1d986bffc5143be1552debe462d9d7d15b54136be98b05": {
     "access_status": "available",
@@ -66160,6 +66440,52 @@
       "vulnerability"
     ],
     "word_count": 3963
+  },
+  "7e028d53d439944db388c62d32e05660ffd4848206f5648e9c6059c32768e191": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Image: Brian J. Tromp via Unsplash Scammers deploy new Android and iOS malware to target victims\u2019 crypto savings Cybercriminals behind a fraudulent online investment platform are using previously undocumented Android and iOS malware that could allow them to steal money from victims\u2019 cryptocurrency wallets, researchers have found. The malware, dubbed GhostBroker for Android devices and DarkSwordBroker for Apple\u2019s iOS, was distributed through a platform called AuroraEx, which advertised investment opportunities in cryptocurrencies, foreign exchange, commodities and precious metals, according to research by Slovak cybersecurity firm ESET. Researchers believe AuroraEx is likely part of a larger investment scam in which victims are encouraged to invest money but are unable to withdraw it. The invitation-only platform had been around for nearly two years, but its operators only began distributing malicious mobile apps in late October. Users could download the apps directly from AuroraEx\u2019s website rather than through official app stores. The scammers later shut down the web browser version of the platform. By switching to mobile apps, the scammers could potentially steal not only the money victims had invested in the fraudulent platform but also funds held in their bank accounts and cryptocurrency wallets, researchers said. Malware variants The Android malware, GhostBroker, is...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:20+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "investment scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "investment scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "investment scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybersecurity",
+      "malware",
+      "cybercrime",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 2493
   },
   "7e29b7de7d3c0bbc1a7c476ee346f7e530d1bb154d2271a711c7febf5f3632ae": {
     "access_status": "available",
@@ -70422,6 +70748,38 @@
     ],
     "word_count": 7256
   },
+  "863555bc0f1ee15e5d838f9b7128d617b83d9d4187829444442175c9d21102c7": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 18, 2026 Legacy Anomaly Detection engine retired for Bot Management Bots Cloudflare has retired the legacy Anomaly Detection engine for Enterprise Bot Management. New Enterprise zones had already stopped onboarding to this engine, and remaining zones no longer receive baseline-based Anomaly Detection scores. Existing security rules, dashboards, and Logpush jobs continue to work with no breaking changes. The Anomaly detection ( Behavioral Analysis ) score source remains active for newer behavioral detections, such as scraping and account takeover detections. Who may need to take action Only Enterprise Bot Management customers who previously had the legacy Anomaly Detection engine enabled on a zone and do not have Auto-update machine learning enabled (meaning the zone is still on a fixed machine learning model instead of Adaptive Intelligence ) may need to update their configuration. How to check Check for legacy Anomaly Detection traffic : Open Security Analytics and filter by Bot score source = Anomaly detection and Bot score = 1 (or check BotScoreSrc and BotScore in your HTTP request logs). Check your machine learning setting : Go to Security > Settings , filter by Bot traffic , open Bot Management , and check whether Auto-update machine learning is turned on under Configurations . What to do Turn on Auto-update...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:21+00:00",
+    "direct_relevance_terms_found": [
+      "account takeover"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "account takeover"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "account takeover"
+    ],
+    "technology_modus_terms_found": [
+      "account takeover"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 761
+  },
   "863d789267480e109461081786d58a1e9c833e044c123f52f8a7078f295a2a8d": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -73910,6 +74268,30 @@
       "trust"
     ],
     "word_count": 2561
+  },
+  "8deb2f6f2bacce1e7dbde734da4e061d6b91795c32ab0894c9c782c57bd1f7f3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Police report lodged over AI-generated video of Johor Regent Tunku Ismail performing viral dance Sign up now: Get insights on Asia's fast-moving developments Police said the AI-generated video of Johor Regent Tunku Ismail could potentially encourage others to ridicule the royal institution. PHOTO: BERNAMA Published Dec 19, 2026, 10:31 PM Updated Dec 19, 2026, 10:38 PM Set as preferred source Listen Summarise Police received a report over an AI-generated video of Johor Regent Tunku Ismail doing a viral dance, after a 46-year-old man saw it on Threads. Police said the video was \u201cpotentially degrading and ridiculing\u201d the Johor royal institution, and it was later reposted on X, where it drew 803,000 views. The case is being investigated under Section 4(1) of the Sedition Act 1948 and Section 233 of the Communications and Multimedia Act 1998, after the uploader apologised publicly. AI generated JOHOR BAHRU - The Malaysian police have received a report over an artificial intelligence (AI) generated video of Johor Regent Tunku Ismail Sultan Ibrahim performing a dance trend. Johor police chief Ab Rahaman Arsad said the report was lodged by a 46-year-old man at 10.33am on Dec 18 after viewing the video on Threads. \u201cWe believe the viral video was generated using AI, featuring manipulated visuals of His Royal Highness. \u201cSuch content is viewed as potentially degrading and ridiculing the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:26+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1101
   },
   "8e0e676bed2f4d3cd4c5cd8a90b0fc24f271fe0330cd0e37be85cf5c93f87108": {
     "access_status": "available",
@@ -80509,6 +80891,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1241
+  },
+  "9b5254bfa80e2e7495413ec2f1798093013426e47382616285166bc3a8b2edee": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Police probe suspected AI-generated image of cyclists protesting in Tanah Merah Coast Road Sign up now: Get ST's newsletters delivered to your inbox Tanah Merah Coast Road is where national triathlete Russell Lee died after an accident involving a tipper truck on Nov 12. PHOTO: VOLUNTEER COMMUNITY PATROL/FACEBOOK Daniel Lai Published Dec 20, 2026, 09:35 AM Updated Dec 20, 2026, 12:02 PM Set as preferred source Listen Summarise Police are investigating a social media post showing what is believed to be an AI-generated image of cyclists protesting in Tanah Merah Coast Road. The post appeared after November cyclist deaths and used placards calling for \u201cwider lanes, not narrow barricades\u201d and road tax and a theory test for cyclists. Concerns were raised that the image could mislead the public and harm cycling advocates, while the Public Order Act requires permits for public assemblies. AI generated SINGAPORE \u2013 The police are investigating a social media post showing what is believed to be an AI-generated image of cyclists holding protest placards in Tanah Merah Coast Road. In response to media queries on Dec 20, the police confirmed that a report had been made and investigations are ongoing. According to Chinese-language news outlet 8world, the image was posted on Dec 14 on the Facebook page of Anywherenewsupdate, alongside text discussing the safety of cyclists in Tanah Merah...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:26+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1776
   },
   "9b5a2d53f751dbdb15409a510d1e530d466227cc10b785c0b59bac3635f40188": {
     "access_status": "available",
@@ -88321,7 +88727,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-12T14:44:28+00:00",
+    "checked_at": "2026-12-20T04:52:23+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, generic_fraud_ml",
@@ -101547,6 +101953,30 @@
     "weak_generic_terms_found": [],
     "word_count": 0
   },
+  "c126bff32742bb492a6099f5347744c2e51c591e45ae639187fe9db62ea11aa6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Photo Essay: China's Guangzhou accelerates its urban village overhaul Such projects have become a key driver of nation's investment growth A bird\u2019s-eye view of the Kangle and Lujiang areas of China's Guangzhou on Aug. 12, 2025. (Photo by Zhang Zhitao) On Oct. 25, an excavator broke through the last load-bearing beam of a collectively owned building in Guangzhou's Sanyuanli village. The structure collapsed in a cloud of dust. Beside the site, the Wanbaili Ancestral Hall stood wrapped in steel scaffolding and white protective sheeting, its roof corners, entrance and brick walls intact. It was the latest in more than 3,600 properties demolished in Sanyuanli since work began on Aug. 23, 2025. Apart from 222 properties with heritage protection status, all buildings in the village had been cleared, and seven sites for resettlement housing had been handed over as cleared land. On Nov.",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1083
+  },
   "c13486a83b44ccaf9a2d30cfbb4f4e7d4ddfc5dd73eef313806cdd2b38747df8": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -110152,6 +110582,30 @@
       "trust"
     ],
     "word_count": 30644
+  },
+  "d221a88292c30b80098b1d08097cff41e0f4c421db907e6a2c925dbbad1cdb91": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "S\u2019pore, China teams test AI to detect signs of underdiagnosed heart condition in routine scans Sign up now: Get ST's newsletters delivered to your inbox Heart experts from Singapore and China join forces to test whether AI can detect cardiac amyloidosis, once deemed untreatable, from routine heart scans. PHOTO: ISTOCK PHOTO Judith Tan Published Dec 20, 2026, 08:00 AM Updated Dec 20, 2026, 08:00 AM Set as preferred source Summarise Singapore and China heart teams have launched SONATA-A to test AI on routine ultrasound scans for cardiac amyloid, a \u201csilent\u201d and often missed cause of heart failure. The study will enrol about 5,000 people across nine centres and is the first large Asian trial to check AI-assisted echocardiography for this condition. Researchers hope the tool will find cases earlier, guide future guidelines, and help more patients reach new treatments in time. AI generated SINGAPORE \u2013 Leading heart specialists in Singapore and China have launched a major multi-centre study to test whether artificial intelligence can spot a serious yet underdiagnosed heart condition from standard ultrasound scans. Known as cardiac amyloidosis (CA), or stiff heart syndrome, the condition occurs when abnormal, misshapen proteins build up inside the heart muscle, causing the heart walls to become thick and stiff over time. Unable to relax properly to fill with enough blood, the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:24+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3214
   },
   "d24de5db7364bea88c5fba96c9bfe90d131cef1e56dd54445c6826000b59bfb5": {
     "access_status": "available",
@@ -127555,7 +128009,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "To receive this newsletter in your inbox each week, sign up here . When Jen Easterly was leaving her post in January 2025 as director of the United States Cybersecurity and Infrastructure Security Agency within the Department of Homeland Security, WIRED sat down with her for an exit interview . Since then, she has remained deeply engaged with the cybersecurity community as CEO of RSAC . Meanwhile, after nearly two years and brutal reductions across the federal workforce, CISA still does not have a new Senate-confirmed director, while the digital threats facing the United States and the world have escalated. Kernel Panic caught up with Easterly to get her take on \u2026 *gestures wildly*. LILY HAY NEWMAN: A lot has happened since you left your role as the director of CISA at the beginning of 2025. Man, a lot has happened in just the last four weeks. When it comes to AI and digital security, where did you leave things at CISA at the end of your tenure? JEN EASTERLY : I've always thought of AI as a tool that can be amazing, but in the wrong hands it can be catastrophically harmful. So what can be done?",
     "cache_version": 10,
-    "checked_at": "2026-12-12T14:44:27+00:00",
+    "checked_at": "2026-12-20T04:52:21+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -127574,7 +128028,7 @@
     "weak_generic_terms_found": [
       "cybersecurity"
     ],
-    "word_count": 5698
+    "word_count": 5702
   },
   "f5400d23f06cdefac6f45d279bed4f89e0a8d6dd34d704e7bc3451ea02caa866": {
     "access_status": "available",
@@ -127928,6 +128382,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2962
+  },
+  "f5c3a24ed3067c6fc4d6993e30c78f01a527f78d423b2ade293e1a8dfd0c7bd4": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 Published Dec 19, 2026, 06:19 PM TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 The issuer is solely responsible for the content of this announcement. Press release TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 Published Dec 19, 2026, 06:19 PM TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 The issuer is solely responsible for the content of this announcement. Press release TCL Showcases \"AI for Real\" in Action Across Manufacturing and Everyday Life at TIC 2026 Published Dec 19, 2026, 06:19 PM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-20T04:52:24+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 164
   },
   "f5cdd0a8694d562dbda0d56030932e2f8bdf5f816799da630f345b782b49f948": {
     "access_status": "available",
