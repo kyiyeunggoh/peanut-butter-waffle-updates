@@ -1,38 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-06-21",
-      "mode": "send",
-      "model": "gemini-3.1-flash-lite",
-      "used_llm": true,
-      "estimated_input_tokens": 6994,
-      "estimated_output_tokens": 1100,
-      "estimated_cost_usd": 0.003399,
-      "actual_prompt_tokens": 6898,
-      "actual_output_tokens": 546,
-      "actual_thoughts_tokens": null,
-      "actual_total_tokens": 7444,
-      "actual_cost_usd": 0.002543,
-      "gemini_attempts": 1,
-      "gemini_max_attempts": 3,
-      "gemini_failed_attempts": [],
-      "gemini_items_without_takeaways": [],
-      "rejected_must_include": [],
-      "mix_constraints_satisfied": true,
-      "failed_constraints": [],
-      "candidate_count": 39,
-      "shortlist_count": 7,
-      "sent_count": 3,
-      "candidate_cache_used": false,
-      "cache_fallback_used": false,
-      "cache_fallback_allowed": true,
-      "fetch_skipped": false,
-      "rss_queries_run": 120,
-      "raw_candidate_count": 8104,
-      "date_filtered_candidate_count": 1061,
-      "ranked_unseen_candidate_count": 39
-    },
-    {
       "date": "2026-06-22",
       "mode": "send",
       "model": "gemini-3.1-flash-lite",
@@ -6204,6 +6172,48 @@
       "raw_candidate_count": 6994,
       "date_filtered_candidate_count": 780,
       "ranked_unseen_candidate_count": 5
+    },
+    {
+      "date": "2026-12-21",
+      "mode": "send",
+      "model": "gemini-3.1-flash-lite",
+      "used_llm": false,
+      "estimated_input_tokens": 3975,
+      "estimated_output_tokens": 1100,
+      "estimated_cost_usd": 0.002644,
+      "actual_prompt_tokens": null,
+      "actual_output_tokens": null,
+      "actual_thoughts_tokens": null,
+      "actual_total_tokens": null,
+      "actual_cost_usd": null,
+      "gemini_attempts": 3,
+      "gemini_max_attempts": 3,
+      "gemini_failed_attempts": [
+        {
+          "attempt": 1,
+          "reason": "HTTPError: HTTP 402"
+        },
+        {
+          "attempt": 2,
+          "reason": "HTTPError: HTTP 402"
+        },
+        {
+          "attempt": 3,
+          "reason": "HTTPError: HTTP 402"
+        }
+      ],
+      "gemini_items_without_takeaways": [],
+      "candidate_count": 6,
+      "shortlist_count": 2,
+      "sent_count": 2,
+      "candidate_cache_used": false,
+      "cache_fallback_used": false,
+      "cache_fallback_allowed": true,
+      "fetch_skipped": false,
+      "rss_queries_run": 120,
+      "raw_candidate_count": 7052,
+      "date_filtered_candidate_count": 764,
+      "ranked_unseen_candidate_count": 6
     }
   ]
 }

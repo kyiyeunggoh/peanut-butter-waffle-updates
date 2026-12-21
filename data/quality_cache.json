@@ -17866,6 +17866,30 @@
     ],
     "word_count": 2183
   },
+  "21b3712268e3d03739e0d1d33401118edc59f4819bef63382c2c003dd43a0e0f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation Published Dec 21, 2026, 08:00 AM Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation The issuer is solely responsible for the content of this announcement. Press release Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation Published Dec 21, 2026, 08:00 AM Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation The issuer is solely responsible for the content of this announcement. Press release Winbond's CUBE-Lite Wins 2026 EE Awards Asia Edge AI Memory Innovation Published Dec 21, 2026, 08:00 AM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:23+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 144
+  },
   "21ba1947d44b2b13c980330fff5153d715d3e22b8a8963caaabe6e1b2f212c84": {
     "access_status": "available",
     "anti_scam_relevance": "irrelevant",
@@ -25220,6 +25244,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2824
   },
+  "31019ba7d34eb67c5cda7e83ced05e4921b51a58995cc54f4ee700e7447d22be": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil Sign up now: Get ST's newsletters delivered to your inbox Tammy Bruce said on social media that she would tell her story \u201csoon\u201d. PHOTO: AP Published Dec 18, 2026, 01:14 AM Updated Dec 18, 2026, 09:01 AM Set as preferred source Listen Summarise Trump fired deputy UN ambassador Tammy Bruce on 17 December, ending her role immediately after reports of turmoil at the US mission to the United Nations. Bruce said, \"Yesterday was my last day serving in the Trump administration,\" and later said she would \"tell my story\" on her own terms. Her exit leaves the top two UN posts empty for now, as the Trump administration cuts UN funding and pushes for major changes. AI generated WASHINGTON \u2013 US President Donald Trump has fired his deputy UN ambassador, Tammy Bruce, an administration official said on Dec 17, following reports about turmoil within the US outpost at the United Nations. Bruce was fired from her UN post on Dec 17, effective immediately, according to an administration official who was not authorised to discuss the matter publicly and spoke on condition of anonymity. \u201cYesterday was my last day serving in the Trump administration,\u201d Bruce said on social media. \u201cAnd soon, on my own terms, I\u2019ll tell my story.\u201d Bruce, a former Fox News host who has served under UN Ambassador Mike Waltz, was previously...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:25+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2574
+  },
   "313d92518595ac7023936a9cf83322f5a48d33b0996c6c7d0b3a02bde2f5369c": {
     "access_status": "available",
     "anti_scam_relevance": "irrelevant",
@@ -25331,6 +25379,44 @@
       "trust"
     ],
     "word_count": 4497
+  },
+  "315ca8c0e322fec243b35f30ff0acdce67ac3dad8acb86db22c940e4fc017494": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Press Enter to search \u00b7 Advanced search Computer Science > Cryptography and Security arXiv:2612.26774v1 (cs) [Submitted on 16 Dec 2026] Title: SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques Authors: Zhiqi Wang , Yichi Zhang , Xiaozhi Yang , Dongwon Lee , Yuchen Yang View a PDF of the paper titled SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques, by Zhiqi Wang and 4 other authors View PDF HTML (experimental) Abstract: Seventy-three percent of U.S. adults report experiencing an online scam or attack. Yet automated detectors and human-facing interventions are typically developed separately, leaving unclear whether the same representation can support both cross-domain detection and users' scam recognition under deployment constraints. Our key insight is that, despite the changing content, Psychological Techniques (PTs), such as urgency and authority, recur across scam domains and explain how messages manipulate recipients. We present SCAMBRIDGE, which represents a message by the PTs it deploys, each with its evidence span and intended effect, using one structure to ground both model detection and human-facing explanations. SCAMBRIDGE lets small language models learn from PT-structured reasoning traces, improving out-of-distribution detection F1 by 19.9 percentage points over...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:20+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scam detection"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scam detection"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "scam_detection_or_intervention",
+    "research_relevance_score": 55,
+    "research_reputation_signals": [
+      "venue_term:USENIX Security"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scam detection"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scam detection"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 799
   },
   "3168ba075e40493896f5d2ac4fe4df9eb1e012ad827140085881d3324b4c6194": {
     "access_status": "available",
@@ -31566,6 +31652,29 @@
       "trust"
     ],
     "word_count": 2834
+  },
+  "3d19f3f9d8d09472bda554289b0b876079b0aa75d2b03504d035453a12b4572f": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "3d20b5db478a094772e8a0dc4939f0dd097e158a371df9353f98a4ea9004d452": {
     "access_status": "available",
@@ -49074,7 +49183,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Public buckets Public Bucket is a feature that allows users to expose the contents of their R2 buckets directly to the Internet. By default, buckets are never publicly accessible and will always require explicit user permission to enable. Public buckets can be set up in either of two ways: Expose your bucket as a custom domain under your control. Expose your bucket using a Cloudflare-managed https://r2.dev subdomain for non-production use cases. These options can be used independently. Enabling custom domains does not require enabling r2.dev access. To use features like WAF custom rules , caching, access controls, or Bot Management , you must configure your bucket behind a custom domain. These capabilities are not available when using the r2.dev development url. To test public object access on your machine, use the local public bucket endpoint . It does not require enabling public access on a deployed bucket.",
     "cache_version": 10,
-    "checked_at": "2026-12-08T10:52:47+00:00",
+    "checked_at": "2026-12-21T05:26:30+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -49093,7 +49202,7 @@
     "weak_generic_terms_found": [
       "trust"
     ],
-    "word_count": 2743
+    "word_count": 2737
   },
   "5d381e0068216d9c1af22f1c38e5851d8bb1e2785385965615b32849f6c3be58": {
     "access_status": "available",
@@ -59129,6 +59238,34 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 4180
+  },
+  "70bd1aabccede7a4e12e707f6aac9f743873e4e258bfbffa5c61f25e206a3ded": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Microsoft CEO Satya Nadella takes aim at AI labs\u2019 pricing for cyberdefence Sign up now: Get ST's newsletters delivered to your inbox Microsoft chief executive Satya Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. PHOTO: REUTERS Published Dec 21, 2026, 08:30 AM Updated Dec 21, 2026, 09:16 AM Set as preferred source Listen Summarise Satya Nadella says AI labs should give defenders early access to advanced tools and restrict malicious users, so defence has a structural advantage. He warns that current pricing can make security cost more each time a frontier model improves, calling it a \u201cpermanent tax on the world\u201d. He urges industry standards for lower-cost, mix-and-match defence models and more focus on defensive research after recent cyberattacks on US agencies. AI generated SAN FRANCISCO \u2013 Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft chief executive Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyberdefence applications. Nadella, who also chairs Microsoft\u2019s board, echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. He also expressed some more pointed criticisms in a social media post on...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:21+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "vulnerability",
+      "trust"
+    ],
+    "word_count": 2145
   },
   "70cbbb587763b79e82d58dfdbac40a0dc93292e26eba5227b114f2788807348f": {
     "access_status": "available",
@@ -78388,6 +78525,32 @@
     ],
     "word_count": 28934
   },
+  "95e01d950b9d162aeeade64bd59291bc75b8e9cf185d42e39312064daf0aacd2": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Nvidia board consulted US national security officials before Huang\u2019s return Sign up now: Get ST's newsletters delivered to your inbox Lawmakers and industry watchers are still trying to understand the details behind the board\u2019s about-face following Huang\u2019s Nov 12 exit. PHOTO: REUTERS Published Dec 19, 2026, 09:20 AM Updated Dec 19, 2026, 09:20 AM Set as preferred source BENGALURU/WASHINGTON \u2013 Nvidia rehired chief executive Jensen Huang after top Trump administration officials assured he was not a national security risk, its board told US Senator Cory Booker in a letter, which was obtained by Reuters, a move that has rattled the AI industry and Washington. This comes as the AI chip supplier faces federal and state probes, alongside bipartisan anger in Congress that grew after US President Donald Trump urged Huang\u2019s return . Lawmakers and industry watchers are still trying to understand the details behind the board\u2019s about-face following Huang\u2019s Nov 12 exit. On Nov 17, Board Chair Harvey Jones said Nvidia did not intend to reinstate Huang while an independent investigation remained unfinished, only for the company to announce his return six days later. Between Nov 12 and 16, certain board members and representatives spoke with senior officials, including Director of National Intelligence Jay Clayton and Treasury Secretary Scott Bessent, about national and economic security, the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:21+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 1577
+  },
   "95e29a7933ec196fc25399c1032867ba2da118fe03e7fb7e76567079c4cf0704": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -78973,6 +79136,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 227
+  },
+  "9746419a211bd5ce11afde5c30289e330d24194b30b638501ccc512a6b367e59": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "9751bb92660931ff08393b59553ceb89a747f0836050a77fdabe189f36aba93a": {
     "access_status": "available",
@@ -86895,15 +87081,19 @@
   },
   "a662f39642a6e5adf9f05767e59ed7b64ec618765d843f1d0632c91dcfb6d0df": {
     "access_status": "available",
-    "anti_scam_relevance": "weak",
-    "article_excerpt": "Bot scores Last updated Aug 26, 2026 | Copy as Markdown | View as Markdown | Agent setup A bot score is a score from 1 to 99 that indicates how likely that request came from a bot. For example, a score of 1 means Cloudflare is quite certain the request was automated, while a score of 99 means Cloudflare is quite certain the request came from a human. You can use bot scores in WAF custom rules to block, challenge, or allow requests based on their score. Bot scores are also available in Workers to customize application behavior. For more details, refer to Bot Management variables . Bot groupings Customers with a Pro plan or higher can automatically see bot traffic divided into groups by going to Security > Bots . Category Range Not computed Bot scores of 0. Automated Bot scores of 1. Likely automated Bot scores of 2 through 29. Likely human Bot scores of 30 through 99.",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Bot scores A bot score is a score from 1 to 99 that indicates how likely that request came from a bot. For example, a score of 1 means Cloudflare is quite certain the request was automated, while a score of 99 means Cloudflare is quite certain the request came from a human. You can use bot scores in WAF custom rules to block, challenge, or allow requests based on their score. Bot scores are also available in Workers to customize application behavior. For more details, refer to Bot Management variables . Bot groupings Customers with a Pro plan or higher can automatically see bot traffic divided into groups by going to Security > Bots . Category Range Not computed Bot scores of 0. Automated Bot scores of 1. Likely automated Bot scores of 2 through 29. Likely human Bot scores of 30 through 99.",
     "cache_version": 10,
-    "checked_at": "2026-08-30T05:20:07+00:00",
-    "direct_relevance_terms_found": [],
-    "direct_scam_relevance_terms_found": [],
-    "downrank_reason": "weak_anti_scam_relevance",
+    "checked_at": "2026-12-21T05:26:22+00:00",
+    "direct_relevance_terms_found": [
+      "account takeover"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "account takeover"
+    ],
+    "downrank_reason": null,
     "hard_rejected": false,
-    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "hard_rejection_reason": null,
     "press_release_or_sponsored": false,
     "quality_checked": true,
     "rejection_reason": null,
@@ -86911,13 +87101,17 @@
     "research_relevance_score": null,
     "research_reputation_signals": [],
     "salesy_vendor_pitch": false,
-    "strong_scam_anchor_terms_found": [],
-    "technology_modus_terms_found": [],
+    "strong_scam_anchor_terms_found": [
+      "account takeover"
+    ],
+    "technology_modus_terms_found": [
+      "account takeover"
+    ],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [
       "trust"
     ],
-    "word_count": 2216
+    "word_count": 2218
   },
   "a6700e767649024e68fdbac6ac04993630d850ce4abc3ff1ca3b1c8467804491": {
     "access_status": "available",
@@ -93316,6 +93510,40 @@
     ],
     "word_count": 27794
   },
+  "b16e710e229bfc23b31b85320d9b6d30556ebda296d7358a2f64f8750d6711df": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Read More Emotional AI What Happens When an AI Knows How You Feel? By Will Coldwell 12.29.2021 Game Over Shady Contracts, Raw Deals: Inside the Industry of Managing Video Game Stars By Cecilia D'Anastasio 09.14.2020 You Are Here During Lockdown, Google Maps Gives My Son a Way Out By Brendan I. Koerner 05.19.2020 Internet Brain Google Search Will Be Your Next Brain By Steven Levy 01.16.2015 Over-Man Steroids for Everyone! By G. Pascal Zachary 04.01.2004 BOOK IT Airbnb Is in Midlife Crisis Mode By Steven Levy 05.13.2025 Birds of a Feather Bluesky Is Plotting a Total Takeover of the Social Internet By Kate Knibbs 05.19.2025 Bot and Roll \u2018A Billion Streams and No Fans\u2019: Inside a $10 Million AI Music Fraud Case By Kate Knibbs 05.20.2025 Find My Murderers 3 Teens Almost Got Away With Murder. Then Police Found Their Google Searches By Raksha Vasudevan 05.21.2025 Business Trip The Epic Rise and Fall of a Dark-Web Psychedelics Kingpin By Andy Greenberg 05.22.2025 secret agents North Korea Stole Your Job By Bobbie Johnson 05.01.2025 Book It I Stumbled Across a Huge Airbnb Scam That\u2019s Taking Over London By James Temperton 02.11.2020 Reality Check Meet the Psychedelic Boom\u2019s First Responders By Chris Colin 06.29.2023 Scams On the Trail of the Robocall King By Alex W. Palmer 03.25.2019 Unreal The Inside Story of Oculus Rift and How Virtual Reality Became Reality By Peter Rubin 05.20.2014...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:28+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [
+      "robocall"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 535
+  },
   "b18f0272bb44ee14e9d2c206547d81ad6fcd98af0588a6fa1aa81ee8aed41d03": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -93847,6 +94075,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "b295a276908441d12eadf953f5a072d1a266ac812509150429155ea0a91997e6": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "b2acd7a3fb3849693139fdc7676cdde970eb2645a58a766170613cd1ca22c10a": {
     "access_status": "available",
@@ -95523,6 +95774,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 133
+  },
+  "b5712048629ea6d6da87d86f956f87932e90673c20ffd31e233c442d175bef1e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Canada\u2019s Alberta province says cyberattack may affect 350,000 people Sign up now: Get ST's newsletters delivered to your inbox The compromised information included names, dates of birth, addresses, Alberta health care numbers and social insurance numbers. PHOTO: REUTERS Published Dec 20, 2026, 03:55 PM Updated Dec 20, 2026, 04:00 PM Set as preferred source Listen Summarise Alberta says a cyberattack may have exposed personal data for about \u201c350,000\u201d people, including names, dates of birth, addresses, health care numbers and social insurance numbers. The province said someone gained access to government systems \u201cwithout permission\u201d and released information online; the figure is still being reviewed. Minister Nate Glubish said Alberta is investigating and responding, as Canada faces more AI-assisted cyberattacks and calls grow for stronger global coordination. AI generated OTTAWA \u2013 Canada\u2019s Alberta province said on Dec 19 that about 350,000 people may be affected by a cyberattack on government systems that compromised personal information, including social insurance numbers. It is one of a string of cyberattacks, often facilitated by artificial intelligence tools, against government departments, agencies and businesses worldwide. \u201cThere was a cybersecurity breach where someone gained access to government systems without permission and released information online,\u201d the government...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:22+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1041
   },
   "b587081baeeeaee20e8a0fde94d996c61b6a40223ae34b721f7529e0f41a8a83": {
     "access_status": "available",
@@ -103581,6 +103858,29 @@
     "weak_generic_terms_found": [],
     "word_count": 3277
   },
+  "c47a66b4d3e95fd8f71fc4662cca80b61713fb9c3af881976c4fa479ce2ca68c": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "c47b64b47a8b5d80840c0b9b8b539d1c3aee7817bd7ac010c95f05260c5a689f": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -104431,6 +104731,33 @@
       "fraud"
     ],
     "word_count": 756
+  },
+  "c5ccdfe155276a758e3c1b1119ac17422e88a3b1ba406703d294deb6871e4103": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Sri Lanka's Colombo is turning into Asia's newest Chinatown Chinese investors, tourists and cyber crooks flock to island's capital Chinese businesses, marked by their distinctive Chinese-language signboards, are becoming increasingly common in Colombo. (Photo by Munza Mushtaq) COLOMBO -- From neon-lit Chinese signboards and supermarkets stocked with imported goods to beauty salons, travel agencies, food delivery platforms, and conspicuous ads for online gambling platforms, a distinctly Chinese commercial ecosystem is taking shape in Colombo -- giving the Sri Lankan capital an increasing Chinatown vibe. Along Galle Road and R. A. De Mel Mawatha, especially in Colombo 3, Chinese businesses are becoming more visible. Some shops, supermarkets and restaurants display signage in Chinese without translations. Adding a more controversial dimension to this emerging ecosystem, U8.com, a Chinese-linked online gambling platform, has established a presence in Colombo, with advertising appearing prominently in public spaces and on tuk-tuks. The growing Chinese presence is also reflected in people's movements around the city. Harshana Ranasinghe, an Uber Premier driver, estimates that the Chinese account for at least 40% of his passengers, particularly during the evenings, when many return from work to apartments and guest houses. \"After 5:30 p.m., most of my passengers are Chinese,\"...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybercrime",
+      "fraud"
+    ],
+    "word_count": 993
   },
   "c5ee59eab62a5f5722cf3c59a5a49a88dab077d51ec55efe7379721145a39b35": {
     "access_status": "unknown",
@@ -109071,6 +109398,30 @@
     "weak_generic_terms_found": [],
     "word_count": 4288
   },
+  "cf890fee7915b0518b033950e1fe9e4724cdcccd61b70d61537e8b68803592c3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Route TCP or UDP traffic to a Worker Use a Cloudflare Worker as the origin of a Spectrum application to handle TCP connections or UDP packets at Cloudflare's edge with Anycast routing and DDoS protection \u00e2\u0080\u0094 without managing Layer 4 servers. UDP (receive, process, and reply at the edge): route multiplayer game messages to Durable Objects over RPC, batch device telemetry into Basin Pipelines , or run lightweight request-response protocols. Workers can reply on the inbound flow, but cannot open outbound UDP sockets to a backend. TCP (handle or proxy byte streams): run lightweight TCP services directly in a Worker, forward bidirectional gRPC streams or existing TCP servers (such as MQTT and custom binary protocols) to a Cloudflare Container , or proxy connections to a backend service. Prerequisites Before you deploy, check that your zone and Worker meet these requirements: DNS \u00e2\u0080\u0094 Cloudflare is the authoritative DNS provider for your domain. Spectrum access \u00e2\u0080\u0094 Your zone meets one of the following plan requirements : Pro or Business without Spectrum Enterprise \u00e2\u0080\u0094 You can create one TCP and one UDP application with a Worker origin per zone. Check that you do not already have one for the protocol you want to use. Enterprise \u00e2\u0080\u0094 Check that your zone has the Spectrum Enterprise add-on and, for UDP applications, that the add-on includes UDP. Worker compatibility (UDP only) \u00e2\u0080\u0094 Your...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4285
+  },
   "cf90d0dd527785752b36e8c6301fe77e1e3f27a10b08c99c61fa57397439b6d1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -110381,6 +110732,31 @@
       "trust"
     ],
     "word_count": 777
+  },
+  "d1ccc7fb8a19a76933995cf265d04bf3007404a51864ef4fbdd5df0fa447db16": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:31+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": null
   },
   "d1cce1620aff0b55ac39d5bbf3916302df30d1f81e065c73102940daeee6a509": {
     "access_status": "available",
@@ -111959,6 +112335,38 @@
     "strong_scam_anchor_terms_found": [],
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
+  "d4cc819d477954d0d7e003a0947430eeb7b145e3f7187e4915995e77ffca9a42": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:20+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
     "weak_generic_terms_found": [],
     "word_count": 0
   },
@@ -122260,6 +122668,30 @@
     "weak_generic_terms_found": [],
     "word_count": 3022
   },
+  "ea12d48a36ab335076f9b0e113291075975529a6790b573f44b9183b61175099": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US Senate passes chip export restrictions in wake of Nvidia scandal Sign up now: Get ST's newsletters delivered to your inbox The push for tighter restrictions on chip exports comes in the wake of an adultery scandal involving the head of Nvidia, the chipmaking giant. PHOTO: REUTERS Published Dec 21, 2026, 12:11 AM Updated Dec 21, 2026, 08:46 AM Set as preferred source Listen WASHINGTON \u2013 US senators on Dec 20 passed three Bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal , risking a backlash from China and a fresh flare-up in trade tensions between the two powers. The legislation has also raised concerns among Washington\u2019s allies, some of which would be affected by the proposed restrictions. The Bills must now be approved by the House of Representatives before they can become law. A vote is expected on Dec 21, although the outcome remains uncertain. Lawmakers have little time to act, with the congressional session set to end this week ahead of the Christmas holiday. If the House does not pass the three Bills by then, the Senate will have to start from scratch when newly elected lawmakers take office in early January , following the November midterm elections. The proposed measures would tighten controls on chip exports and are certain to anger Beijing. The Senate vote comes after an adultery scandal involving Nvidia chief Jensen Huang that...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:24+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1661
+  },
   "ea293b06d7b2180890595c2f6217685626ac013c085d3b82cc5efa411133eabf": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -122908,6 +123340,32 @@
     "weak_generic_terms_found": [],
     "word_count": 14
   },
+  "eb3b7c1968880a8948ed69b819c2569c21e713fbd7312d03e00075b81f25c0a2": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Upholding reputation essential for continued access to advanced chips for S\u2019pore\u2019s AI plans: Minister Sign up now: Get ST's newsletters delivered to your inbox Singapore will need the advanced chips for its most complex workloads in AI, said Minister for Digital Development and Information Josephine Teo. PHOTO: SCREENGRAB FROM CHANNELNEWSASIA/YOUTUBE Ng Wei Kai Published Dec 21, 2026, 09:02 AM Updated Dec 21, 2026, 09:11 AM Set as preferred source Listen SINGAPORE \u2013 Upholding Singapore\u2019s reputation is essential in order for the country to have continued access to advanced technology, including advanced chips, said Minister for Digital Development and Information Josephine Teo. Singapore will still need these chips for its most complex workloads in artificial intelligence. The Government\u2019s priority is to understand the new licensing regime that the US is rolling out for these chips and to give assurance that access continues to be available, said Teo. \u201cWe will focus not so much on acting against any country, but really on acting in our own national interest to secure continued access,\u201d she said, responding to questions on whether any of Singapore\u2019s national artificial intelligence plans will be affected by a potential loss of access to these chips. Having the most advanced chips is good, but not the only factor that will \u201chelp us win the race\u201d, Teo said. \u201cWe need capabilities...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:24+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 2760
+  },
   "eb3d3d3172dd080cf58f5255e1dd36eb4feda1347d6f0d3848194fad7cb61f73": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -122931,6 +123389,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 166
+  },
+  "eb4382ccb70c4017e25f509aa2f078c43dea3702b685ddf1480e0b83c6c3706f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Teen creates Gymo, an app that lists machines and equipment in over 700 gyms in S\u2019pore Sign up now: Get ST's newsletters delivered to your inbox Ryan Lim, a full-time national serviceman, said he built the app as he felt it would be useful for lifters to have more transparency about the machines available at different gyms. ST PHOTO: CHONG JUN LIANG Deepanraj Ganesan Published Dec 18, 2026, 03:14 PM Updated Dec 18, 2026, 06:43 PM Set as preferred source Listen Summarise Ryan Lim founded Gymo, an iPhone app that helps Singapore gym-goers find machines, check crowd levels and track workouts. It now has about 2,500 sign-ups and more than 700 gyms listed. Lim built the app after finding that different gym outlets had very different machines. He said he wanted \u201cmore transparency\u201d for lifters and to help the lifting community. The app uses AI, user reports and gym updates to keep listings current. Lim is now building an Android version and has an ultimate goal to reach 50,000 users. AI generated SINGAPORE \u2013 Ever turned up at a gym only to find that the machine you wanted to use was not there or was under maintenance? For 19-year-old Singaporean Ryan Lim, that frustration sparked an idea. He went on to create Gymo, an iPhone app that helps gymgoers in Singapore find facilities equipped with the machines they need, including their brands and set-up information.",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:29+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3031
   },
   "eb530b18d54a4c581fb8e4a62b6b030665551bb24ccb7265c7e1e3697fe2c8a1": {
     "access_status": "available",
@@ -131329,6 +131811,30 @@
     ],
     "word_count": 0
   },
+  "fb652eecf154676f88c30f9751793a09623b251a5eec98c31bacfae044a2a1e6": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "XPeng-backed flying car maker eyes Indonesia launch as early as 2028 Land Aircraft Carrier could serve remote communities, transport minister says Indonesia is the first stop for XPeng AeroHT's low-altitude economy business expansion into Southeast Asia. (Photo by Caixin) Aridge, the flying-car developer affiliated with XPeng, has signed an agreement with Indonesia's national airline to explore uses for its vehicles in the country, with commercial operations possible as early as 2028. The memorandum of understanding with Garuda Indonesia was signed at the inaugural New Asia Forum in Indonesia. Aridge founder Zhao Deli told Caixin that 2028 was the earliest expected date for the commercial launch of its Land Aircraft Carrier in the Southeast Asian country. The Land Aircraft Carrier combines an extended-range hybrid road vehicle with a separate electric vertical takeoff and landing aircraft (eVTOL). The aircraft made its first test flight in Bali on Thursday, the forum's opening day. Indonesian Transport Minister Dudy Purwagandhi witnessed the flight and agreement signing. Indonesia's roughly 17,000 islands could generate demand for aircraft that can serve communities without airports, Purwagandhi said. Aridge Chief Financial Officer Du Chao told Caixin that Indonesia's geography makes building railways and bridges between islands difficult. In eastern Indonesia, one airport...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:23+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 403
+  },
   "fb8615cc27427f359a795e7298f529eeb78febca7a02b8cf163eb49f4498f2e2": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -131697,6 +132203,33 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1708
+  },
+  "fc3c2e7ff49b85395b2e8cd84bc1daa7f0a7637d5068e4224a4630be17213231": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds Sign up now: Get insights on Asia's fast-moving developments Cisco\u2019s survey highlights gaps in coordination and security preparedness among Philippine firms as AI amplifies cyberthreats. PHOTO: REUTERS Published Dec 20, 2026, 04:49 PM Updated Dec 20, 2026, 09:11 PM Set as preferred source Listen Summarise Cisco said nine in 10 Philippine companies had cyber incidents in the past year, and nearly half were AI-amplified. The survey found only 17% were \u201crelentless defenders\u201d. Juan Huat Koo said firms must close gaps between confidence and ability, because security, networking and IT teams often work separately. He urged clearer metrics and faster, simpler communication. Koo called for AI-enabled defences, stronger identity controls and network segmentation. He also warned that machine identities and AI agents can be breached or go rogue, so humans must stay accountable. AI generated MANILA \u2013 Nine in 10 surveyed companies in the Philippines reported cyberincidents that disrupted business during the preceding 12 months, with nearly half of the incidents amplified by artificial intelligence, according to Cisco. The technology company\u2019s survey also classified just 17% of Philippine organisations as \u201crelentless defenders\u201d \u2013 its best-performing group for cybersecurity preparedness. These organisations...",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:21+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "identity"
+    ],
+    "word_count": 2807
   },
   "fc3ca40289a5328f31c56f1b8b846f219c9b1a0cfd88fa3af5c0091914797cba": {
     "access_status": "available",
@@ -133445,6 +133978,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "ff1c143ed22dd2728230a1d837e6b5e669e71f2e6ad8b7bedb2483f343fde208": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-21T05:26:30+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "ff261e0f614e86a21443df16d7250b41481642690a27490b2427c9cd54b7fb34": {
     "access_status": "unknown",
