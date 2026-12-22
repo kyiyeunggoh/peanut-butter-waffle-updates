@@ -2,35 +2,6 @@
   "runs": [
     {
       "article_type_distribution": {
-        "Deep analysis": 1,
-        "Enforcement report": 1,
-        "Research paper": 2
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 21,
-      "failed_constraints": [],
-      "final_mix_constraints_satisfied": true,
-      "query_group_distribution": {
-        "academic": 2,
-        "investigative": 1,
-        "psychology": 18
-      },
-      "shortlist_count": 4,
-      "source_domain_distribution": {
-        "arxiv.org": 2,
-        "bitdefender.com": 1,
-        "qns.com": 1
-      },
-      "timestamp": "2026-10-27T04:58:34+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Operational intelligence": 1,
-        "Product idea / data source": 2,
-        "Scam development": 1
-      }
-    },
-    {
-      "article_type_distribution": {
         "Enforcement report": 1,
         "Investigative report": 1,
         "Research paper": 1
@@ -1358,6 +1329,35 @@
       "used_candidate_cache": false,
       "usefulness_category_distribution": {
         "Product idea / data source": 2
+      }
+    },
+    {
+      "article_type_distribution": {
+        "Enforcement report": 2,
+        "Research paper": 1
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 7,
+      "failed_constraints": [],
+      "final_mix_constraints_satisfied": true,
+      "query_group_distribution": {
+        "academic": 1,
+        "current_affairs": 1,
+        "platform_product": 1,
+        "psychology": 3,
+        "singapore_sea": 1
+      },
+      "shortlist_count": 2,
+      "source_domain_distribution": {
+        "channelnewsasia.com": 1,
+        "straitstimes.com": 1
+      },
+      "timestamp": "2026-12-22T06:39:29+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Local Singapore / Southeast Asia relevance": 1,
+        "Research / novel method": 1,
+        "Scam development": 1
       }
     }
   ]
