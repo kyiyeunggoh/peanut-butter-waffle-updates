@@ -3968,7 +3968,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: SALSA : Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment Shivank Rajput* Affiliation: IIIT Delhi Email: shivank23508@iiitd.ac.in Himanshu Singh* Affiliation: IIIT Delhi Email: himanshus@iiitd.ac.in A. V. Subramanyam Affiliation: IIIT Delhi Email: subramanyam@iiitd.ac.in Abstract Large language models (LLMs) remain vulnerable to jailbreak attacks, where adversaries append optimized suffixes to otherwise benign looking prompts to bypass safety alignment. Existing optimization-based GCG-style attacks can be effective, but they are expensive at inference time, and suffer from poor transfer. We present, SALSA , a generative framework that learns a distribution over jailbreak suffixes from optimization-derived attack corpora. Once trained, the model supports efficient sampling-based attacks. On open-source targets, it achieves attack success rates comparable to state-of-the-art optimization baselines, while reducing generation time from 3.46s to 0.04s per prompt. In black-box transfer, it remains highly effective against proprietary systems, including 99% ASR on GPT-3.5-Turbo , and reaches 45% ASR on the substantially harder GPT-4o , more than doubling the strongest baseline at an equal sampling budget. We further offer an intuition for why generative sampling can preserve high attack success, when...",
     "cache_version": 10,
-    "checked_at": "2026-12-15T19:30:18+00:00",
+    "checked_at": "2026-12-24T05:58:43+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "scammer",
@@ -6711,9 +6711,9 @@
   "0be915327138eb6db66ff2e9bc3e53b18a3bcfd4e95d574449b19a10979a51a8": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Market Watch Singapore\u2019s three data centre REITs fall amid growing doubts over AI spending Sign up now: Get ST's newsletters delivered to your inbox Keppel DC REIT fell 2.45%, while Digital Core REIT shed 1.18% and NTT DC REIT lost 0.55% on Dec 16, continuing an overall slide over the past weeks. ST PHOTO: LIM YAOHUI Kang Wan Chern Published Dec 16, 2026, 06:25 PM Updated Dec 16, 2026, 06:25 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 All three data centre real estate investment trusts (REITs) listed on the Singapore Exchange closed lower on Dec 16. They are down between 4% and 9% over the past month. Keppel DC REIT fell 2.45% to close Dec 16 at $1.99. It is down more than 9% over the past month. Meanwhile, Digital Core Reit shed 1.18%, closing the day at US 42 cents and bringing its losses over the past month to 6.7%. NTT DC REIT lost 0.55% to close at 90 US cents, down 4.3% from a month ago. The counter first traded without a dividend entitlement on Nov 18 . The weakness in data centre REITs comes against a backdrop of growing investor scepticism over the sustainability of the artificial intelligence investment boom. Data centre REITs have benefitted from the AI boom, as technology giants such as Microsoft, Amazon and Alphabet expand their computing capacity to support the development and adoption of AI.",
+    "article_excerpt": "Market Watch Singapore\u2019s three data centre REITs fall amid growing doubts over AI spending Your 2026 recap is here: Explore ST Rewind now The three data centre REITs listed on the Singapore Exchange are down between 4% and 9% over the past month. ST PHOTO: LIM YAOHUI Kang Wan Chern Published Dec 16, 2026, 06:25 PM Updated Dec 18, 2026, 03:13 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 All three data centre real estate investment trusts (REITs) listed on the Singapore Exchange closed lower on Dec 16. They are down between 4% and 9% over the past month. Keppel DC REIT fell 2.45% to close Dec 16 at $1.99. It is down more than 9% over the past month. Meanwhile, Digital Core REIT shed 1.18%, closing the day at 42 US cents and bringing its losses over the past month to 6.7%. NTT DC REIT lost 0.55% to close at 90 US cents, down 4.3% from a month ago. The counter first traded without a dividend entitlement on Nov 18 . The weakness in data centre REITs comes against a backdrop of growing investor scepticism over the sustainability of the artificial intelligence investment boom. Data centre REITs have benefited from the AI boom, as technology giants such as Microsoft, Amazon and Alphabet expand their computing capacity to support the development and adoption of AI.",
     "cache_version": 10,
-    "checked_at": "2026-12-17T05:44:37+00:00",
+    "checked_at": "2026-12-24T05:58:46+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -6732,7 +6732,7 @@
     "weak_generic_terms_found": [
       "trust"
     ],
-    "word_count": 1494
+    "word_count": 1458
   },
   "0be9848bc97d789d1c3525a4614af720fa4055f6f05426b4ae152fd3f4f2624e": {
     "access_status": "available",
@@ -11045,7 +11045,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: AfriGuard : Safety and Robust Refusal For African Languages Israel Abebe Azime \u2020 \u2020 thanks: Equal contribution Jesujoba O. Alabi Iffat Maab Alexander D. Cai Affiliation: Kempner Institute, Harvard University, USA Tadesse Destaw Belay Affiliation: Instituto Polit\u00e9cnico Nacional, Maxico Atnafu Lambebo Tonja Affiliation: University College London, UK Jonas Kgomo Affiliation: Equiano Institute, SA Folasade Alabi Affiliation: University of Ilorin, Nigeria Salomey Osei Affiliation: Universidad de Deusto, Spain Saminu Muhammad Aliyu Affiliation: Bayero University, Nigeria Nkechinyere Faith Aguobi Affiliation: University of Lagos, Nigeria Bontu Fufa Balcha Affiliation: Addis Ababa University, Ethiopia Blessing Sibanda \u2020 Davis David Affiliation: Black Swan Mouhamadane Mboup Affiliation: Universite Alioune Diop, Senegal Daud Abolade \u2020 Neo Putini \u2020 Louis Powell Affiliation: GSMA Kiant\u00e9 Brantley Affiliation: Kempner Institute, Harvard University, USA Philipp Slusallek Dietrich Klakow Julia Kreutzer Affiliation: Cohere Labs Corresponding author: [se.israel.abebe@gmail.com] \u2020 Masakhane NLP Saarland University Saarland Informatic Campus Germany National Institute of Informatics Japan Abstract Large language models (LLMs) designed to interact with users are typically trained to respond appropriately to harmful or toxic content. However...",
     "cache_version": 10,
-    "checked_at": "2026-12-17T05:44:42+00:00",
+    "checked_at": "2026-12-24T05:58:49+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -12827,6 +12827,32 @@
     "weak_generic_terms_found": [],
     "word_count": null
   },
+  "16e799dd5a4d3a38ff1fadd36cf40bfa5bc443f570938c53c0045c1710ee59a6": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Singapore passport holders must submit Malaysia Digital Arrival Card from Jan 1 Your 2026 recap is here: Explore ST Rewind now The Malaysia Border Control and Protection Agency for Bangunan Sultan Iskandar reminded foreign travellers to complete the arrival card within three days before their arrival in Malaysia. ST PHOTO: STEPHANIE YEOW Daniel Lai Published Dec 23, 2026, 08:32 PM Updated Dec 24, 2026, 12:36 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 Foreign travellers, including Singaporeans, will need to complete the Malaysia Digital Arrival Card (MDAC) before entering the country from Jan 1. In a Facebook post on Dec 23, the Malaysia Border Control and Protection Agency for Bangunan Sultan Iskandar, the checkpoint across the Causeway, reminded foreign travellers to complete the arrival card within three days before their arrival in Malaysia. \u201cComplete your MDAC before travelling to ensure a smoother immigration clearance in Malaysia,\u201d it said. \u201cWith effect from Jan 1, 2027, all Singapore passport holders entering Malaysia through Bangunan Sultan Iskandar or any other designated checkpoint must complete and submit the MDAC prior to arrival.\u201d Singapore passport holders currently do not need to fill out the MDAC, which was introduced in 2023, when entering Malaysia. The updated arrival card, which comprises two declarations \u2013 on travel information and a new one on health...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:47+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity"
+    ],
+    "word_count": 1335
+  },
   "16f352f3cc89457a1c6559e5d6d450f9c808aaf30e12b24479a519064219737d": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -12889,6 +12915,30 @@
       "trust"
     ],
     "word_count": 12154
+  },
+  "1706a4fc9745fd92a6d54043e23c2dde078bb02ba3a5b97d31d144cfba0e1b8e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release Striding AI's Lento 1.0 Brings Accurate, Split-Second Decision-Making to Robots Published Dec 23, 2026, 10:40 PM Striding AI's Lento 1.0 Brings Accurate, Split-Second Decision-Making to Robots The issuer is solely responsible for the content of this announcement. Press release Striding AI's Lento 1.0 Brings Accurate, Split-Second Decision-Making to Robots Published Dec 23, 2026, 10:40 PM Striding AI's Lento 1.0 Brings Accurate, Split-Second Decision-Making to Robots The issuer is solely responsible for the content of this announcement. Press release Striding AI's Lento 1.0 Brings Accurate, Split-Second Decision-Making to Robots Published Dec 23, 2026, 10:40 PM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 144
   },
   "170ba8c9c769a1993c9f137cf0bc39327404d89c00c6cf08ada0703327d4d3db": {
     "access_status": "available",
@@ -14161,6 +14211,33 @@
       "vulnerability"
     ],
     "word_count": 2
+  },
+  "1a20dfb14902cd5ede7da71edece4a170615def1965c32c6b1ddef6cb8614e36": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Reference and security model Both federated credential bindings ( federated_credentials ) and OIDC token bindings ( oidc_tokens ) sign short-lived OpenID Connect (OIDC) JSON Web Tokens (JWTs) representing your deployed Worker identity. This page covers identity lookup, Previews, local development, the security model, error handling, OIDC discovery, JWT claims, and platform limitations. Find your account ID and Worker ID Provider trust policies require your Cloudflare account ID ( ) for the issuer URL and your Worker script ID ( ) for the subject ( worker: ). Account ID To find your 32-character Cloudflare account ID, refer to Find zone and account IDs . Worker ID Cloudflare assigns on the first deploy of a Worker. Renaming a Worker keeps the same ID, while deleting and recreating a Worker with the same name generates a new ID. If your Worker includes an oidc_tokens binding, deploying prints the Issuer and Subject ( worker: ) directly in CLI output. You can also retrieve at any time after deploying: cf workers get < WORKER_NAM E > curl \"https://api.cloudflare.com/client/v4/accounts/ $ACCOUNT_ID /workers/workers/ \" \\ --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN \" | jq --raw-output '.result.id' Preview ID Previews use subject worker: :preview: with execution: \"preview\" . cf previews deploy prints preview_id in its JSON output, and npx wrangler preview --json prints...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 4459
   },
   "1a23a6fddd5ba61db62819e61c3b8fbdc1b8c9302052c572d9926d40673161e4": {
     "access_status": "available",
@@ -28272,6 +28349,30 @@
     ],
     "word_count": 31914
   },
+  "3690d5b59807115dadd8d24322417c18643ce9e5cc7fcfb4bc654038e348b025": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "SK Hynix says it will invest US$10 billion in AI, semiconductors Your 2026 recap is here: Explore ST Rewind now South Korean chipmaker SK Hynix is the latest among tech majors to pursue AI investments beyond their core industry. PHOTO: REUTERS Published Dec 24, 2026, 09:18 AM Updated Dec 24, 2026, 12:59 PM Set as preferred source Listen SEOUL \u2013 SK Hynix said in a regulatory filing on Dec 24 that the company will invest US$10 billion (S$13 billion) in 2027 in AI and semiconductor industry opportunities through a managed fund. The investment will be made in cash instalments on a quarterly basis, the South Korean chipmaker said. It will select an external asset manager for the fund. The board approved the investment plan at a meeting on Dec 23 , SK said in a press release. SK did not disclose details on its investment plans, including where it is planning to invest. It has a subsidiary dedicated to AI investment in the United States called SK Hynix Ventures. The move makes the South Korean chipmaker the latest among tech majors to pursue AI investments beyond their core industry, as they bet that artificial intelligence will be widely adopted by sectors such as robots and self-driving technology. Nvidia, the dominant AI chipmaker and a key SK partner, backs several AI start-ups. The investment comes after SK made record profits of 83.3 trillion won (S$81 billion) in the latest...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:47+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1144
+  },
   "36967c24b32d81562ec7fa435778ac54676d06fba36f187ad3091ae5b95ea445": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -30670,6 +30771,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3666
+  },
+  "3ae92f5acc9e8f09ba958571d6ab6a89150706d347444d6abcf5baf86446beca": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "More recently, it has also found success with Muse , its overly cute AI agent that has made its way to the Meta AI app. (Muse even has its own piece of hardware, a pocketable charm .) Now Meta has started weaving these products together. On December 16, Meta added its Muse agent to its smart glasses. People who want to talk to Muse on their face computers have to opt into a beta program, which is available on the more recent generations of Meta glasses, including the Ray-Ban Meta Gen 2 and Gen 3, the camera-free Ray-Ban Meta Audio , and the Oakley Meta Vanguard . This comes right on the heels of another smart glasses milestone. Google and Samsung have just released their Intelligent Eyewear platform, a collection of smart glasses that run Android . The companies partnered with the fashion brands Warby Parker and Gentle Monster, so the glasses are just as stylish as the frames Meta offers. The \u201cintelligence\u201d comes in the form of Google\u2019s Gemini AI assistant, which Google has made efforts to make operate more like Meta\u2019s Muse. Of course, both of these chatty glasses are being released into an environment where opinions about them are sharply divided. People who wear them love the convenience of being able to ask questions and shoot videos, but the critics say the privacy trade-offs of these wearable cameras and microphones are too great.",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4800
   },
   "3af16bd4e6d66624cd4dfc1c05421b5fc4d758488343170f3f1a9eaf94d4d033": {
     "access_status": "available",
@@ -36847,6 +36972,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2676
   },
+  "45d3097338477f5c7675fe3f72b552d7b6f2be1f1101ac49cd27fe55291fcbf7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "45d84cae452411aff61d2235634e77b583664913bdb11c4c55aacff4a0dacdfd": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -41917,6 +42066,35 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2498
+  },
+  "4fae25834c3442997345d265d1366421c20072ed1c8d4fe70c11fbacf2cc9218": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: Social Deduction Games for LLM Social Skills Improvement Kaikai Li Bingbing Xu \\corresponding Nuoyan Lyu Yu Zhao Bin Xie Rongxin Chen Jiatang Luo Huawei Shen Abstract Large language models are increasingly deployed as interactive agents, yet their social ability remains limited: they tend to be overly compliant and struggle with strategic interaction such as negotiation or balanced cooperation. Existing approaches rely on large-scale annotated data, reward modeling, or fixed-game reinforcement learning that generalizes poorly across social contexts. We propose a template-based framework that automatically generates programmable social environments for training LLM social abilities. A coding agent compiles natural-language game descriptions, together with a single shared pseudo-code template, into executable social games, and a weaker model is trained via GRPO with a stronger partner across a mixture of these games. On unseen benchmarks spanning persuasion, coordination, and multi-agent interaction, mixed-environment training improves performance on the unseen ToMBench Persuasion Story Task, LLM-Coordination Overcooked, and MAgIC, whereas single-game training transfers less consistently. These results demonstrate improved robustness and transferability of social ability. 1 University of Chinese Academy of Sciences 2 State Key...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:46+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "deception",
+      "identity",
+      "trust"
+    ],
+    "word_count": 33981
   },
   "4fc9964122c3abecc4af0c2cf025eaeb3348ffec162c34fa9bc1304c220be7ff": {
     "access_status": "available",
@@ -48149,6 +48327,30 @@
     ],
     "word_count": 830
   },
+  "5ac519b29022ce609c13a86a7cb9b64c79b11c837d236a174b7946b50056c91a": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "The path to that meeting, which would include a consequential vote on legislation, was several years and tens of thousands of dollars in lobbying fees in the making. Many of the biggest names in tech had gotten involved\u2014 Alphabet , Amazon , Tesla , Uber , Lyft \u2014with representatives from each appearing at hearings to make their cases. These lawmakers weren\u2019t senators or even congresspeople. They were Washington, DC, city councilmembers. And their final tally, three votes in support and three against the bill, effectively stalled out self-driving cars in the nation\u2019s capital. The new law would have legalized robotaxi service in the District, allowing companies like Alphabet\u2019s Waymo , Amazon\u2019s Zoox , Tesla\u2019s Robotaxi , and Uber to pick up paying passengers without human drivers. Now, companies may continue some data collection in the area, but any \u201c driverless cars \u201d in DC will need people behind the wheel. For self-driving-car developers, who now operate taxi services in 15 American cities, losing the opportunity to set up shop in DC means losing rolling billboards for their technology. Generally, individual states and sometimes cities control what sort of cars operate on their roads. Proponents had hoped that getting more senators or congresspeople riding would convince them to advocate for the tech in their far-flung hometowns.",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:45+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2852
+  },
   "5adf86034b6c236cf36813ddbd86328c27c829342fc9a31256e61fafb6cb97fb": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -50952,6 +51154,40 @@
       "fraud"
     ],
     "word_count": 2779
+  },
+  "60437044ccce5caf2dd759adc176b32119d7ec0096514882544f40ab2b1b9880": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:41+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "fetch_timeout",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud"
+    ],
+    "word_count": null
   },
   "604bcbb1db76ac06a45fd32e40f198068dda72b563991f5d350c79694a1a65eb": {
     "access_status": "available",
@@ -55114,6 +55350,33 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 204
+  },
+  "6850682aa14dbe91b73435506fe85635a232721254f9c551ec5fb2140b1626d5": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "US chip blacklist widens to second-tier firms, testing Asia\u2019s data centre hubs Your 2026 recap is here: Explore ST Rewind now Second-tier cloud, logistics and tech operators have appeared on the most recent US export control blacklist as it cracks down on AI chip smuggling to China. PHOTO: THE BUSINESS TIMES Kalicharan Veera Singam , Lu Wei Hoong , Chew Hui Min and Wahyudi Soeriaatmadja Published Dec 23, 2026, 09:30 PM Updated Dec 24, 2026, 05:46 AM Set as preferred source Listen Summarise \u4e2d\u6587 The US widened its chip blacklist to 47 more firms, including cloud, logistics and tech operators in Singapore, Japan, Taiwan and Malaysia, to curb AI chip smuggling to China. The move hit investor confidence and forced firms to tighten checks, with Taiwan ordering tougher due diligence and Malaysia telling data centre operators not to sign new deals with listed entities. Indonesia will seek talks with Washington to protect access to advanced chips, while regional governments face pressure to prove they can stop illegal diversion and gain \u201ctrusted partner\u201d status. AI generated SINGAPORE/KUALA LUMPUR/JAKARTA \u2013 The recent US blacklisting to control exports spared Asia\u2019s biggest chip and server giants, but drew a wider circle of second-tier cloud, logistics and tech operators in its crackdown on AI chip smuggling to China. Unlike the seven entities blacklisted by the US Bureau of Industry...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity",
+      "trust"
+    ],
+    "word_count": 5250
   },
   "68524e97851591576bbb32df9e36e26671180b099f86ec461e39ed1ddfc3eeaf": {
     "access_status": "available",
@@ -59671,9 +59934,9 @@
   "6ffa166a9a992ab682cacdd3ec78dc0ff6ee2ac2b81e3099335d545dadb6d597": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "SpaceX developing in-house AI chip with Broadcom, sources say Sign up now: Get ST's newsletters delivered to your inbox SpaceX plans to produce the chip as early as mid-2028. PHOTO: REUTERS Published Dec 17, 2026, 09:29 AM Updated Dec 17, 2026, 12:02 PM Set as preferred source Listen Summarise SpaceX is developing an in-house AI chip with Broadcom. Sources say it could cut reliance on Nvidia, with production planned as early as mid-2028. The chip is expected to be made by TSMC, not at SpaceX and Tesla\u2019s Texas Terafab. The design is still early and may change before fabrication. SpaceX is expanding AI across Grok, X and data centres. It recently leased up to US$51.3 billion in Nvidia Vera Rubin chips, even as Musk backs custom chips. AI generated SAN FRANCISCO/BENGALURU \u2013 Elon Musk\u2019s SpaceX is developing an artificial intelligence chip with Broadcom, according to two people briefed on the plans, a move that could reduce SpaceX\u2019s reliance on Nvidia. SpaceX plans to produce the chip as early as mid-2028, one of the people said. But SpaceX and Broadcom might not have the chip design ready for fabrication until 2029, both people said.",
+    "article_excerpt": "SpaceX developing in-house AI chip with Broadcom, sources say Your 2026 recap is here: Explore ST Rewind now SpaceX plans to produce the chip as early as mid-2028. PHOTO: REUTERS Published Dec 17, 2026, 09:29 AM Updated Dec 17, 2026, 09:24 PM Set as preferred source Listen Summarise SpaceX is developing an in-house AI chip with Broadcom. Sources say it could cut reliance on Nvidia, with production planned as early as mid-2028. The chip is expected to be made by TSMC, not at SpaceX and Tesla\u2019s Texas Terafab. The design is still early and may change before fabrication. SpaceX is expanding AI across Grok, X and data centres. It recently leased up to US$51.3 billion in Nvidia Vera Rubin chips, even as Musk backs custom chips. AI generated SAN FRANCISCO/BENGALURU \u2013 Elon Musk\u2019s SpaceX is developing an artificial intelligence chip with Broadcom, according to two people briefed on the plans, a move that could reduce SpaceX\u2019s reliance on Nvidia. SpaceX plans to produce the chip as early as mid-2028, one of the people said. But SpaceX and Broadcom might not have the chip design ready for fabrication until 2029, both people said.",
     "cache_version": 10,
-    "checked_at": "2026-12-17T05:44:36+00:00",
+    "checked_at": "2026-12-24T05:58:45+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -59690,7 +59953,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 1869
+    "word_count": 1878
   },
   "7004aa10c89a703d3e919109df8e12da80fea0e277ccbc4949c44f9c3ca11057": {
     "access_status": "available",
@@ -65667,6 +65930,37 @@
     ],
     "word_count": 2118
   },
+  "7b6912f44763a7659efa96b0cbc101f804c1890cb3698837fd0c5535eb5ed8e2": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:52+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "7b6ba12078be27acad71e36cb0bbb617d12a8fe63def19535ae82b3a90036168": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -69196,6 +69490,35 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2744
+  },
+  "813e202544b081f55d840b60a5489c59f0ec3c0b733a12070dedaf76d0f9cf87": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "As in the ultraviolent science fiction book and subsequent film, that online future would be one where \u201ccyber offense is no longer just better than defense, it is unbeatable.\" Ruthless, malevolent gangs roam the internet, and nothing digital is safe. Today, Healey says he's dismayed to see that, among his hypothetical outcomes, the networked world more than ever before seems to be on a path to his Clockwork Orange nightmare. \u201cIn those papers I wanted to ask: Is there a tipping point where cyber is not just a Wild West but Somalia?\u201d says Healey, now a researcher at Columbia University\u2019s School of International and Public Affairs. \u201cAs we're coming towards the end of 2026, it certainly feels like we\u2019re aiming towards hell.\u201d Here\u2019s what that looks like: In January, US Cyber Command, the Pentagon's premiere military force focused on offensive hacking, proudly hinted that it had taken part in an operation that caused a blackout in Venezuela amid an American military incursion there, a first in US history. Ransomware attacks surged throughout the year, including a single breach in May that disrupted thousands of schools in the midst of finals. By the summer, Iranian hackers had targeted more than a hundred US water utilities in another unprecedented intrusion spree, with a few cases requiring \u201cboil water\u201d warnings due to fears of contamination. In November, North Korean...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "ransomware"
+    ],
+    "word_count": 4634
   },
   "813f2a2ecba46593aad294da4563efa8e432f3082d01b0433b60b9b693a6f176": {
     "access_status": "available",
@@ -77368,6 +77691,30 @@
     "weak_generic_terms_found": [],
     "word_count": 865
   },
+  "928ed1e1352a04357845d3bf5277ccf5b5e94478e1f34668a93386f571bff5dc": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "5 unsettling ways AI could change privacy forever 6 min read Ever since the launch of OpenAI\u2019s GPT-6.3 Astra, the internet has been flooded with videos of artificial intelligence uncovering things that are meant to stay private, like piecing together shredded documents or finding where someone lives based on posts and photos. Many of the feats on display have been possible for decades, provided you had enough time and manpower. But what happens when doing so becomes almost effortless? \u201cA great deal of the privacy we\u2019ve enjoyed on the internet has historically depended on how tedious it would be for somebody to piece together all the information we\u2019ve made public,\u201d Auryn Macmillan, founder of Interfold and Gnosis Guild, tells Cointelegraph. Cointelegraph takes a look at five unsettling ways AI could upend our understanding of privacy \u2014 several of which involve a chatbot available for just $20 a month. Knowing what you\u2019re typing from sound alone There may be a very good reason to mute yourself on Zoom calls. In a video posted last Friday, YouTuber James Layne used his smartphone to record himself typing on a keyboard and asked GPT-6.3 Astra to figure out what he typed from the audio alone. According to Layne, it got it right three times out of three. It turns out that each key you press has a distinctive sound to it. In 2023, a group of British researchers demonstrated that...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:47+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 4809
+  },
   "92a436b1b40b49031ef0de1e611080dbdb50651a06d0b9b02793751ee3d6019c": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -79574,7 +79921,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Content Blocked",
     "cache_version": 10,
-    "checked_at": "2026-12-17T05:44:42+00:00",
+    "checked_at": "2026-12-24T05:58:50+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
@@ -82554,6 +82901,32 @@
       "fraud"
     ],
     "word_count": 4399
+  },
+  "9cbb730b8d2a9b7d0874ee06c35fb33460cb968607b29239e4785c17f6b0d7b0": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Seedance 2.6 Text-to-Video \u00e2\u0080\u00a2 ByteDance Model ID bytedance/seedance-2.6 Copy Use with the Workers AI binding , the AI Gateway REST API , or the Unified API . Calling the provider directly? Use the provider's model name instead, including with provider-native endpoints or the provider's own SDK. For example, Anthropic's name for anthropic/claude-opus-4.8 is claude-opus-4-8 . Third-party ByteDance's newest flagship video model with synchronized native audio, 30-second clips, steadier motion consistency, and 10-bit H.265 output at 1080p and 4K. Supports text-to-video, first/last-frame image-to-video, and multimodal reference-to-video, editing, and extension with up to 30 reference images, 10 reference videos, and 10 reference audio clips. Model Info More information link \u00e2\u0086\u0097 Providers These providers serve this model, in order of preference. To choose providers for a request, use the provider ID with multi-provider routing . Provider ID Pricing ByteDance \u00e2\u0086\u0097 bytedance Default (per second): $0.2528 @1080p non-video input (per second): $0.622 @1080p video input (per second): $2.6196 @4k non-video input (per second): $1.0108 @4k video input (per second): $4.3546 @720p non-video input (per second): $0.2528 @720p video input (per second): $1.0584 Usage const response = await env. AI .",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:47+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 1907
   },
   "9cbed0c6baa0ddfeb216fd202099e1269dec4c9bd19b338f4d554f3183a47794": {
     "access_status": "available",
@@ -85722,6 +86095,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2813
+  },
+  "a21dca41fc8661b45e6ed187a7432a39e9367956f2b17bfa35c8a172e800501f": {
+    "access_status": "available",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "World Bank\u2019s investment arm backing small instead of big AI, says executive Your 2026 recap is here: Explore ST Rewind now IFC\u2019s regional vice-president for Asia and the Pacific Sarvesh Suri said investor interest in the region has remained stable despite geopolitical uncertainty. ST PHOTO: ARIFFIN JAMAR Annabelle Liang Published Dec 24, 2026, 11:45 AM Updated Dec 24, 2026, 12:33 PM Set as preferred source Listen Summarise \u4e2d\u6587 The IFC, the World Bank\u2019s investment arm, says it backs \u201csmall AI\u201d to boost productivity and local impact. It has supported projects including CARPL.AI for faster tuberculosis detection in India and PlantVillage Nuru for crop disease checks in Kenya. The IFC says AI can raise productivity and has limited automation risk in developing economies. AI generated SINGAPORE \u2013 Big applications of artificial intelligence, such as large language models powering chatbots, have reshaped the world, but are not the best place for investors looking for returns and developmental value in the Asia-Pacific region, says an International Finance Corporation (IFC) executive. For this reason, the World Bank Group\u2019s private sector investment arm focuses on \u201csmall AI\u201d \u2013 technologies with lower financing needs and the ability to make a specific impact on communities. \u201cThe amount of capital expenditure that large language models need, there are some countries in the world that...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "negative_domain_context",
+    "hard_rejected": true,
+    "hard_rejection_reason": "generic_healthcare_ai_cyber",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3225
   },
   "a23117e0e1ab39cb0bc7b4778120698c8d5fb40f6c34e51093cb0295a32db5fa": {
     "access_status": "available",
@@ -119700,6 +120097,33 @@
     "weak_generic_terms_found": [],
     "word_count": 0
   },
+  "e0b545cf29bd13c0b4ed5584a71f72f1e6c569078b21816d268a23115c13bffc": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Stock up food, keep cash: Authorities abroad urge public to brace for AI cyberattacks Your 2026 recap is here: Explore ST Rewind now Canada, New Zealand and the United Kingdom have even asked citizens to stock up on food and hold emergency cash. PHOTO: REUTERS David Sun Published Dec 23, 2026, 02:45 PM Updated Dec 23, 2026, 07:08 PM Set as preferred source Listen Summarise \u4e2d\u6587 Foreign governments are warning that rising cyberattacks can disrupt food, payments and other vital services. Some now treat them as civil emergencies. Canada, New Zealand, the UK, Thailand and Taiwan have told people to keep food, water, cash, power banks and key documents ready. They also advise backup plans for medicine and transport. Recent attacks hit French supermarkets, European cold storage, Australian Woolworths and Portugal\u2019s banking systems. Officials warn AI may make cyberattacks more frequent and severe. AI generated SINGAPORE \u2013 Several foreign governments are now treating cyberattacks as civil emergencies as attacks surge and disrupt critical food supply chains and payment services. Canada, New Zealand and the United Kingdom have even asked citizens to stock up on food and hold emergency cash. In October and November, retail and cold storage facilities across Europe suffered widespread disruptions, leading to millions of euros\u2019 worth of food and other products destroyed overnight.",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "fraud"
+    ],
+    "word_count": 2274
+  },
   "e0baf25354fa9da90eb09768163e3ec3a5d80858cfd86fff70cf0a16136b6bfd": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -124660,6 +125084,47 @@
     "weak_generic_terms_found": [],
     "word_count": 1591
   },
+  "eb6378d9c89b9f7e9bfa2287e9ef78f5a10bab03e28213597aa1001ef7f9dd7c": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Singapore\u2019s Cyber Security Agency raises threat alert level, calls for reinforcing of cyberdefences Your 2026 recap is here: Explore ST Rewind now Singapore\u2019s Commissioner of Cybersecurity Gwenda Fong urged the leaders of all organisations not to wait for their next budget cycle, next cybersecurity audit or a cyberincident to take action. PHOTO: REUTERS Kenny Chee Published Dec 23, 2026, 02:00 PM Updated Dec 23, 2026, 11:08 PM Set as preferred source Listen Summarise \u4e2d\u6587 CSA has raised Singapore\u2019s National Cyber Threat Alert Level and urged all leaders to review cyberdefences now, warning that AI is helping attacks spread faster and cheaper. At least 33 cyberincidents were publicly reported from Oct 24 to Dec 23, including Changi Airport Group\u2019s loss of data for about 1.7 million passengers. CSA says organisations must lock down systems, find weaknesses, fix them fast and be ready for attacks, while it plans more help for SMEs and faster security support. AI generated SINGAPORE \u2013 Review your cyberdefences now, and do not wait for the next audit or budget cycle. That is the stark warning from Singapore\u2019s Cyber Security Agency (CSA) to leaders of all organisations on Dec 23, as it raises the National Cyber Threat Alert Level in response to a surge in attacks likely fuelled by artificial intelligence. CSA also said it will provide more assistance to small and medium-sized...",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:33+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "phishing site"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "phishing site"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "phishing site"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "phishing",
+      "cybersecurity",
+      "malware",
+      "identity"
+    ],
+    "word_count": 4958
+  },
   "eb64f2c289dfc547046e18d2c5e332dff75eec18081165f577cb3ae80d45ff40": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -128288,6 +128753,55 @@
     "weak_generic_terms_found": [],
     "word_count": 1902
   },
+  "f2a2a378d4c3ab529b96e5b6151a6553c73dd0072e6e2dada26210a64c605e0d": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Su Yuanmiao, an alleged scam compound leader, in FBI custody. Image: Department of Justice Suspected scam compound boss extradited to US from Japan The U.S. extradited an alleged scam compound boss from Japan on Monday \u2014 the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges. Chinese national Su Yuanmiao, 37, appeared in a Washington, D.C., district court on Tuesday following his extradition the day before. He was arrested in Tokyo in October by Japan\u2019s National Police Agency. Su is accused of overseeing cryptocurrency investment scams from the Shunda Park compound in Min Let Pan, Myanmar, near the border with Thailand. The compound grew in size beginning in the end of 2024, satellite imagery in court documents shows, before it was captured in late November 2025 by a rebel group, the Karen National Liberation Army. The militia seized telephones and computers within the compound, which ended up in the hands of Thai and FBI investigators. The FBI interviewed 18 workers who fled the compound and were detained in Thailand and reviewed nearly 2,000 mobile devices and 68 computers from the site, according to court documents.",
+    "cache_version": 10,
+    "checked_at": "2026-12-24T05:58:41+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "fake job",
+      "romance scam",
+      "investment scam",
+      "scam compound"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "fake job",
+      "romance scam",
+      "investment scam",
+      "scam compound"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "fake job",
+      "romance scam",
+      "investment scam",
+      "scam compound"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scam compound"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybercrime",
+      "fraud"
+    ],
+    "word_count": 2241
+  },
   "f2b6a311b6323bfd175200db0988973b08753e0c246610fa8ed4e2fe3632e8af": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -130381,7 +130895,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "View RSS feeds Subscribe to RSS Back to all posts December 8, 2026 Updated prompt injection detection for AI Security for Apps WAF We have deployed an updated prompt injection detection model for AI Security for Apps, with improved detection of prompt injection attempts. As a result of this improvement, some changes in observed values of cf.llm.prompt.injection_score are expected. For more information, refer to Prompt injection detection . December 8, 2026 Updated prompt injection detection for AI Security for Apps WAF We have deployed an updated prompt injection detection model for AI Security for Apps, with improved detection of prompt injection attempts. As a result of this improvement, some changes in observed values of cf.llm.prompt.injection_score are expected. For more information, refer to Prompt injection detection . Updated prompt injection detection for AI Security for Apps We have deployed an updated prompt injection detection model for AI Security for Apps, with improved detection of prompt injection attempts. As a result of this improvement, some changes in observed values of cf.llm.prompt.injection_score are expected. For more information, refer to Prompt injection detection .",
     "cache_version": 10,
-    "checked_at": "2026-12-17T05:44:29+00:00",
+    "checked_at": "2026-12-24T05:58:41+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
