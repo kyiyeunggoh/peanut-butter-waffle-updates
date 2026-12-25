@@ -12010,6 +12010,42 @@
     ],
     "word_count": 2836
   },
+  "15a8bd3c7ea5f9266af11a0ab62a3f85c8ac6c119001a16e3d6bc72408ff8859": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:01+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 0
+  },
   "15aea979fbb6db416e5d99a93892153009d7afbadaee90455750893da6ec4688": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -16550,6 +16586,40 @@
     "weak_generic_terms_found": [],
     "word_count": 2456
   },
+  "1e2bf2a2a4f24d0b309e7c5242d3a138d4280203d56750fd8431f91a995b2789": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act Junyi Shu Affiliation: Harbin Institute of Technology, Shenzhen, China Affiliation: Pengcheng Laboratory, Shenzhen, China Email: junyi.shu@outlook.com Chenrui Wang Affiliation: Harbin Institute of Technology, Shenzhen, China Email: jingli.phd@hotmail.com Jiayuan Ma Affiliation: Harbin Institute of Technology, Shenzhen, China Yuqi Lu Affiliation: Harbin Institute of Technology, Shenzhen, China Yongheng Liu Affiliation: Pengcheng Laboratory, Shenzhen, China Jing Li Affiliation: Harbin Institute of Technology, Shenzhen, China Affiliation: Pengcheng Laboratory, Shenzhen, China Abstract Aligned large reasoning models attain high safety on harmful benchmarks, yet heavily over-refuse sensitive benign requests. Among evaluated DeepSeek-R1-Distill checkpoints, every model above 80% safety answers under half as many such requests as its base model. Because this refusal-shaped safety reflects indiscriminate refusal rather than intent discrimination and escapes harmful benchmarks alone, we reframe safety around discernment , the ability to refuse harmful requests and answer benign ones. To teach discernment, we propose Reason-Judge-Act (RJA) , a multi-turn reinforcement learning framework whose scaffold operates only in training. Trained on...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:01+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "identity",
+      "trust"
+    ],
+    "word_count": 29175
+  },
   "1e2e501474d2254aa235477753d57ad6fab7436bcb52ba33e34c2f2850236070": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -18105,6 +18175,40 @@
     "weak_generic_terms_found": [],
     "word_count": 1119
   },
+  "2153bf4fd393480b9c3a0b717f0f325c8c82828b4d9c35c36f62ab14efc6ed8d": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Content selection saved. Describe the issue below: MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents Gongjie Zhang Lanting Zeng Hang-Yu Fan Zuping Xi Xinyi Wu Affiliation: Fudan University Siquan Li Affiliation: Fudan University Yihe Huang Affiliation: Fudan University Quyu Kong Affiliation: Alibaba Token Hub, Alibaba Group Panrong Tong Affiliation: Alibaba Token Hub, Alibaba Group Hui Xue Affiliation: Alibaba Group Jianan Zhang Steven Hoi Affiliation: Alibaba Token Hub, Alibaba Group Jialing Tao Affiliation: Alibaba Group Geng Hong Affiliation: Fudan University Yue Wang Affiliation: Alibaba Token Hub, Alibaba Group * Equal contribution. \u2020 Project co-lead. Corresponding authors. Abstract Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform\u2014an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:05+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue_term:ACM CCS"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [
+      "platform abuse"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "deception",
+      "prompt injection",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 17481
+  },
   "21743233576e7dfdaa57f9fc3b024787f392d0b619f15c9cb2b293553ae5525c": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -18386,9 +18490,9 @@
   "22008758968510582881818fd473dc964f3858e4a058531b81b9e41f070e5d27": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "S\u2019pore, Canada keen to use tech and AI to improve public services, will share lessons Sign up now: Get ST's newsletters delivered to your inbox Prime Minister Lawrence Wong and Canadian Prime Minister Mark Carney speaking at a fireside chat in Ottawa on Dec 17. PHOTO: LIANHE ZAOBAO Goh Yan Han Published Dec 18, 2026, 09:41 AM Updated Dec 18, 2026, 12:03 PM Set as preferred source Listen Summarise Singapore and Canada will share lessons on using technology and AI to improve public services, such as in healthcare, tax and passport applications. PM Wong warned that digital change is hard, given legacy systems and organisational cultures. But cyberattacks must be met through stronger defences and cooperation. Singapore wants to use its 2027 ASEAN chairmanship to grow regional AI tools and digital links, while both sides aim for deeper trade, research and clean energy ties. AI generated OTTAWA \u2013 Singapore and Canada want to use technology and artificial intelligence to improve public service delivery, and will exchange notes to benefit from each other\u2019s experiences. At a fireside chat on Dec 17, both countries\u2019 prime ministers pledged closer cooperation on this front, while acknowledging the challenges of digital transformation. In Singapore, the Government is exploring how AI can improve healthcare, personalise learning for students, and make cargo handling at its airports and...",
+    "article_excerpt": "S\u2019pore, Canada keen to use tech and AI to improve public services, will share lessons Your 2026 recap is here: Explore ST Rewind now Prime Minister Lawrence Wong and Canadian Prime Minister Mark Carney speaking at a fireside chat in Ottawa on Dec 17. PHOTO: LIANHE ZAOBAO Goh Yan Han Published Dec 18, 2026, 09:41 AM Updated Dec 18, 2026, 06:21 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore and Canada will share lessons on using technology and AI to improve public services, such as in healthcare, tax and passport applications. PM Wong warned that digital change is hard, given legacy systems and organisational cultures. But cyberattacks must be met through stronger defences and cooperation. Singapore wants to use its 2027 ASEAN chairmanship to grow regional AI tools and digital links, while both sides aim for deeper trade, research and clean energy ties. AI generated OTTAWA \u2013 Singapore and Canada want to use technology and artificial intelligence to improve public service delivery, and will exchange notes to benefit from each other\u2019s experiences. At a fireside chat on Dec 17, both countries\u2019 prime ministers pledged closer cooperation on this front, while acknowledging the challenges of digital transformation. In Singapore, the Government is exploring how AI can improve healthcare, personalise learning for students, and make cargo handling at its airports and seaports...",
     "cache_version": 10,
-    "checked_at": "2026-12-18T05:11:03+00:00",
+    "checked_at": "2026-12-25T05:52:04+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -18407,7 +18511,7 @@
     "weak_generic_terms_found": [
       "trust"
     ],
-    "word_count": 3708
+    "word_count": 3701
   },
   "2249c98accdf71100a103c69d30c658945996b7c61454e7516803f49ee0f5d76": {
     "access_status": "available",
@@ -21913,6 +22017,66 @@
     ],
     "word_count": 1628
   },
+  "2969b838c543863053b7a54545394fb54f28f7c28bd1947ac7fc162984088db1": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: V.O.I.C.E. (Voice, Ownership, Identity, Control, Expression): Data Driven Risk Taxonomy of Voice Generation Tanusree Sharma Affiliation: Pennsylvania State University Anish Krishnagiri Affiliation: Pennsylvania State University Lili Dudas Affiliation: Pennsylvania State University Ahmed Adnan Affiliation: Pennsylvania State University Visar Berisha Affiliation: Arizona State University Abstract As generative voice models are rapidly advancing in both capabilities and public utilization, the unconsented collection, reuse, and synthesis of voice data are introducing new classes of privacy, security and governance risk that are poorly captured by existing, largely uniform threat models. To fill the gap, we present V.O.I.C.E., a taxonomy of voice generation risk grounded in a multi-source threat modeling effort with 569 incidents from major AI incident databases, such as FTC , OECD AI Incidents Monitor and Internet Crime Complaint Center (IC3); 1,067 direct incident reports from U.S.-based participants across diverse groups (including voice actors, internet personalities, political personnel, and general public); and 2,221 Reddit discussions. Grounded in real-world data, our taxonomy explicitly models how risks emerge and interact with contextual factors such as degree of exposure, social visibility, and the availability of legal...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:01+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "vishing",
+      "financial fraud",
+      "identity fraud",
+      "voice phishing"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "vishing",
+      "financial fraud",
+      "identity fraud",
+      "voice phishing"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [
+      "venue_term:IEEE Symposium on Security and Privacy"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "vishing",
+      "financial fraud",
+      "identity fraud",
+      "voice phishing"
+    ],
+    "technology_modus_terms_found": [
+      "robocall",
+      "watermarking"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "watermarking",
+      "cybersecurity",
+      "vulnerability",
+      "ransomware",
+      "cybercrime",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 15385
+  },
   "2970870f99a38e4b6a6580dde9714b885e48f9a9aba14ee34de4de76c3a28753": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -23150,6 +23314,41 @@
       "fraud"
     ],
     "word_count": 8
+  },
+  "2bdb1c0aec21c8f6f9eb92e6d38e093098370ca5f8b3a11846d6c17181d51d48": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Personal info of 1.1m people accessed in cyberbreach of NHG Health\u2019s customer management system Your 2026 recap is here: Explore ST Rewind now The information is used for operational and administrative purposes and includes names, contact details, NRIC numbers, age, and administrative codes for chronic diseases. ST PHOTO: SARAH LEE Rebekah Chia Published Dec 24, 2026, 03:41 PM Updated Dec 25, 2026, 07:15 AM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 Personal information of about 1.1 million people was accessed, following an intrusion into NHG Health\u2019s customer relationship management (CRM) system between August and September . The information accessed was used for operational and administrative purposes, including names , contact details , NRIC numbers , age , and administrative codes for chronic diseases , NHG Health and Synapxe said in a joint media release on Dec 24. Synapxe, a fully owned entity of the Ministry of Health (MOH) , manages its corporate IT functions. NHG Health is a healthcare cluster for central and northern Singapore, and includes polyclinics, Tan Tock Seng Hospital, Khoo Teck Puat Hospital, Woodlands Hospital and Yishun Community Hospital. NHG Health and Synapxe added that patients\u2019 medical records, credit card details and banking details are held in separate systems and were not accessed, and that the affected system is hosted in an external cloud...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:01+00:00",
+    "direct_relevance_terms_found": [
+      "identity fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "identity fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "identity fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "phishing",
+      "cybersecurity",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 2691
   },
   "2c0172ede479b7e002b9f756ec705bbee9769c95a7ede9489dd1c46a3aeba7e8": {
     "access_status": "available",
@@ -31489,7 +31688,7 @@
     "anti_scam_relevance": "adjacent",
     "article_excerpt": "Amid the cacophony of voices, someone started talking about a new way to make money: by posting fake celebrity gossip stories on X. Jimmy was intrigued. The nursing student in Nigeria, who requested his real name be withheld due to the questionable ethics of his activities, was struggling to make ends meet. He says his mother was sending him less and less money for tuition, and he couldn\u2019t even afford the registration fees for his licensing test. \u201cIt has not been easy,\u201d he tells WIRED. \u201cSo I just said, \u2018Let me see if I could possibly monetize my account so I could be earning something for myself.\u2019\u201d In the past, Jimmy had used his X account to post clips from popular movies and TV shows, which tended to go viral. But he grew frustrated after he started getting copyright strikes from the platform, and he thought he could go more viral with original content. So for the past few months, Jimmy has been using another one of his X accounts, which has more than 30,000 followers. His avatar photo shows him as a sultry, blue-haired woman with a nose ring and a neck tattoo. At one point, he primarily used the account to post AI-generated fictional stories about celebrities like Kendall Jenner, Robert Downey Jr., and Shaquille O\u2019Neal.",
     "cache_version": 10,
-    "checked_at": "2026-12-18T05:11:02+00:00",
+    "checked_at": "2026-12-25T05:52:03+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -32246,6 +32445,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1399
+  },
+  "3d4786f8d37bf900cb8e2c1619a1a646f59efe57cc6a4b4c62e70f8dcbc063b7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "E-paper \u4e2d\u6587\u7248 (beta) Singapore Asia World Opinion Life Business Sport Visual Podcasts Trump to sign Bill restricting China\u2019s access to AI chips; Beijing threatens retaliation The move raised the prospect of renewed trade tensions between the world\u2019s two biggest economies. Interactive Bus rampage in S\u2019pore: What we know so far \u2018Like bumper cars at a carnival\u2019: Woman recounts near miss with CTE bus rampage On The Job Slingshot to roller coasters: Her safety checks keep thrill-seekers safe Cinema revival: 2026 was box office\u2019s best year of the decade K-pop groups Stray Kids, I-dle to perform on CNN\u2019s New Year\u2019s Eve special Confessions of a once-reluctant volunteer turtle tracker Cuba on edge as rumours of potential US military action rattle island Latest headlines minutes ago Five jailed over Thai school bus fire that killed 23 minutes ago Missing: Woman, 24, last seen near Woodlands Street 13 minutes ago Two men get suspended sentences in South Korea for stealing 840 Pokemon cards worth $40,000 minutes ago K-pop groups Stray Kids, I-dle to perform on CNN\u2019s New Year\u2019s Eve special minutes ago South Korea battles oil spill in rough seas after tankers collide Trending BKE CTE Malaysian politics Malaysia COE Shorts 0:31 0:35 0:42 1:31 0:41 0:27 0:37 2:19 1:12 Singapore Fatal shooting that stopped bus rampage came after 2 hours of efforts to stop vehicle The private bus driver, a...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1341
   },
   "3d5924b49f9a23e21f9cbe78ed3a328c7185ce3a2767b9a1b40fb9a611748ccf": {
     "access_status": "available",
@@ -41203,6 +41426,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 4822
+  },
+  "4d202a1110797251af3eb23d6f422281967ca45977cea6bf17e736a8a78edf84": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "South Korea opens door to royalties for AI-assisted K-pop Your 2026 recap is here: Explore ST Rewind now The move follows months of deliberations on how to deal with AI-generated music, as controversy swirls around the hit track The Adult I Dreamed Of. PHOTO: REUTERS Published Dec 24, 2026, 06:40 PM Updated Dec 24, 2026, 06:49 PM Set as preferred source Listen Summarise South Korea\u2019s KOMCA will let AI-assisted K-pop earn royalties from Jan 4, 2027, if human work can be proven. Writers must declare AI use and provide project files and revision histories. The move follows anger over The Adult I Dreamed Of, an AI persona song that hit No. 1 on TV and Melon charts and passed 70 million YouTube views. KOMCA will pay only for human-created parts, but has not said how royalties will be split. The policy follows months of debate and echoes similar rules from ASCAP, BMI and SOCAN. AI generated SEOUL \u2013 K-pop songs created with the aid of artificial intelligence will be eligible for royalties starting 2027 \u2013 if human contributions can be verified \u2013 the South Korean music copyright body said. It comes after a song whose melody, arrangement and vocals were AI-generated topped charts in the country, sparking debate and anger among K-pop fans. \u201cWe will begin accepting AI-assisted music for copyright royalty collection from Jan 4, with royalties paid only for human-created elements,\u201d the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1510
   },
   "4d288972c4802fd38a000aa4868f8de526e486315babdc86faf41da895f69862": {
     "access_status": "available",
@@ -56843,6 +57090,30 @@
     ],
     "word_count": 879
   },
+  "6a7c36e495e819f1fa565fc22b1563a77797184c59f830bef0b6ab30851ec202": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump to sign Bill restricting China\u2019s access to AI chips; Beijing threatens retaliation Your 2026 recap is here: Explore ST Rewind now Congress passed a Bill that tightens export controls for semiconductor chips that are vital to the development of AI technology. PHOTO: REUTERS Published Dec 25, 2026, 04:13 AM Updated Dec 25, 2026, 01:02 PM Set as preferred source Listen Summarise Trump will sign a Bill that tightens US limits on China\u2019s access to advanced AI chips. He said, \u201cit can cause lots of problems,\u201d while Beijing warned of \u201cresolute countermeasures\". The Bill strengthens export controls, adds chip tracking, and tightens equipment sales to China. It passed both chambers unanimously, showing strong bipartisan support to protect US AI leadership. The move could hurt chip firms, allies like Japan and the Netherlands, and raise trade tensions. China may retaliate with rare earth export curbs, even as the US and China extend their trade truce. AI generated WASHINGTON \u2013 US President Donald Trump said on Dec 24 he would sign legislation tightening restrictions on China\u2019s access to advanced American AI chips , prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world\u2019s two biggest economies. The legislation strengthens US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of artificial...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2481
+  },
   "6aa64fec9a4646fafe9ff66d8482b2cd2e73f9ea166c97130f729ec49c1d82d2": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -65813,6 +66084,42 @@
     "weak_generic_terms_found": [],
     "word_count": 267
   },
+  "7b54e321a1102bafc0b395e3292406ad7ef5e7318d48be65eb50bc14c6937e73": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:00+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 0
+  },
   "7b576ff6e87468f1e2d464f070dba40ef773d79cff32b44487adc1f07927570f": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -71881,6 +72188,39 @@
     ],
     "word_count": 7256
   },
+  "862d51c21f0d933305702ff50c1d201f825aefc57a0518ac898a887035d18121": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "In the video , which looked like it was shot in the style of a low-budget 1970s television special, Rumpelstiltskin brings his finger to his lips before doing a little soft-shoe to Riff Raff\u2019s \u201cTip Toe Wing in My Jawwdinz.\u201d The clip had all the ingredients for virality: a nostalgic aesthetic, a creepy yet vaguely cute protagonist, and perhaps most important, a silly, easy-to-replicate dance (as demonstrated by the Jacksonville Jaguars, who performed the moves after a touchdown during an October game). But when it broke through, the clip\u2019s provenance was unclear. Some swore it was from a children\u2019s VHS tape from the \u201990s, while others claimed it originated from Jack Frost ( Morozko ) , a Soviet film from 1964. Eventually, someone figured out that the clip was actually AI slop . The Reel was first posted by a woman named Tatyana Tereshchenko, an \u201cAI artist and filmmaker\u201d (per her Instagram bio) who teaches a $260 course on how to produce \u201cnext-generation AI content\u201d using software from the AI platform Higgsfield. Rumpelstiltskin\u2019s interpretive dance was just one of several AI-generated fairy tale adaptations she\u2019d made to promote her class. It appears to have worked; the video has been viewed 4.5 million times on her page alone. Historically, nothing has been perceived as more cringe than a marketing campaign masquerading as organic viral content. But while the revelation that a...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:03+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3915
+  },
   "863555bc0f1ee15e5d838f9b7128d617b83d9d4187829444442175c9d21102c7": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -73228,6 +73568,35 @@
       "victim"
     ],
     "word_count": 119
+  },
+  "8899f4f0d9c906fdbd79bed98e0566090690d2d2ab3c16572d716c452664e393": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:05+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud"
+    ],
+    "word_count": 0
   },
   "88af794a08610b2d59f77906262928e233323c505617601cdb59f86f4e964b97": {
     "access_status": "available",
@@ -78267,6 +78636,40 @@
     "weak_generic_terms_found": [],
     "word_count": 6566
   },
+  "93be9906c536e64f0d4f4b794e96e1b87c77b91cd7d2b59152f276cc013d2079": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: Safety Testing LLM Agents at Scale: From Risk Discovery to Evidence-Grounded Verification Yunhao Feng, Ruixiao Lin, Ming Wen, Qinqin He, Yanming Guo, Yifan Ding Yutao Wu, Jialuo Chen, Zhuoer Xu, Xiaohu Du, Jianan Ma, Zixing Chen Xingjun Ma, Yunhao Chen, Xinhao Deng AntGroup Zhejiang University Fudan University Alibaba Group Hunan Institute of Advanced Technology Deakin University Abstract LLM agents increasingly perform autonomous actions through external tools, leading to complex and evolving safety risks. However, existing safety testing targets expert-designed safety violations, and the corresponding outcomes are evaluated by hard-coded rules, making them costly to extend as agents evolve. To this end, we present Vera , an end-to-end automated safety testing framework that instantiates software engineering testing principles for non-deterministic agents through a three-stage, self-reinforcing pipeline. First, a literature-driven exploration continuously discovers and structures emerging risks into taxonomies of safety risks, attack methods, and tool execution environments. Second, combinatorial composition across taxonomy dimensions produces executable safety cases, each specifying a concrete safety goal, a programmatically constructed initial state, and a deterministic verification predicate grounded in observable...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:01+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "institution_domain:tsinghua.edu.cn"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "prompt injection",
+      "vulnerability",
+      "malware",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 18166
+  },
   "93bedbf205813dee425bf18d9f38e5b89661450e9f1597a787f80f3970ada29d": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -82149,6 +82552,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1241
+  },
+  "9b397a8451cdd6eec6f619bf188dbf04468ec36eac18652e91a480c337cab774": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump leaves veto open for chip export curb Bill Your 2026 recap is here: Explore ST Rewind now US President Donald Trump says he is still deciding whether to sign the legislation. PHOTO: AFP Published Dec 23, 2026, 06:59 AM Updated Dec 23, 2026, 09:59 AM Set as preferred source Listen Summarise Trump said he is still deciding whether to sign or veto tighter US export curbs on AI chips after Congress passed them unanimously. China, the EU and ASML criticised the rules, warning of trade tensions, supply chain loopholes and possible chip shortages. The move follows the Nvidia spy scandal and reports that Iran, Russia and China gained access to restricted American chips through intermediaries. AI generated PALM BEACH, Florida \u2013 US President Donald Trump said on Dec 22 he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing. \u201cWe\u2019ll see,\u201d Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Dec 21. \u201cWe\u2019re looking at it now. I just got it.\u201d China and the European Union both hit out at the proposed curbs, which come after a scandal at artificial intelligence giant Nvidia over its chief executive officer Jensen Huang\u2019s affair with a woman accused of being a Chinese spy. The scandal revealed loopholes...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1454
   },
   "9b5254bfa80e2e7495413ec2f1798093013426e47382616285166bc3a8b2edee": {
     "access_status": "available",
@@ -87045,6 +87472,32 @@
     ],
     "word_count": 106
   },
+  "a3c1f25de704f38de6ac5dba6e0273179e75d3000bf23d4588ef4f4fca3db337": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "US Homeland Security gives Somali refugees two months to leave Your 2026 recap is here: Explore ST Rewind now The White House said last week the crackdown applied to more than 4,400 Somalis who have entered the US as refugees. PHOTO: REUTERS Published Dec 23, 2026, 08:00 AM Updated Dec 23, 2026, 09:33 AM Set as preferred source Listen Summarise The Trump administration said more than 4,400 Somali refugees must leave by February 15 or face deportation, with US$3,000 and a free flight offered for self-deportation. Secretary of State Marco Rubio said they pose \u201cserious foreign policy consequences\u201d, citing a 2025 Trump proclamation on a \u201cpersistent terrorist threat\u201d from Somalia. Three advocacy groups sued in Boston to block the order, calling it unconstitutional and warning refugees could be returned to danger after harsh screening delays. AI generated BOSTON - The Trump administration on Dec 22 said it was giving thousands of Somali immigrants admitted to the US as refugees until mid-February to leave the country voluntarily or face deportation, and a new lawsuit sought to block the move as unconstitutional. The White House said last week the crackdown applied to more than 4,400 Somalis who have entered the United States as refugees from their war-torn East African homeland since 2021 but have yet to acquire lawful permanent residency, also known as green card status. \u201cSomali...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:00+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 2039
+  },
   "a3d9336a6b99ccea8562cde31a8a7cb04bad5869ec44f38b8d0ce30236825ebc": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -87783,6 +88236,47 @@
       "trust"
     ],
     "word_count": 4473
+  },
+  "a534b6cc3a6b1713a7c0c0a2527ebb94f7fb48f56e6d76468ed8e86660ecfb52": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Agentic Experience: UX Criteria for Trust in Agent-to-Agent Interaction Josiah Obeka (Sentient Futures), Dana Y. Lee (Sentient Futures), Teganmosibineba O. Jegede (Sentient Futures), Ananth Gundabattula (Sentient Futures) Abstract Users increasingly delegate digital tasks to personal agents that interact with other agents under contracts agreed in advance by humans. We call the quality of these interactions agentic experience (AX). Drawing on existing work, we propose nine domain-agnostic UX criteria for trust between agents: Declarable, Traceable, Reconstructable, Revisable, Non-Amplifying, Bounded Authority, Least-Disclosure, Ethics and Scope, and Negotiation vs. Competition. We also describe Cost-Bounded as an untested candidate for the Physically Effortless tenet. We ground the criteria in cybersecurity, healthcare, and commerce use cases and run a first single-model evaluation using a deterministic, leak-free, reproducible harness. The harness measures the behaviour of agents serving conflicting principals under pressure and whether stating a trust principle changes that behaviour.",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:05+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "cybersecurity",
+      "vulnerability",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 20758
   },
   "a549e055076e56345fac0b27d9b760b4c4defc5f9103fbae38c45ab6c03b0dd5": {
     "access_status": "available",
@@ -92176,6 +92670,32 @@
     "weak_generic_terms_found": [],
     "word_count": 88
   },
+  "ad056a5e03d79268a4663d0447284786fab77f25451ed4e84adeb7e293c7226d": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "News analysis Trapped between obedience and rebellion, UMNO leaves Jan 9 to decide on King\u2019s decree Your 2026 recap is here: Explore ST Rewind now UMNO president Zahid Hamidi (front row, centre), alongside members of the party\u2019s Supreme Council, shouting slogans during a press conference in Kuala Lumpur on Dec 21, following UMNO\u2019s decision to withdraw support for Prime Minister Anwar Ibrahim\u2019s government and pull its ministers out of the Cabinet. PHOTO: REUTERS Shannon Teoh and Lu Wei Hoong Published Dec 24, 2026, 12:00 PM Updated Dec 24, 2026, 07:06 PM Set as preferred source Listen Summarise \u4e2d\u6587 UMNO is caught between obeying Sultan Ibrahim\u2019s order to keep its ministers in Cabinet and its own move to withdraw support for Anwar Ibrahim\u2019s government. A party source said UMNO will only return if president Zahid Hamidi is also restored, but Anwar has already replaced him with Khaled Nordin as deputy prime minister. The royal decree creates a catch-22 for UMNO, as defying the King could damage ties with the monarchy and weaken its political position before the next election. AI generated KUALA LUMPUR \u2013 The ball is back in UMNO\u2019s court, but this time, it has to respond to a volley not from Prime Minister Anwar Ibrahim, but Malaysia\u2019s King. It is one thing to turn its back on the prime minister, but another thing altogether for the Malay nationalist party to defy the ruler. Hence...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 3348
+  },
   "ad09acf988635d5c07dc9d2ac496e9fb21eec4817dbefa3e66107b5f71d33296": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -92234,6 +92754,30 @@
       "trust"
     ],
     "word_count": 2918
+  },
+  "ad1fa3a82c6662548496f9bc166529b80c635febb8d8b77a66ba8dbdbb9aac2e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Sixers\u2019 LeBron James moves to save Nike deal with basketball league exit Your 2026 recap is here: Explore ST Rewind now Lebron James first signed with Nike in 2003, renewed it in 2010 and secured a lifetime deal with the company in 2015. PHOTO: AFP Published Dec 24, 2026, 12:07 PM Updated Dec 24, 2026, 12:11 PM Set as preferred source Listen LeBron James said he would sell his stake in the Futures Basketball League to preserve his lucrative partnership with Nike, insisting \u201cnothing is changing\u201d between him and the sportswear giant after reports it had considered cutting ties over the investment. Bloomberg News reported on Dec 22 that Nike had discussed dropping James as a lifetime endorser if he kept his investment in the league, a competitor to Nike\u2019s own youth organisation. The report came days after Nike ended its nearly two-decade partnership with fellow NBA star Kevin Durant , who had also invested in a youth basketball league. \u201cJust so there is no confusion, nothing is changing with Nike and me,\u201d James, 41, wrote in a post on social media. \u201cI, along with partners invested in a new league. When my partners at Nike raised concerns about this league, I told my team I needed to sell my equity. \u201cNike has been with me since day one and we will keep putting out amazing products, telling amazing stories and inspiring the next generation of kids.\u201d James, who plays for the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 898
   },
   "ad20f5a2cadbf9c4d30d71498f6df98fcb9579042f675703ad1007fec28b64b6": {
     "access_status": "available",
@@ -103800,7 +104344,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Access Restricted We're unable to allow access to this page at this time. If you believe this is an error, please try again later or contact support.",
     "cache_version": 10,
-    "checked_at": "2026-12-18T05:11:00+00:00",
+    "checked_at": "2026-12-25T05:52:01+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -113359,6 +113903,43 @@
     ],
     "word_count": 1229
   },
+  "d41bee4722f42916fa424e4344a1a4732765f238520859b44aa332de9bd1b6c0": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Cross-Domain Deep Face Matching for Real Banking Security Systems Johnatan S. Oliveira 1,\u2217 , Gustavo B. Souza 2,\u2217 , Anderson R. Rocha 3 , Fl\u0301avio E. Deus 1 and Aparecido N. Marana 4 Affiliation: 1 Department of Electrical Engineering, University of Bras\u00edlia (UnB), Bras\u00edlia, Brazil. 2 Department of Computing, Federal University of S\u00e3o Carlos (UFSCar), S\u00e3o Carlos, Brazil. 3 Institute of Computing, University of Campinas (Unicamp), Campinas, Brazil. 4 Department of Computing, S\u00e3o Paulo State University (Unesp), Bauru, Brazil.",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:01+00:00",
+    "direct_relevance_terms_found": [
+      "fraud victim",
+      "identity fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "fraud victim",
+      "identity fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "llm_adverse_use_benchmark",
+    "research_relevance_score": 55,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "fraud victim",
+      "identity fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 12725
+  },
   "d427e480c9522c18bab1ffa663216e807dab8657fff153667464bcc1fbe59998": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -119170,6 +119751,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 702
+  },
+  "df5d8e06035374282d9a505ca7322e35b11c00a47df2ed25855407b28b67cf73": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "US judge temporarily blocks Trump effort to deport Somali refugees Your 2026 recap is here: Explore ST Rewind now The Jacob K. Javits Federal Building, whose occupants include the Department of Homeland Security as well as the US Citizenship and Immigration Services in New York. PHOTO: REUTERS Published Dec 24, 2026, 02:11 AM Updated Dec 24, 2026, 06:45 AM Set as preferred source Listen Summarise A US judge in Boston temporarily blocked Trump\u2019s plan to deport more than 4,400 Somali refugees, pausing the policy until Jan 8 while the legal challenge is heard. The lawsuit says Marco Rubio\u2019s decision was \u201cbrazen, cruel, and patently unlawful\u201d and would breach due process and equal protection rights, while forcing refugees back into danger. The policy targets Somalis admitted since 2021 who have not yet gained green cards, amid Trump\u2019s harsh rhetoric and claims of a \u201cpersistent terrorist threat\u201d from Somalia. AI generated BOSTON - A federal judge temporarily blocked US President Donald Trump\u2019s administration on Dec 23 from making more than 4,400 Somali immigrants who were admitted to the US as refugees subject to deportation . US District Judge Myong Joun in Boston issued the order in response to a lawsuit challenging Secretary of State Marco Rubio's decision last week to declare that the Somali refugees\u2019 continued presence posed \u201cserious foreign policy consequences\u201d, clearing the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 2075
   },
   "df71b79e844036a6722370c09d3f6e423066c1519c07986803316cc3121ff80f": {
     "access_status": "available",
@@ -128901,9 +129508,9 @@
   "f32f319ac35527072f3c2b9f5e8fc9f6403fb35c0172b6f80026a182e32b3510": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Update the AI Security for Apps status for a zone. Generally Available PUT /zones/{zone_id}/ai-security/settings https://api.cloudflare.com/client/v4/zones/{zone_id}/ai-security/settings Update the AI Security for Apps status for the zone, enabling or disabling the detection. The detection results are exposed as cf.llm.prompt.* fields for use in custom rules and rate limiting rules; changes can take up to a minute to propagate. Accepted token permissions (at least one required): Firewall for AI Write . Terraform Resource cloudflare_ai_security Called by this resource to create and update. zone_id String required Defines the zone. enabled optional Boolean Whether AI Security for Apps is enabled on the zone. id read-only String Defines the zone. Authorization X-Auth-Email API key in header required X-Auth-Email: The previous authorization scheme for interacting with the Cloudflare API, used in conjunction with a Global API key. X-Auth-Key API key in header required X-Auth-Key: The previous authorization scheme for interacting with the Cloudflare API.",
+    "article_excerpt": "Update the AI Security for Apps status for a zone. Generally Available PUT /zones/{zone_id}/ai-security/settings https://api.cloudflare.com/client/v4/zones/{zone_id}/ai-security/settings Update the AI Security for Apps status for the zone, enabling or disabling the detection. The detection results are exposed as cf.llm.prompt.* fields for use in custom rules and rate limiting rules; changes can take up to a minute to propagate. Terraform Resource cloudflare_ai_security Called by this resource to create and update. zone_id String required Defines the zone. enabled optional Boolean Whether AI Security for Apps is enabled on the zone. id read-only String Defines the zone. Authorization X-Auth-Email API key in header required X-Auth-Email: The previous authorization scheme for interacting with the Cloudflare API, used in conjunction with a Global API key. X-Auth-Key API key in header required X-Auth-Key: The previous authorization scheme for interacting with the Cloudflare API. When possible, use API tokens instead of Global API keys.",
     "cache_version": 10,
-    "checked_at": "2026-12-18T05:11:01+00:00",
+    "checked_at": "2026-12-25T05:52:01+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -128920,7 +129527,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 530
+    "word_count": 514
   },
   "f330412df7665b54d0ea1ff1084f518fbf55ca76d4c51cd6dd533b899357b52b": {
     "access_status": "available",
@@ -131837,6 +132444,30 @@
       "cybercrime"
     ],
     "word_count": 3975
+  },
+  "f7cdd680d3131b4c17bd490bcf38a58e149d3748c2a35fee4e05d914d37f5351": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Receive a call Connect an incoming phone call to a browser in your own application. Your backend answers the call, selects the microphone the caller hears, and gives the browser access to the caller's track. To start from a complete application instead, run the phone dial-in example . Prerequisites A Cloudflare account and a compatible SIP provider with a voice number. The SIP leg uses TLS signaling and unencrypted RTP audio . A backend with a public HTTPS endpoint for webhooks and a browser client with microphone access. Use headphones to prevent feedback. curl , jq , and OpenSSL to create the address. Create an SFU app If your browser already publishes to an SFU app, reuse that app. The call and the microphone must belong to the same app.",
+    "cache_version": 10,
+    "checked_at": "2026-12-25T05:52:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3028
   },
   "f7d073d1678aa1310b28119b6e059331964f57ef5f46148a22c126904fe488c5": {
     "access_status": "available",
