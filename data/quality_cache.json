@@ -3394,9 +3394,9 @@
   "057ae1c301e80584385509983bdb7acde08a2f61bcc5c1edb2e0bae3fde1d217": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Spend limits Spend limits let you set cost-based budgets on your AI Gateway. When cumulative spend reaches the limit within a time window, AI Gateway blocks further requests with a 429 response until the window resets. Unlike rate limiting , which caps the number of requests, spend limits track actual dollar cost per request based on model pricing. You can scope limits to any combination of model, provider, or custom metadata dimensions like user ID, team, or application. Spend limits apply to both Unified Billing requests and BYOK requests for models with known pricing. How it works Each spend limit rule defines a budget (in dollars) over a rolling or fixed time window. AI Gateway calculates the cost of each request based on token usage and model pricing, then tracks cumulative spend against the limit in real time. Before sending a request to the provider, AI Gateway evaluates all applicable spend limit rules at once. If any individual rule is over budget, the request is blocked with a 429 response. Spend limits are eventually consistent.",
+    "article_excerpt": "Spend limits Spend limits let you set cost-based budgets on your AI Gateway. When cumulative spend reaches the limit within a time window, AI Gateway blocks further requests with a 429 response until spending falls within the budget. Unlike rate limiting , which caps the number of requests, spend limits track actual dollar cost per request based on model pricing. You can scope limits to any combination of model, provider, or custom metadata dimensions like user ID, team, or application. Spend limits apply to both Unified Billing requests and BYOK requests for models with known pricing. How it works Each spend limit rule defines a budget (in dollars) over a rolling or fixed time window. AI Gateway calculates the cost of each request based on token usage and model pricing, then tracks cumulative spend against the limit in real time. In a rolling window, earlier spend stops counting as it leaves the window. There is no fixed daily reset. Before sending a request to the provider, AI Gateway evaluates all applicable spend limit rules at once.",
     "cache_version": 10,
-    "checked_at": "2026-11-19T07:17:24+00:00",
+    "checked_at": "2026-12-27T05:35:02+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -3413,7 +3413,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 2360
+    "word_count": 2597
   },
   "058de06d3ebce46f2800e3397c7327c0438169387a1af26acb18fcfd4de8bbda": {
     "access_status": "unknown",
@@ -7949,7 +7949,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-20T04:52:30+00:00",
+    "checked_at": "2026-12-27T05:35:08+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "investment scam"
@@ -21824,6 +21824,47 @@
     ],
     "word_count": 12221
   },
+  "28fdd4a75105d74e9a397d2993f5c277996beeed50c9cba58e9223cf445ae883": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA Your 2026 recap is here: Explore ST Rewind now The police said they have established the identity of individuals who may be linked to select attacks. PHOTO: REUTERS Ann Neo Published Dec 27, 2026, 10:54 AM Updated Dec 27, 2026, 01:05 PM Set as preferred source Listen Summarise \u4e2d\u6587 The police and CSA said recent Singapore data breaches used AI tools, including Artex, by suspects overseas. Some linked identities have been found. The tools, called agentic offensive frameworks, can scan weak systems, exploit bad settings and move fast across many targets. They can help criminals scale attacks. The authorities warned stolen data can fuel scams and identity theft long after a breach. They urged stronger security, quick patching and public vigilance. AI generated SINGAPORE \u2013 The recent spate of data breaches in Singapore involved the use of AI tools including Artex, the police and the Cyber Security Agency of Singapore (CSA) said in a joint statement on Dec 27. The two agencies believe the tools were deployed by suspects based overseas. The identities of individuals who may be linked to some of the cyberattacks have been established by the police, the statement added.",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:03+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "impersonation scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "impersonation scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "impersonation scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybersecurity",
+      "cybercrime",
+      "identity"
+    ],
+    "word_count": 2710
+  },
   "290ba188676544b198a1126fc01c88a5525e9695a7399c249e1b6ba8a278d6b7": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -25201,6 +25242,47 @@
     ],
     "word_count": 1219
   },
+  "2f85e5da91daa2f75ffd6ae358bdac8a14fabe6ae242f5a588c2257dea754775": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Detecting Asks in Social Engineering Attacks: Impact of Linguistic and Structural Knowledge Bonnie J. Dorr Archna Bhatia Affiliation: Institute for Human and Machine Cognition (IHMC), Ocala, FL, USA, {bdorr,abhatia,adalton,bmather}@ihmc.us Adam Dalton Affiliation: Institute for Human and Machine Cognition (IHMC), Ocala, FL, USA, {bdorr,abhatia,adalton,bmather}@ihmc.us Brodie Mather Affiliation: Institute for Human and Machine Cognition (IHMC), Ocala, FL, USA, {bdorr,abhatia,adalton,bmather}@ihmc.us Bryanna Hebenstreit, Sashank Santhanam, Zhuo Cheng Affiliation: State University of New York, Albany, NY, USA, {bhebenstreit,azemel}@albany.edu Affiliation: University of North Carolina, Charlotte, NC, USA, {sshaikh2,ssantha1,zcheng5}@uncc.edu Samira Shaikh, Alan Zemel, Tomek Strzalkowski Affiliation: State University of New York, Albany, NY, USA, {bhebenstreit,azemel}@albany.edu Affiliation: University of North Carolina, Charlotte, NC, USA, {sshaikh2,ssantha1,zcheng5}@uncc.edu Affiliation: Rensselaer Polytechnic Institute, Troy, NY, USA, tomek@rpi.edu Abstract Social engineers attempt to manipulate users into undertaking actions such as downloading malware by clicking links or providing access to money or sensitive information. Natural language processing, computational sociolinguistics, and media-specific structural clues provide...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:04+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "phishing site"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "phishing site"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "phishing site"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "deception",
+      "phishing",
+      "cybersecurity",
+      "malware",
+      "identity",
+      "trust"
+    ],
+    "word_count": 12736
+  },
   "2f87b42f5775630e1ad5882ea1111db3326917570169b3ced811ec755beaf2ce": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -27971,6 +28053,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 4366
+  },
+  "3525b4bf76128eae5b3cce79ab8b7af9b6d261841691ee29c35eb6b27c2d29e8": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Concept art of the cosmic web of large-scale structures. Image: IllustrisTNG collaboration Welcome to the last Abstract of 2026! Here are the studies this week that opened a door to the past, defied the laws of the universe, muddied the scientific waters, and rode into the twilight. First, scientists resolve a century-long debate about why a vast archive of ancient texts and artifacts was sealed off in a hidden chamber for 900 years. Then: A ring that resists explanation, more bad news about AI hallucinations, and a chariot fit for a king. As always, for more of my work, check out my book First Contact: The Story of Our Obsession with Aliens , or subscribe to my personal newsletter The BeX Files . SOLVED! The mystery of the Library Cave Guo, Qinglin et al. \u201cResolving the century-long Dunhuang debate: Radiocarbon modeling places the closure of the Library Cave at AD 1002\u20131022.\u201d Proceedings of the National Academy of Sciences. It sounds like a bookworm\u2019s wildest fantasy, but it happened in real life: In 1900, a monk living near the Mogao Caves of Dunhuang, China, stumbled across a sealed door that opened into a hidden chamber filled with 60,000 ancient manuscripts and relics.",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:02+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 4372
   },
   "352b75b4174075d4f40f0b52a147f213adbece047e91c5e51d03c9f1f18cb2fd": {
     "access_status": "available",
@@ -38434,6 +38542,42 @@
       "fraud"
     ],
     "word_count": 1418
+  },
+  "47ab5c9065078df02b56b29392080277fe6971af44f5bdf033f462c13be86abd": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "It\u2019s about to get worse\u2014and you have AI to blame . In June, Apple admitted AI is forcing it to shorten the time between the discovery of security vulnerabilities and updates for your devices. Instead of security fixes being bundled into wider point updates, the iPhone maker said it would release security-only patches when required. The December iPhone security upgrade included over 130 fixes, while Google\u2019s September Android update addressed 180 flaws. Indeed, over the last year, Microsoft , Apple, and Google issued their biggest patch cycles ever, with record numbers of fixes. In total, Apple addressed 798 iOS vulnerabilities in 2026, compared to 356 in 2025. Google's Android Security Bulletins also show a substantial increase in the number of bugs being squashed, at 755 in 2026 compared with 555 in 2025. It\u2019s not just your phone getting software patches more often. In September, Google officially switched its Chrome browser from a four-week to a two-week release schedule, due to the number of flaws being found. (Android security patch cycles still follow a monthly schedule.) So far, the number of iOS security releases rose slightly in 2026, but it has not yet reached the level Apple indicated could be possible in June.",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:34:59+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "vulnerability"
+    ],
+    "word_count": 2962
   },
   "47ba55e69e758dbc89cc775384529b9e0db6917d1ab90eef8776ae532bb8b71d": {
     "access_status": "available",
@@ -49426,9 +49570,9 @@
   "5bba4da8a3203fb96fd6fc2c5caa7498ed52b8d2c32d2809cb7a0206462fb214": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Taiwan rejects Trump\u2019s remarks on \u2018made in China\u2019 AI chips Sign up now: Get insights on Asia's fast-moving developments Taiwan pushed back on Dec 19 against \u201cfalse\u201d remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \u201cmade in China\u201d. PHOTO: REUTERS Published Dec 19, 2026, 04:13 PM Updated Dec 19, 2026, 04:20 PM Set as preferred source Listen Summarise Taiwan rejected Donald Trump\u2019s \u201cfalse\u201d claim that advanced chips made on the island were \u201cmade in China\u201d. Taipei said \u201cmade in Taiwan\u201d reflects its \u201ctechnological capabilities\u201d and \u201cinternational reputation for reliability and security\u201d, and it will keep explaining this to the US and allies. The US is tightening export controls on Nvidia chips and has blacklisted 10 Taiwanese companies and two people over suspected illegal transshipment to China. AI generated TAIPEI - Taiwan pushed back on Dec 19 against \u201cfalse\u201d remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \u201cmade in China\u201d. Trump was discussing US export controls on advanced semiconductors, a day after US Commerce Secretary Howard Lutnick faced criticism from senators over efforts to prevent Nvidia chips from reaching China. \u201cThe chips are made in the country that everyone\u2019s talking about. They\u2019re made in Taiwan, to be exact \u2013 they\u2019re made...",
+    "article_excerpt": "Taiwan rejects Trump\u2019s remarks on \u2018made in China\u2019 AI chips Your 2026 recap is here: Explore ST Rewind now Taiwan pushed back on Dec 19 against \u201cfalse\u201d remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \u201cmade in China\u201d. PHOTO: REUTERS Published Dec 19, 2026, 04:13 PM Updated Dec 19, 2026, 04:20 PM Set as preferred source Listen Summarise Taiwan rejected Donald Trump\u2019s \u201cfalse\u201d claim that advanced chips made on the island were \u201cmade in China\u201d. Taipei said \u201cmade in Taiwan\u201d reflects its \u201ctechnological capabilities\u201d and \u201cinternational reputation for reliability and security\u201d, and it will keep explaining this to the US and allies. The US is tightening export controls on Nvidia chips and has blacklisted 10 Taiwanese companies and two people over suspected illegal transshipment to China. AI generated TAIPEI - Taiwan pushed back on Dec 19 against \u201cfalse\u201d remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \u201cmade in China\u201d. Trump was discussing US export controls on advanced semiconductors, a day after US Commerce Secretary Howard Lutnick faced criticism from senators over efforts to prevent Nvidia chips from reaching China. \u201cThe chips are made in the country that everyone\u2019s talking about. They\u2019re made in Taiwan, to be exact \u2013 they\u2019re made in China,\u201d the...",
     "cache_version": 10,
-    "checked_at": "2026-12-20T04:52:23+00:00",
+    "checked_at": "2026-12-27T05:35:01+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -58887,7 +59031,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation Jonas Vinson Jack Ji Erfan Pirmorad Abstract Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a synthetic account-takeover environment, updating persistent strategy notes between episodes, structured around the Cyber Fraud Prevention Framework (CFPF) kill chain. Across 30-run conditions, enabling attacker adaptation increases theft rate by 19.6 percentage points from the first to the final episode against a non-adapting defender; enabling defender adaptation reduces it by 17.2 points against a non-adapting attacker. Checkpoint cross-play shows early-to-late gains against sampled opponents, with non-monotonic intermediate changes. The attacker exploits a purchase-control gap that was not explicitly disclosed in its instructions. A combined control and transaction-cap patch reduces mean theft rate across episodes from 34.0% to 23.2%. A second logging-gap configuration shifts activity toward payee registration and transfers. These results illustrate how LLM-driven red-teaming can...",
     "cache_version": 10,
-    "checked_at": "2026-12-20T04:52:20+00:00",
+    "checked_at": "2026-12-27T05:34:59+00:00",
     "direct_relevance_terms_found": [
       "mule account",
       "financial fraud"
@@ -65118,7 +65262,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Printable PDFs Consumer Advocate Scammers like to find victims through social media",
     "cache_version": 10,
-    "checked_at": "2026-12-20T04:52:25+00:00",
+    "checked_at": "2026-12-27T05:35:03+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "scammer"
@@ -71699,6 +71843,38 @@
       "cybercrime"
     ],
     "word_count": 2424
+  },
+  "848135023733744417ae3fdb2c45a21216f05121428ccfe89e35fcb3e8843efb": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "9 Chinese nationals arrested in Japan over Don Quijote points fraud Your 2026 recap is here: Explore ST Rewind now Police suspect fraudulently obtained points were used to buy premium whisky and game consoles at Don Quijote stores in Japan. PHOTO: SCREENGRAB FROM GOOGLE MAPS Published Dec 26, 2026, 05:44 PM Updated Dec 26, 2026, 10:20 PM Set as preferred source Listen Summarise Nine Chinese nationals were arrested in Tokyo over a Don Quijote points fraud case. Police said about 45 million yen in points were stolen through unauthorised access to Pan Pacific\u2019s system. About 18 million yen of the fraudulently obtained points were used to buy premium whisky, game consoles and other goods. Investigators said more than 20 people may have used the accounts at over 30 stores. Pan Pacific reported the problem on Oct 18 after store alerts. Police identified the suspects using security camera footage and other evidence, and the case may involve more people. AI generated TOKYO \u2013 Nine Chinese nationals were arrested on Dec 26 for allegedly using fraudulently obtained points to buy expensive liquor and other goods at the Don Quijote discount store chain , police have said. Points worth around 45 million yen (S$361,000) were obtained through unauthorised access to operator Pan Pacific International Holdings\u2019 system in October. About 18 million yen\u2019s worth of those points were used, according...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:34:59+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 1146
   },
   "8485fcc0c6fa4bdfd5ec7e98db3decc773ea194951639f801287883457e9ab1d": {
     "access_status": "available",
@@ -81344,6 +81520,30 @@
     ],
     "word_count": 1678
   },
+  "97bf1789029f080837e4261214ec7a1b1c2f03cf01fed0dc8eee0696723d893f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Thailand reviews $17 tourist fee amid concerns over border tourism Your 2026 recap is here: Explore ST Rewind now A tourist wearing traditional Chud Thai dress pose for a photo at the Temple of Dawn in Bangkok, Thailand. PHOTO: AP Published Dec 26, 2026, 04:14 PM Updated Dec 26, 2026, 05:01 PM Set as preferred source Listen Summarise Thailand is reviewing its 450 baht tourist fee for land and sea arrivals after private-sector fears it could hurt border economies. The fee may also be added to airline tickets. The Cabinet approved the fee in principle at 450 baht per person, with air arrivals to start first and land or sea arrivals later. The government expects about 14.9 billion baht a year for tourism projects, safety and insurance. Officials were told to check three issues: border economic impact, fund transparency, and easier collection for air travellers. The Ministry of Tourism and Sports will report back to the National Tourism Policy Committee. AI generated BANGKOK \u2013 Thailand is reviewing plans to extend the 450 baht (S$17) tourist entry fee for foreign visitors arriving by land and sea amid private-sector concerns about the impact on border economies, while also considering including the fee in airfares. Deputy government spokesperson Lalida Perisvivatana announced on Dec 26 that the collection of the proposed tourist entry fee was among the key issues at the National...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:01+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1807
+  },
   "97c58313b4e9831e4376fec14632e55e0ea9f1f4b638b8d08df9f6d1f9b7a09d": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -82996,9 +83196,9 @@
   "9b5254bfa80e2e7495413ec2f1798093013426e47382616285166bc3a8b2edee": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Police probe suspected AI-generated image of cyclists protesting in Tanah Merah Coast Road Sign up now: Get ST's newsletters delivered to your inbox Tanah Merah Coast Road is where national triathlete Russell Lee died after an accident involving a tipper truck on Nov 12. PHOTO: VOLUNTEER COMMUNITY PATROL/FACEBOOK Daniel Lai Published Dec 20, 2026, 09:35 AM Updated Dec 20, 2026, 12:02 PM Set as preferred source Listen Summarise Police are investigating a social media post showing what is believed to be an AI-generated image of cyclists protesting in Tanah Merah Coast Road. The post appeared after November cyclist deaths and used placards calling for \u201cwider lanes, not narrow barricades\u201d and road tax and a theory test for cyclists. Concerns were raised that the image could mislead the public and harm cycling advocates, while the Public Order Act requires permits for public assemblies. AI generated SINGAPORE \u2013 The police are investigating a social media post showing what is believed to be an AI-generated image of cyclists holding protest placards in Tanah Merah Coast Road. In response to media queries on Dec 20, the police confirmed that a report had been made and investigations are ongoing. According to Chinese-language news outlet 8world, the image was posted on Dec 14 on the Facebook page of Anywherenewsupdate, alongside text discussing the safety of cyclists in Tanah Merah...",
+    "article_excerpt": "Police probe suspected AI-generated image of cyclists protesting in Tanah Merah Coast Road Your 2026 recap is here: Explore ST Rewind now Tanah Merah Coast Road is where national triathlete Russell Lee died after an accident involving a tipper truck on Nov 12. PHOTO: VOLUNTEER COMMUNITY PATROL/FACEBOOK Daniel Lai Published Dec 20, 2026, 09:35 AM Updated Dec 21, 2026, 08:06 AM Set as preferred source Listen Summarise \u4e2d\u6587 Police are investigating a social media post showing what is believed to be an AI-generated image of cyclists protesting in Tanah Merah Coast Road. The post appeared after November cyclist deaths and used placards calling for \u201cwider lanes, not narrow barricades\u201d and road tax and a theory test for cyclists. Concerns were raised that the image could mislead the public and harm cycling advocates, while the Public Order Act requires permits for public assemblies. AI generated SINGAPORE \u2013 The police are investigating a social media post showing what is believed to be an AI-generated image of cyclists holding protest placards in Tanah Merah Coast Road. In response to media queries on Dec 20, the police confirmed that a report had been made and investigations are ongoing. According to Chinese-language news outlet 8world, the image was posted on Dec 14 on the Facebook page of Anywherenewsupdate, alongside text discussing the safety of cyclists in Tanah Merah Coast Road....",
     "cache_version": 10,
-    "checked_at": "2026-12-20T04:52:26+00:00",
+    "checked_at": "2026-12-27T05:35:03+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -83015,7 +83215,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 1776
+    "word_count": 1775
   },
   "9b5a2d53f751dbdb15409a510d1e530d466227cc10b785c0b59bac3635f40188": {
     "access_status": "available",
@@ -84802,6 +85002,30 @@
     "weak_generic_terms_found": [],
     "word_count": 2873
   },
+  "9ebaaee8e8ea9fdfd2faaad269bbc134e34ddc652a44f3b84e108952acad7c5a": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Vercel AI SDK To use Workers AI with the AI SDK \u00e2\u0086\u0097\u00ef\u00b8\u008e , use createAI from agents/models/ai-sdk . This page covers Workers AI models. For AI Gateway catalog models, fallback, gateway options, and the full option reference, refer to AI SDK . The workers-ai-provider package is deprecated. Use createAI instead. Setup Install the Agents SDK and the AI SDK. In Agents SDK v0.35.1 and later, createAI needs ai@^7 and @ai-sdk/provider@^4.0.22 (v0.35.0 accepts ^4 ): npm yarn pnpm bun npm i agents ai @ai-sdk/provider yarn add agents ai @ai-sdk/provider pnpm add agents ai @ai-sdk/provider bun add agents ai @ai-sdk/provider Add the AI binding to your Worker configuration file: The following content appears twice: first for the Cloudflare CLI ( cf ), then for Wrangler. Use cf for new projects. In an existing project, use the CLI that the project already uses. Cloudflare CLI cloudflare.config.ts ts import { bindings, defineConfig } from \"cf/config\" ; import * as entrypoint from \"./src/index.ts\" with { type: \"cf-worker\" }; export default defineConfig ({ worker: { name: \"my-worker\" , entrypoint, // Set this to today's date compatibilityDate: \"2026-12-25\" , env: { AI: bindings.",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:00+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1758
+  },
   "9ebf41eef7831a2a0e4fc78ba67616ff91cc6560a7d39d724f1ff6936c2cffc1": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -85130,6 +85354,30 @@
       "fraud"
     ],
     "word_count": 1520
+  },
+  "9f420a9c97a7794846157fc28a0b8c56e38c0ce9a0d4e760eb1ea003b63abf96": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US weather grinch disrupts Christmas travel for many Your 2026 recap is here: Explore ST Rewind now People checking in for their flights - amid delays and cancellations - at Newark International Airport in Newark, New Jersey, on Dec 24. PHOTO: REUTERS Published Dec 26, 2026, 12:53 AM Updated Dec 26, 2026, 12:53 AM Set as preferred source NEW YORK - US travellers were facing major Christmas Day disruptions as a powerful winter storm socked the eastern half of the country with heavy rain, snow and gale-force winds that led to thousands of flight cancellations and delays this week. The wretched weather upended travel plans for millions during what was set to be the busiest holiday season for US air travel in 20 years, with more than 305,000 flights scheduled between Dec 21 and 27. On Christmas Eve, more than 8,000 flights were delayed nationwide and 788 were cancelled, according to the FlightAware tracker. By 11.15am on Dec 25 (12.15am on Dec 26 in Singapore), there were already nearly 1,500 delays and 347 cancellations. Electricity outages were also wreaking holiday havoc on hundreds of thousands of households. In the northeastern state of Maine alone, some 117,000 customers were without power on Christmas morning, according to monitor PowerOutage.us. Some airports and roadways in the Midwest saw delays and weather-related incidents, with the Minnesota State Patrol reporting one...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:00+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1917
   },
   "9f785ecd54383df0bb4d2a307afe30de795c59d7a11dce5aee589303436f1e3b": {
     "access_status": "available",
@@ -86174,7 +86422,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Pricing Workers AI is included in both the Free and Paid Workers plans and is priced at $0.011 per 1,000 Neurons . Our free allocation allows anyone to use a total of 10,000 Neurons per day at no charge . To use more than 10,000 Neurons per day, you need to sign up for the Workers Paid plan . On Workers Paid, you will be charged at $0.011 / 1,000 Neurons for any usage above the free allocation of 10,000 Neurons per day. You can monitor your Neuron usage in the Cloudflare Workers AI dashboard \u00e2\u0086\u0097\u00ef\u00b8\u008e . All limits reset daily at 00:00 UTC. If you exceed any one of the above limits, further operations will fail with an error. Free allocation Pricing Workers Free 10,000 Neurons per day N/A - Upgrade to Workers Paid Workers Paid 10,000 Neurons per day $0.011 / 1,000 Neurons Pay with AI Gateway credits You can use prepaid AI Gateway credits to pay for Workers AI inference. Set the gateway's Workers AI billing setting to Unified billing , then specify that gateway in the AI binding or REST API request. Requests to frontier models that use prepaid credits receive higher rate limits .",
     "cache_version": 10,
-    "checked_at": "2026-12-10T18:04:30+00:00",
+    "checked_at": "2026-12-27T05:35:03+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -86191,7 +86439,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 4607
+    "word_count": 4743
   },
   "a1221e491fd2cbcab727bbb9dd1f08d8a8af54ab90b9bd5987f5c81851272591": {
     "access_status": "available",
@@ -98693,6 +98941,34 @@
     "weak_generic_terms_found": [],
     "word_count": 2
   },
+  "b720fa932ecec583a451aade6f0c1345bdb66ae3c39b12efe06fa155cce62042": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:34:58+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "fraud"
+    ],
+    "word_count": 0
+  },
   "b72600671c0e024b502324cb20d6a261e341dd9a7e54185a319e8ceb9b11ae5d": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -110391,6 +110667,30 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "cc86db3db1efcd70c30cd3640763ca15cd168bc719bebae70fe3d75d15cbe10c": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content Blocked",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2
+  },
   "cc9e2a4114a75fbe8a7b4f41264993f571b574cbf82b51c3ecf586007d56b6a4": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -112634,6 +112934,53 @@
     ],
     "word_count": 1026
   },
+  "d0fb99154ba101fc2ebba3daba82a4d30c3849ff14359fb31913c4018a3091f3": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Alleged Chinese scam boss \u2018OK Brother\u2019 extradited from Japan to US as two remain in Thai custody Your 2026 recap is here: Explore ST Rewind now Su Yuanfeng arrived in the United States late on Dec 21 following his extradition from Japan. PHOTO: FBIDIRECTORKASH/X Published Dec 25, 2026, 11:05 AM Updated Dec 25, 2026, 11:30 AM Set as preferred source Listen Summarise The US extradited alleged scam boss Su Yuanmiao, also known as \u201cOK Brother\u201d, from Japan. He is accused of leading Myanmar scam compounds and faces wire fraud and money laundering charges. US prosecutors say his network used fake crypto investment sites, while many workers were trapped and forced to scam victims under threats of violence and torture. Two alleged managers, Huang Xingshan and Jiang Wen Jie, remain in Thai custody. The FBI and Thai police helped gather evidence, as online fraud losses keep rising sharply. AI generated BANGKOK \u2013 The US authorities have secured the extradition of an alleged Chinese criminal mastermind accused of running large-scale online scam operations in Myanmar, while two suspected senior associates remain in custody in Thailand. The US Department of Justice (DOJ) announced on Dec 22 that its Scam Center Strike Force had secured the extradition of Su Yuanmiao, 37, from China\u2019s Fujian province, also known as Su Yuanfeng or \u201cOK Brother\u201d. Su, who was arrested in Tokyo in October at the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:34:59+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "investment scam",
+      "scam compound",
+      "myanmar scam",
+      "online fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "investment scam",
+      "scam compound",
+      "myanmar scam",
+      "online fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "investment scam",
+      "scam compound",
+      "myanmar scam",
+      "online fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud"
+    ],
+    "word_count": 2724
+  },
   "d10505fdd2729e4090c576707700eb17a763e467a222c35e5bbd497cb05b0f41": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -113433,9 +113780,9 @@
   "d221a88292c30b80098b1d08097cff41e0f4c421db907e6a2c925dbbad1cdb91": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "S\u2019pore, China teams test AI to detect signs of underdiagnosed heart condition in routine scans Sign up now: Get ST's newsletters delivered to your inbox Heart experts from Singapore and China join forces to test whether AI can detect cardiac amyloidosis, once deemed untreatable, from routine heart scans. PHOTO: ISTOCK PHOTO Judith Tan Published Dec 20, 2026, 08:00 AM Updated Dec 20, 2026, 08:00 AM Set as preferred source Summarise Singapore and China heart teams have launched SONATA-A to test AI on routine ultrasound scans for cardiac amyloid, a \u201csilent\u201d and often missed cause of heart failure. The study will enrol about 5,000 people across nine centres and is the first large Asian trial to check AI-assisted echocardiography for this condition. Researchers hope the tool will find cases earlier, guide future guidelines, and help more patients reach new treatments in time. AI generated SINGAPORE \u2013 Leading heart specialists in Singapore and China have launched a major multi-centre study to test whether artificial intelligence can spot a serious yet underdiagnosed heart condition from standard ultrasound scans. Known as cardiac amyloidosis (CA), or stiff heart syndrome, the condition occurs when abnormal, misshapen proteins build up inside the heart muscle, causing the heart walls to become thick and stiff over time. Unable to relax properly to fill with enough blood, the...",
+    "article_excerpt": "S\u2019pore, China teams test AI to detect signs of underdiagnosed heart condition in routine scans Your 2026 recap is here: Explore ST Rewind now Heart experts from Singapore and China join forces to test whether AI can detect cardiac amyloidosis, once deemed untreatable, from routine heart scans. PHOTO: ISTOCK PHOTO Judith Tan Published Dec 20, 2026, 08:00 AM Updated Dec 20, 2026, 06:08 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore and China heart teams have launched SONATA-A to test AI on routine ultrasound scans for cardiac amyloid, a \u201csilent\u201d and often missed cause of heart failure. The study will enrol about 5,000 people across nine centres and is the first large Asian trial to check AI-assisted echocardiography for this condition. Researchers hope the tool will find cases earlier, guide future guidelines, and help more patients reach new treatments in time. AI generated SINGAPORE \u2013 Leading heart specialists in Singapore and China have launched a major multi-centre study to test whether artificial intelligence can spot a serious yet underdiagnosed heart condition from standard ultrasound scans. Known as cardiac amyloidosis (CA), or stiff heart syndrome, the condition occurs when abnormal, misshapen proteins build up inside the heart muscle, causing the heart walls to become thick and stiff over time. Unable to relax properly to fill with enough blood, the stiffened...",
     "cache_version": 10,
-    "checked_at": "2026-12-20T04:52:24+00:00",
+    "checked_at": "2026-12-27T05:35:02+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -113452,7 +113799,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 3214
+    "word_count": 3245
   },
   "d24de5db7364bea88c5fba96c9bfe90d131cef1e56dd54445c6826000b59bfb5": {
     "access_status": "available",
@@ -122864,6 +123211,37 @@
     ],
     "word_count": 17
   },
+  "e4180242ae7a4f6b9e19c18f67375345facc757c8c9a7d822b497bf30e5a6313": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:08+00:00",
+    "direct_relevance_terms_found": [
+      "fake job"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "fake job"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "fake job"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "fake job"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "e419324f978aa60c8dbbf971bcc48c3f6bb6d085d8f1ec016fe22a265a3ada04": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -123369,6 +123747,32 @@
     "weak_generic_terms_found": [],
     "word_count": 174
   },
+  "e52b7a0cae91dd60204da055d47e70efff68ef38450fb8c9529ef7bbcabecba3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Three children, one woman killed in Florida mass stabbing Your 2026 recap is here: Explore ST Rewind now Two other children were also stabbed in the incident in St Petersburg, Florida, but they survived and were taken to a local hospital. PHOTO: ISTOCKPHOTO Published Dec 27, 2026, 03:17 AM Updated Dec 27, 2026, 10:15 AM Set as preferred source Listen ST PETERSBURG, Florida \u2013 Three young children and a woman were found stabbed to death in an apartment on the morning of Dec 26 in St Petersburg, Florida, after a man called 911 emergency to report that he had killed his family, police said. Two other children, one of whom opened the door to arriving officers, were also stabbed but survived and were taken to a local hospital. The suspect, who had stabbed himself in an attempt to take his own life and was unable to speak when the authorities arrived, was also hospitalised, according to St Petersburg assistant police chief Michael Kovacsev. T he man, later identified as Jonathan Gilmore Haight, 38, was listed in very critical condition in an intensive care unit of an area hospital, police said. The two surviving children, a 13-year-old boy and another boy aged seven, were listed in critical but stable condition. Haight was charged with four counts of first-degree murder and two counts of attempted first-degree murder, the St Petersburg Police Department said in a statement. He...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:00+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 1464
+  },
   "e53689191e999d7cb235ea85045e63f9f12d7ab8c08bb9a52844a48efb8ed7e3": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -123508,9 +123912,9 @@
   "e5abac71ab0fbae911c669c08839add304dc2badc5662f7a604b69232c7f8816": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Unified Billing Unified Billing allows users to call Workers AI and connect to various AI providers (such as OpenAI, Anthropic, and Google AI Studio) and receive a single Cloudflare bill. To use Unified Billing, you must purchase and load credits into your Cloudflare account in the Cloudflare dashboard, which you can then spend with AI Gateway. A 5% fee is applied to all credits purchased through Unified Billing. For example, a $100 credit purchase will result in a $105 charge. Inference pricing from providers is passed through with no markup \u00e2\u0080\u0094 you pay the same per-token rates as you would directly with the provider. Prerequisites Ensure your Cloudflare account has sufficient credits loaded . Ensure you have authenticated your AI Gateway. To use credits for Workers AI, set your gateway's Workers AI Billing setting to Unified billing . Load credits If the dashboard displays a permission notice, contact your account administrator. Request access to purchase credits and configure auto top-up.",
+    "article_excerpt": "Unified Billing Unified Billing allows users to call Workers AI and connect to various AI providers (such as OpenAI, Anthropic, and Google AI Studio) and receive a single Cloudflare bill. To use Unified Billing, you must purchase and load credits into your Cloudflare account in the Cloudflare dashboard, which you can then spend with AI Gateway. A 5% fee is applied to all credits purchased through Unified Billing. For example, a $100 credit purchase will result in a $105 charge. Inference pricing from providers is passed through with no markup \u00e2\u0080\u0094 you pay the same per-token rates as you would directly with the provider. For high-volume workloads and Enterprise accounts, Cloudflare offers volume discounts on token spend, invoiced billing with no service fee, and higher rate limits. For details, refer to Enterprise and volume pricing . Prerequisites Ensure your Cloudflare account has sufficient credits loaded . Ensure you have authenticated your AI Gateway. To use credits for Workers AI, set your gateway's Workers AI Billing setting to Unified billing .",
     "cache_version": 10,
-    "checked_at": "2026-12-09T11:10:09+00:00",
+    "checked_at": "2026-12-27T05:35:00+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -123527,7 +123931,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 3508
+    "word_count": 3716
   },
   "e5be207aaba9bec27b95353ade872b533f025dbdd199527c11ab847bf961c0d3": {
     "access_status": "available",
@@ -127475,6 +127879,32 @@
     "weak_generic_terms_found": [],
     "word_count": 2697
   },
+  "eda6a09483437e6296321767d8d630d0ee862a69666b958d3700127fb6be8b90": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:03+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue:dl.acm.org"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "eda77bd558989d4db92986a724635d070fb25937d2ea816d91d7b04c6db2374e": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
@@ -127787,6 +128217,37 @@
       "trust"
     ],
     "word_count": 3413
+  },
+  "ee1fe15574eb1e4dd2a4cdebe4a1120ec09b838653d338063f6d706f972889b2": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: \\OneAndAHalfSpacedXI \\TheoremsNumberedThrough \\ECRepeatTheorems \\EquationsNumberedThrough \\RUNAUTHOR Dimas, Konrad, Maass and Trapp \\TITLE Operations Research and Analytics to combat human trafficking: A systematic review of academic literature \\ARTICLEAUTHORS \\AUTHOR Geri L. Dimas \\AFF Data Science Program, Worcester Polytechnic Institute \\AUTHOR Renata A. Konrad \\AFF Business School, Worcester Polytechnic Institute \\AUTHOR Kayse Lee Maass \\AFF Mechanical and Industrial Engineering Department, Northeastern University \\AUTHOR Andrew C. Trapp \\AFF Business School, Worcester Polytechnic Institute \\AFF Data Science Program, Worcester Polytechnic Institute \\ABSTRACT Human trafficking is a widespread and compound social, economic, and human rights issue occurring in every region of the world. While there have been an increasing number of anti-human trafficking works from the Operations Research and Analytics domains in recent years, no systematic review of this literature currently exists. We fill this gap by providing a systematic literature review that identifies and classifies the body of Operations Research and Analytics research related to the anti-human trafficking domain, thereby illustrating the collective impact of the field to date. We classify 142 studies to identify current trends in methodologies, theoretical...",
+    "cache_version": 10,
+    "checked_at": "2026-12-27T05:35:04+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "generic_fraud_ml",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_fraud_ml",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [
+      "organised crime",
+      "organized crime"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybercrime",
+      "fraud"
+    ],
+    "word_count": 16915
   },
   "ee2a90cedcb76c225ec0643d4ff012c2ef8d8f6b3079609141a7c76ea94e84fb": {
     "access_status": "available",
