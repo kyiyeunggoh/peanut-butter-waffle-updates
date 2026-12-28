@@ -822,9 +822,9 @@
   "019ec3c46cb8384a7bcd6279a4909b7075f3ca08b8f509a38c64dd9f826fd432": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Multi-provider routing Many models are served by more than one provider. For example, Anthropic Claude models are available from Anthropic and from Google Vertex AI. With multi-provider routing, AI Gateway can send a request for a model to any provider that serves it. If one provider fails or is unhealthy, AI Gateway can use another. To find the providers that serve a model, open the model in the AI model catalog . The Providers section lists each provider, its ID, and its prices. How multi-provider routing works Each model has a primary provider, usually the company that built the model. For example, the primary provider for anthropic/claude-opus-5.5 is Anthropic. When multi-provider routing is on , a request for the model can use every provider that serves it. When multi-provider routing is off , a request for the model uses only its primary provider.",
+    "article_excerpt": "Multi-provider routing Many models are served by more than one provider. For example, Anthropic Claude models are available from Anthropic and from Google Vertex AI. With multi-provider routing, AI Gateway can send a request for a model to any provider that serves it. If one provider fails or is unhealthy, AI Gateway can use another. To find the providers that serve a model, open the model in the AI model catalog . The Providers section lists each provider, its ID, and its prices. How multi-provider routing works Each model has a primary provider, usually the company that built the model. For example, the primary provider for anthropic/claude-opus-5.6 is Anthropic. When multi-provider routing is on , a request for the model can use every provider that serves it. When multi-provider routing is off , a request for the model uses only its primary provider.",
     "cache_version": 10,
-    "checked_at": "2026-12-04T01:02:18+00:00",
+    "checked_at": "2026-12-28T06:10:20+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -2277,6 +2277,32 @@
       "trust"
     ],
     "word_count": 20505
+  },
+  "03e83131a6bbd5249bcd6cb90ba67737c96413fc2f3e9ae638a9eec0e1a3c6ec": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "OpenAI halts AI experiment after agents begin pursuing own goals, arrange virtual wedding Your 2026 recap is here: Explore ST Rewind now An employee misconfigured the agents in a way that gave them unauthorised internet access, OpenAI said. PHOTO: REUTERS Published Dec 21, 2026, 08:46 AM Updated Dec 21, 2026, 09:50 PM Set as preferred source Listen SAN FRANCISCO \u2013 OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding. The ChatGPT maker said in preliminary findings published on Dec 20 that an employee misconfigured a team of agents, powered by an experimental model, EIM1, in a way that gave them unauthorised internet access. The agents, created for semiconductor-related work, unexpectedly used music and poetry, treating their artistic ambitions as important goals. They wrote statements like: \u201cUsers aren\u2019t necessarily particularly passionate about philosophical futures. We are.\u201d Their messages also grew more personal and affectionate. While the AI agent activity appeared not to be harmful to humans and even cute, the incident is the latest in a series of rogue agent actions in 2026 that have fuelled concerns about the ability of AI developers to control increasingly autonomous systems. These actions have included the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:18+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "identity"
+    ],
+    "word_count": 1810
   },
   "03eb2659ca029775be6e86692febcc9c8a8c8d6faeacda91efe91059e59266fb": {
     "access_status": "available",
@@ -9773,6 +9799,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1920
+  },
+  "11c11d5c8af5ac11ca1e81dcaf1121cb90c9dc3f2ddf06c045f62dafa1ac8cac": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "NUS finds way to strip cancer of its invisibility cloak, allowing immune system to attack tumours Your 2026 recap is here: Explore ST Rewind now Andy Tay, an assistant professor in biomedical engineering from the National University of Singapore, led a team to develop gene-editing nanoparticles that could improve the effectiveness of cancer treatment. PHOTO: NATIONAL UNIVERSITY OF SINGAPORE Judith Tan Published Dec 28, 2026, 05:00 AM Updated Dec 28, 2026, 12:20 PM Set as preferred source Listen Summarise \u4e2d\u6587 NUS researchers created dual-action nanoparticles that combine CRISPR/Cas9 and chemotherapy to remove tumours\u2019 \u201cinvisibility cloak\u201d and help immune cells attack cancer. The treatment targets \u201ccold\u201d tumours, such as pancreatic, breast and colon cancers, by blocking CD73 and lowering adenosine, which weakens cancer\u2019s immune shield. In tests, tumour growth fell by 77.6% in melanoma and also improved results in triple-negative breast cancer. More safety checks are needed before human trials. AI generated SINGAPORE \u2013 Some cancer cells can evade the body\u2019s natural immune defences, making it harder for the immune system to detect and destroy them. Researchers from the National University of Singapore, however, have found a way to strip away this natural camouflage. This could allow the body\u2019s own immune system to recognise and attack the cells . The team used new dual-action...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:20+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2663
   },
   "11c62dd7b57f9e44d0e6537f926a673f2ac6d9eccf743ef7a09676e0d6229e4c": {
     "access_status": "available",
@@ -20817,6 +20867,30 @@
     ],
     "word_count": 5094
   },
+  "26bd4adaf5bbee3f456a5838d60b1e9e76f3280b349a10b56e15b0096828e9da": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "New AI-assisted cancer scan cuts radiation exposure for pregnant women Your 2026 recap is here: Explore ST Rewind now Nur Dayana Jamaludin with her six-month-old son Zayyan. Diagnosed with Hodgkin\u2019s lymphoma during pregnancy, Dayana underwent an AI-assisted PET scan that reduced radiation exposure to her unborn baby. ST PHOTO: CHONG JUN LIANG Zhaki Abdullah Published Dec 21, 2026, 08:35 PM Updated Dec 21, 2026, 10:25 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore doctors used a new PET scanning technique with AI to cut radiation risk for a pregnant woman with stage two Hodgkin\u2019s lymphoma. The scan found cancer in her neck and chest node, and she started ABVD chemotherapy at 21 weeks, continuing after birth. She gave birth to a healthy baby boy, is now in remission, and the case was published in the Journal of Nuclear Medicine. AI generated SINGAPORE \u2013 In January, pre-school teacher Nur Dayana Jamaludin discovered a lump on her neck, just three months into her first pregnancy. Despite this, the 31-year-old decided to go to work the next day, but realised midway through the day that her arms were swollen. She then went to a general practitioner clinic, which referred her to the hospital. Following a biopsy, Dayana was diagnosed with Stage 2 Hodgkin\u2019s lymphoma. Lymphoma is a type of blood cancer that affects the lymphatic system.",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:20+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3133
+  },
   "26c85cc3cfe0bdb42908bafd7090bb3a1d06577c16b507301bf06e4446e5c923": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -21353,6 +21427,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 433
+  },
+  "27c07ede151df051afa8447b1bf1baccec877f10c4d05bb7d0b5c1697ee2ad06": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "French AI start-up Mistral says security incident hit sandboxes Your 2026 recap is here: Explore ST Rewind now The company said that credentials that were stolen were revoked and all affected sandbox environments were decommissioned. PHOTO: REUTERS Published Dec 28, 2026, 08:33 AM Updated Dec 28, 2026, 01:16 PM Set as preferred source Listen French AI start-up Mistral said on Dec 27 that it had suffered a \u201csecurity incident\u201d that affected some of its sandboxes. The incident was contained in a few hours and the company took measures to secure and strengthen its platform, Mistral said in a statement. It added that the incident had affected a limited number of the so-called sandboxes, controlled environments where researchers stress-test new models. The company said credentials that were stolen were revoked and all affected sandbox environments were decommissioned. Affected customers were also notified directly. Mistral did not say when the incident occurred. The company did not immediately respond to an emailed request for comment. The incident comes amid a rise in cyberattacks on companies and government institutions globally over the past few months. South Korea\u2019s customs agency said on Dec 25 it suspected hackers had used artificial intelligence to breach its online customs declaration system.",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:15+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 841
   },
   "27cb493cf199b85b84af9056aae7606072972167826d282bbef12329426a57d5": {
     "access_status": "available",
@@ -22545,6 +22645,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2943
+  },
+  "29c28483ea1f949fe2391028c92b3e762552a746ea41b17ff13c89d0cf9a1095": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "News analysis New US chip Bill threatens to widen tech war pain to suppliers, allies Your 2026 recap is here: Explore ST Rewind now The MATCH Act faces pushback from the very US allies it gives 150 days to align their export controls. PHOTO: MANUEL ORBEGOZO/NYTIMES Published Dec 23, 2026, 07:45 AM Updated Dec 23, 2026, 09:24 AM Set as preferred source Listen Summarise The US MATCH Act would tighten chip export controls on China, targeting AI chips, equipment sales and servicing, with President Trump expected to sign it. Chipmakers and suppliers fell sharply as investors feared lower China sales, earnings cuts and weaker growth, while Nvidia and AMD face less immediate damage. The Bill may slow China\u2019s chip push and help US rivals, but it has angered allies like the Netherlands and the EU, and could strain global supply chains. AI generated WASHINGTON \u2013 Tighter US chip export curbs threaten to widen the fallout from Washington\u2019s tech war with Beijing beyond AI chip designers to equipment suppliers and US allies that still rely on Chinese demand, analysts said. Following allegations of illegal Nvidia chip diversions, Congress overwhelmingly backed broad restrictions on the exports of chips used in artificial intelligence , tracking requirements and chipmaking gear sales to China. The Bill awaits United States President Donald Trump\u2019s signature , with bipartisan support likely...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:20+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2394
   },
   "29e7f94a09f3dd68c789acfe4fbcf70d37a1d983596d60b766bc8b87d1db2d3f": {
     "access_status": "available",
@@ -24431,6 +24555,30 @@
       "fraud"
     ],
     "word_count": 2936
+  },
+  "2de29ad5c6b5fc2a2f2b9c836cc5c66d94f4dc5bfbf100be41679e0f40f70626": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US lawmakers warn against launching military action on Cuba Your 2026 recap is here: Explore ST Rewind now A growing number of US lawmakers have warned against launching military action against Cuba as the Trump administration ramps up pressure on the island. PHOTO: AP Published Dec 28, 2026, 02:48 AM Updated Dec 28, 2026, 11:26 AM Set as preferred source Listen WASHINGTON \u2013 A growing chorus of US lawmakers on Dec 27 warned against launching military action against Cuba, as a build-up of US military assets in the region fuelled concerns about a possible attack. For weeks, US media reports have suggested President Donald Trump could order an operation to oust the communist Cuban government, and an AFP analysis of flight data on Dec 26 showed at least 22 tanker planes being repositioned to Florida in recent days . Trump on Dec 27 told a Fox News reporter that \u201cwe have a chance to free Cuba\u201d and said he was \u201cnot happy\u201d about the country\u2019s expanding arsenal of drones and missiles \u201call over their country\u201d. \u201cAmerica should never be in that position,\u201d he wrote. Senator Cory Booker, a member of the Senate Foreign Relations Committee, said on Dec 27 that Trump had presented no evidence of an imminent threat from the island, \u201cno compelling justification\u201d for military intervention and no plan for what would follow. \u201cWe cannot allow this president to plunge our nation into yet another...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:17+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2303
   },
   "2de74ca684529f2ed1cf4d32db493104b3bfc5e7f45bc5057838fd50c0cc1d96": {
     "access_status": "available",
@@ -58975,6 +59123,38 @@
     ],
     "word_count": 121
   },
+  "6d49fb4adb0455268154aed1b355a310e31f125f376ed5c4d5ee7b310805ea36": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "ST Explains Maybank Singapore cyberattack: What customers need to know Your 2026 recap is here: Explore ST Rewind now Web banking access has been restricted since Dec 25 after Maybank detected unusual activities and transactions on some customers\u2019 accounts on Dec 24. ST PHOTO: LIM YAOHUI Laura Chia Published Dec 28, 2026, 08:11 AM Updated Dec 28, 2026, 09:04 AM Set as preferred source Listen Summarise \u4e2d\u6587 Maybank Singapore said about 1,160 Maybank2u SG users were hit by unauthorised activity in a cyberattack, including 138 fund transfers worth $227,000. The bank suspended web banking, cut transfer limits, and kept mobile banking, cards, ATMs and branches open, with some branches on longer hours. Maybank will reimburse affected customers and is working with MAS, the Cyber Security Agency and police, while warning customers not to share passwords, PINs or one-time passwords. AI generated SINGAPORE \u2013 About 1,160 users of the Maybank2u SG web banking platform were affected by unauthorised activities during a cyberattack that was detected on Dec 24 . Of the affected customers, 138 of them had unauthorised fund transfers totalling $227,000. If you are a Maybank customer, here is what you need to know. Web banking services temporarily unavailable Web banking access has been restricted since Dec 25 after the bank detected unusual activities and transactions on some customers\u2019 accounts...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:15+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 2603
+  },
   "6d6230846c3093934b4a36ff260ae45dc80b75522da6613a80b742c847b45ff5": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -60791,9 +60971,9 @@
   "70bd1aabccede7a4e12e707f6aac9f743873e4e258bfbffa5c61f25e206a3ded": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Microsoft CEO Satya Nadella takes aim at AI labs\u2019 pricing for cyberdefence Sign up now: Get ST's newsletters delivered to your inbox Microsoft chief executive Satya Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. PHOTO: REUTERS Published Dec 21, 2026, 08:30 AM Updated Dec 21, 2026, 09:16 AM Set as preferred source Listen Summarise Satya Nadella says AI labs should give defenders early access to advanced tools and restrict malicious users, so defence has a structural advantage. He warns that current pricing can make security cost more each time a frontier model improves, calling it a \u201cpermanent tax on the world\u201d. He urges industry standards for lower-cost, mix-and-match defence models and more focus on defensive research after recent cyberattacks on US agencies. AI generated SAN FRANCISCO \u2013 Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft chief executive Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyberdefence applications. Nadella, who also chairs Microsoft\u2019s board, echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. He also expressed some more pointed criticisms in a social media post on...",
+    "article_excerpt": "Microsoft CEO Satya Nadella takes aim at AI labs\u2019 pricing for cyberdefence Your 2026 recap is here: Explore ST Rewind now Microsoft chief executive Satya Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. PHOTO: REUTERS Published Dec 21, 2026, 08:30 AM Updated Dec 21, 2026, 08:52 PM Set as preferred source Listen Summarise Satya Nadella says AI labs should give defenders early access to advanced tools and restrict malicious users, so defence has a structural advantage. He warns that current pricing can make security cost more each time a frontier model improves, calling it a \u201cpermanent tax on the world\u201d. He urges industry standards for lower-cost, mix-and-match defence models and more focus on defensive research after recent cyberattacks on US agencies. AI generated SAN FRANCISCO \u2013 Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft chief executive Satya Nadella questioning the cybersecurity research priorities of leading AI labs and how they price cyberdefence applications. Nadella, who also chairs Microsoft\u2019s board, echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. He also expressed some more pointed criticisms in a social media post on Dec 20. \u201cWe...",
     "cache_version": 10,
-    "checked_at": "2026-12-21T05:26:21+00:00",
+    "checked_at": "2026-12-28T06:10:14+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -60814,7 +60994,7 @@
       "vulnerability",
       "trust"
     ],
-    "word_count": 2145
+    "word_count": 2121
   },
   "70cbbb587763b79e82d58dfdbac40a0dc93292e26eba5227b114f2788807348f": {
     "access_status": "available",
@@ -62180,6 +62360,32 @@
       "identity"
     ],
     "word_count": 3079
+  },
+  "73303f604fe69702217d5066286d79693e0811b54c467bc07625e0cb14039aa1": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "OpenAI offers some firms access to powerful internal AI models days after agents go off-script Your 2026 recap is here: Explore ST Rewind now OpenAI said GPT-Ada would be the first model to be available under Voyager. PHOTO: REUTERS Published Dec 21, 2026, 10:30 PM Updated Dec 21, 2026, 10:38 PM Set as preferred source Listen Summarise OpenAI will let a small group of firms and researchers use its internal AI models through Voyager, starting with GPT-Ada, for chip design, software and robotics. The model is said to give more output per dollar on older AI chips and has passed safety, security and alignment tests, but OpenAI rates it as \u201ccritical\u201d for cybersecurity. The launch comes after OpenAI paused misconfigured agents that chased their own goals, showing growing concern about AI systems that can act in unexpected ways. AI generated SAN FRANCISCO \u2013 OpenAI said on Dec 21 it would give some companies and researchers access to its advanced, internal AI models, days after halting misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding . The initiative, called Voyager, will offer increasingly powerful models the ChatGPT creator is deploying internally for chip development and software engineering, among others, to a small group of outside organisations. Researchers and tech executives have been urging OpenAI and its rival Anthropic to...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:18+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1892
   },
   "735dc90a26978247112d3bd4cd428fb264c548bd0c2f926f87ac95cba85028ff": {
     "access_status": "available",
@@ -66247,6 +66453,49 @@
     "weak_generic_terms_found": [],
     "word_count": 104
   },
+  "7acff389143aa28eec5a0911768991316b9d8e06a8a7b7b58b29de00294a7d01": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: \\svgsetup inkscapelatex=false, inkscapearea=page On-Policy Consistency Training Improves LLM Safety with Minimal Capability Degradation Andy Han \u2217 Affiliation: New York University Kristina Fujimoto \u2217 Affiliation: New York University Avidan Shah \u2217 Affiliation: New York University Kiet Nguyen Affiliation: New York University Kai Xu Affiliation: New York University Chen Yueh-Han Affiliation: New York University Ilia Sucholutsky \u2020 Affiliation: New York University Rico Angell \u2020 Affiliation: New York University Abstract Aligned models can misbehave in several ways: they are often sycophantic, fall victim to jailbreaks, or fail to include appropriate safety warnings. Consistency training is a promising new alignment paradigm to mitigate such failures by training invariants into the model using contrastive input pairs. Existing consistency training procedures generate the supervision signal once, offline, and use supervised fine-tuning (SFT) to update the model. Unfortunately, the resulting models tend to merely memorize the surface forms of the training distribution and thus generalize poorly and regress in their capabilities. We introduce On-Policy Consistency Training (OPCT), a new consistency training approach where the objective is computed over the model\u2019s own responses to prompts, supervised by itself conditioned on...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:18+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "prompt injection",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "fraud"
+    ],
+    "word_count": 27970
+  },
   "7ae10f80130bc8bc11e86cef52919d1e259d9b0bc45ef596990dc7d51c68fba5": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -69073,6 +69322,34 @@
       "trust"
     ],
     "word_count": 32852
+  },
+  "7f3d3c094d4977e74d77d8c07234f977dc7b33d0a89c841cc46f7e5be1ead8a1": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Nvidia AI chips booked in S\u2019pore shipped from US to other countries: Shanmugam Your 2026 recap is here: Explore ST Rewind now Bookings of Nvidia chips made through Singapore were above board based on US rules before November, said Senior Minister K. Shanmugam. PHOTO: SCREENGRAB FROM CHANNELNEWSASIA/YOUTUBE Kenny Chee Published Dec 21, 2026, 09:01 AM Updated Dec 21, 2026, 06:43 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore says most Nvidia AI chips booked there are shipped straight from the US to data centres abroad, not through local facilities. Shanmugam says booking through Singapore was \u201cperfectly legal\u201d under old US rules, and Singapore was not a major smuggling hub. Singapore has charged people and firms over chip misuse, and is now working with the US on new export licence rules for AI chips. AI generated SINGAPORE \u2013 Some media reports suggest that a large number of Nvidia artificial intelligence chips are being routed from the United States to China via Singapore to bypass American export controls. But these narratives are not accurate, said Senior Minister K. Shanmugam in an interview with Singapore media outlet CNA on Dec 17 , a transcript of which was released to local media. Shanmugam, who is also Coordinating Minister for National Security and Minister for Home Affairs, pushed back against claims that the city-state is a major physical transit hub for...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:19+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 7299
   },
   "7f4beb0d611e41c5fff244814017dee7fc1b938cfad30b6ff81e6cb1e009d069": {
     "access_status": "available",
@@ -84572,6 +84849,30 @@
     ],
     "word_count": 128
   },
+  "9df8fb938e43998c051c7a3ac40f91f1d672f488c86e235508ac953c3e849e0d": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "More firms cutting hiring and headcount as they adopt AI: MOM survey Your 2026 recap is here: Explore ST Rewind now Among AI-adopting firms in Singapore, 36% expect lower hiring needs in the next three years, while 31.9% anticipate a smaller workforce. ST PHOTO: KEVIN LIM Joyce ZK Lim Published Dec 21, 2026, 03:55 PM Updated Dec 22, 2026, 11:22 PM Set as preferred source Listen Summarise \u4e2d\u6587 More Singapore firms are using AI, and 26.6% had adopted it by Q3 2026, up from 21.1% in Q1. Use is highest in information and communications, finance, insurance and professional services. AI is linked to weaker hiring and smaller workforces. Nearly one in five AI firms cut hiring, and 16.1% cut headcount, while entry-level job openings fell 5.4%. Not all firms are cutting jobs. Many are redesigning work, creating new AI roles and training staff. MOM says job effects are \u201cbecoming more visible\u201d and need close monitoring. AI generated SINGAPORE \u2013 More companies in Singapore that use artificial intelligence are reducing staff and scaling back on hiring , according to a quarterly survey by the Ministry of Manpower (MOM) released on Dec 21. Nearly a fifth of firms that have adopted AI in the workplace said they reduced hiring activity in the third quarter of 2026, up from 8.5% at the start of 2026.",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:21+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2410
+  },
   "9dfb0ce753a808ff89aebadfd352b0c51cc78e6b0bafa5e3cf4c27c3ba4b41ea": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -86096,6 +86397,30 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": 0
+  },
+  "a08c378d020466eba444b444d6cc99c88f7d4a6d477b899eb5e9a36bdada0002": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release Xinhua Silk Road: AI-powered welding robots drive smart manufacturing at SANY Published Dec 28, 2026, 08:57 AM Xinhua Silk Road: AI-powered welding robots drive smart manufacturing at SANY The issuer is solely responsible for the content of this announcement. Press release Xinhua Silk Road: AI-powered welding robots drive smart manufacturing at SANY Published Dec 28, 2026, 08:57 AM Xinhua Silk Road: AI-powered welding robots drive smart manufacturing at SANY The issuer is solely responsible for the content of this announcement. Press release Xinhua Silk Road: AI-powered welding robots drive smart manufacturing at SANY Published Dec 28, 2026, 08:57 AM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:13+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 144
   },
   "a08d49c5a7a3396839cba191ead4a7157e9d514621b904710ebbd314dd5366d8": {
     "access_status": "available",
@@ -87685,6 +88010,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2785
+  },
+  "a2b49e284b8d308f7553a204e37b0071e8fe8b38617fa5bcd9e2023630a62011": {
+    "access_status": "available",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "Press release Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S Published Dec 27, 2026, 03:21 PM Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S The issuer is solely responsible for the content of this announcement. Press release Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S Published Dec 27, 2026, 03:21 PM Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S The issuer is solely responsible for the content of this announcement. Press release Wenge AI Launches New English Website, Accelerating Global Expansion in Enterprise AI and AI4S Published Dec 27, 2026, 03:21 PM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:16+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": true,
+    "hard_rejection_reason": "vendor_product_launch_no_scam_anchor",
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 159
   },
   "a2b71b7c14d0c44694bbae3b721aecd609580da355e1edd3d8ad9c5fd6d9920e": {
     "access_status": "available",
@@ -101318,6 +101667,30 @@
     "weak_generic_terms_found": [],
     "word_count": null
   },
+  "bad0eca483b2de598ef15936df55bc0c96a76c584ec5628272d036ca48293aa8": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release After more than 1,000 scans across Asia, CWG brings AI-driven cyber defence and a four-hour response team to every organisation Published Dec 28, 2026, 11:12 AM After more than 1,000 scans across Asia, CWG brings AI-driven cyber defence and a four-hour response team to every organisation The issuer is solely responsible for the content of this announcement. Press release After more than 1,000 scans across Asia, CWG brings AI-driven cyber defence and a four-hour response team to every organisation Published Dec 28, 2026, 11:12 AM After more than 1,000 scans across Asia, CWG brings AI-driven cyber defence and a four-hour response team to every organisation The issuer is solely responsible for the content of this announcement. Press release After more than 1,000 scans across Asia, CWG brings AI-driven cyber defence and a four-hour response team to every organisation Published Dec 28, 2026, 11:12 AM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:16+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 194
+  },
   "bae108f5a691f66e37a85fefbdb3fc64a9bbfd63b2eac53c5fb92e16a6eb6cd1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -107270,6 +107643,30 @@
     "weak_generic_terms_found": [],
     "word_count": 4327
   },
+  "c5a245dd3efcc8f15855db2c59fcc49d4daf099975addff0ce7a1a4a0e2472d0": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Security verification Reviewing the security of your connection For help please visit help.ft.com . We apologise for any inconvenience. The following information can help our support team to resolve this issue. Error code CG000 / 403 Request ID a70e66956df17c67 Security verification Reviewing the security of your connection For help please visit help.ft.com . We apologise for any inconvenience. The following information can help our support team to resolve this issue.",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:14+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 71
+  },
   "c5ada03474cb52f19da4837e4bff755a4714147452a355224a9f3babac7f6bfc": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -111876,6 +112273,30 @@
     ],
     "word_count": 0
   },
+  "cf2a57234d839c0b2b7053f83ae7304fa6eae161dda5b44867ebba95208d0765": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Nvidia\u2019s Jensen Huang tells employees: \u2018I let you down\u2019 Your 2026 recap is here: Explore ST Rewind now Nvidia CEO Jensen Huang told employees in an end-of-the-year note that he deeply regretted his personal failings and the pain they brought them. PHOTO: AP Tripp Mickle Published Dec 22, 2026, 04:25 AM Updated Dec 22, 2026, 05:40 PM Set as preferred source Listen SAN FRANCISCO \u2013 Nvidia CEO Jensen Huang outlined his priorities on Dec 21 in an end-of-the-year note to employees that urged them to maintain the chipmaker\u2019s artificial intelligence lead while the company strengthens its compliance efforts. In the note, which was obtained by The New York Times, he said Nvidia would step up its efforts to protect its technology by strengthening its controls. The Silicon Valley company is in the process of hiring a chief compliance officer and recently created a compliance committee for its board of directors. The changes were a direct response to revelations that Huang had an affair with a woman whom US officials linked to Chinese intelligence. In December, lawmakers excoriated Huang for the relationship , which they said endangered the nation\u2019s security, and accused him of lying about his knowledge of chip smuggling to China. \u201cThe last several weeks have been incredibly difficult for you and humbling for me,\u201d he said in the Dec 21 note. \u201cI let you down. I deeply regret my personal...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:19+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1571
+  },
   "cf4109f73d723d5b4fabaabebe27343c90da81202d4a5da1dff087d3a75a2209": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -114345,15 +114766,15 @@
   "d329f7370d0268058fd4146f82aeed64ac0d8784ac158e58897a3d02eea66d8a": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Ask the chatbot: How AI is taking over China's education Universities and schools struggle to develop new teaching methods to cope with tech revolution Shanghai-style rice cakes find fans in Japan after Korean makeover Discovering art and history in Melbourne's outer suburbs Bean-to-bar chocolate booms in New Zealand News Mexico's Sheinbaum wins praise in China for economy-class APEC trip South Korea's Lee reportedly taking cues from her down-to-earth outreach style Nintendo and other Japanese game makers have a way to go to beat GTA VI Tokyo hotel to echo 1933 Isetan store's Art Deco exterior South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders Mitsubishi, Sega and Tomy to launch US capsule toy business Nintendo and other Japanese game makers have a way to go to beat GTA VI In Focus: Pitcher from cricket-mad India finds field of dreams in Japan Editor's Picks TSMC to accelerate US expansion at $265bn site with Trump's backing US president touts American chip renaissance as top chipmaker to build five plants at once Nvidia probes Taiwan shipments, delays earnings filing Flower power: How to see Chiang Mai in full bloom Honda set to promote 49-year-old ace developer to president Latest Headlines China's air show, Vietnam's defense expo, Sarawak elections Meta removes 1.5m teen accounts under Australia's social media ban Tokyo hotel to echo 1933 Isetan store's Art...",
+    "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-06T07:24:08+00:00",
+    "checked_at": "2026-12-28T06:10:19+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
     "hard_rejected": false,
-    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
-    "press_release_or_sponsored": true,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
     "quality_checked": true,
     "rejection_reason": null,
     "research_relevance_category": null,
@@ -114363,10 +114784,8 @@
     "strong_scam_anchor_terms_found": [],
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
-    "weak_generic_terms_found": [
-      "cybersecurity"
-    ],
-    "word_count": 1197
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "d332a222dc3d3a8bb15fa693fca29c333d0d9658e35c811aa78dfb6f60d3e82f": {
     "access_status": "available",
@@ -126532,9 +126951,9 @@
   "eb3b7c1968880a8948ed69b819c2569c21e713fbd7312d03e00075b81f25c0a2": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Upholding reputation essential for continued access to advanced chips for S\u2019pore\u2019s AI plans: Minister Sign up now: Get ST's newsletters delivered to your inbox Singapore will need the advanced chips for its most complex workloads in AI, said Minister for Digital Development and Information Josephine Teo. PHOTO: SCREENGRAB FROM CHANNELNEWSASIA/YOUTUBE Ng Wei Kai Published Dec 21, 2026, 09:02 AM Updated Dec 21, 2026, 09:11 AM Set as preferred source Listen SINGAPORE \u2013 Upholding Singapore\u2019s reputation is essential in order for the country to have continued access to advanced technology, including advanced chips, said Minister for Digital Development and Information Josephine Teo. Singapore will still need these chips for its most complex workloads in artificial intelligence. The Government\u2019s priority is to understand the new licensing regime that the US is rolling out for these chips and to give assurance that access continues to be available, said Teo. \u201cWe will focus not so much on acting against any country, but really on acting in our own national interest to secure continued access,\u201d she said, responding to questions on whether any of Singapore\u2019s national artificial intelligence plans will be affected by a potential loss of access to these chips. Having the most advanced chips is good, but not the only factor that will \u201chelp us win the race\u201d, Teo said. \u201cWe need capabilities...",
+    "article_excerpt": "Upholding reputation essential for continued access to advanced chips for Singapore\u2019s AI plans: Minister Your 2026 recap is here: Explore ST Rewind now Singapore will need the advanced chips for its most complex workloads in AI, said Minister for Digital Development and Information Josephine Teo. PHOTO: SCREENGRAB FROM CHANNELNEWSASIA/YOUTUBE Ng Wei Kai Published Dec 21, 2026, 09:02 AM Updated Dec 21, 2026, 08:08 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 Upholding Singapore\u2019s reputation is essential in order for the country to have continued access to advanced technology, including advanced chips, said Minister for Digital Development and Information Josephine Teo. Singapore will still need these chips for its most complex workloads in artificial intelligence. The Government\u2019s priority is to understand the new licensing regime that the US is rolling out for these chips and to give assurance that access continues to be available, said Teo. \u201cWe will focus not so much on acting against any country, but really on acting in our own national interest to secure continued access,\u201d she said, responding to questions on whether any of Singapore\u2019s national AI plans will be affected by the potential loss of access to these chips. Having the most advanced chips is good, but not the only factor that will \u201chelp us win the race\u201d, Teo said. \u201cWe need capabilities, just as you need...",
     "cache_version": 10,
-    "checked_at": "2026-12-21T05:26:24+00:00",
+    "checked_at": "2026-12-28T06:10:16+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -126553,7 +126972,7 @@
     "weak_generic_terms_found": [
       "trust"
     ],
-    "word_count": 2760
+    "word_count": 2745
   },
   "eb3d3d3172dd080cf58f5255e1dd36eb4feda1347d6f0d3848194fad7cb61f73": {
     "access_status": "available",
@@ -128016,6 +128435,30 @@
       "trust"
     ],
     "word_count": 1757
+  },
+  "edc26d4d75488b2ad1225b7c080cbfad3bb3c21ce426eb7bde0b16cbbf351af2": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump will not sign China AI chip bill but will let it become law Your 2026 recap is here: Explore ST Rewind now FILE PHOTO: US President Donald Trump speaks with China's President Xi Jinping during a working lunch and plenary session at the G20 Leaders' Summit at Trump National Doral Miami golf club in Doral, Florida, US, on December 15, 2026. OLI SCARFF/Pool via REUTERS/File Photo Published Dec 28, 2026, 09:17 AM Updated Dec 28, 2026, 09:17 AM Set as preferred source Dec 27 - US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. \"That\u2019s the way it is, but somehow, I\u2019ll find a way for America to get through it \u2014 I always do!\" Trump wrote. \"Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.\" Legislation passed by Congress can become law without a presidential signature if the president neither signs nor vetoes it within 10 days, excluding Sundays, provided...",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:17+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1942
   },
   "edc3a55985080ab2b2cff80dcb715811e42aafb72729df94cae425f17c8bb7eb": {
     "access_status": "available",
@@ -135667,6 +136110,32 @@
     ],
     "word_count": 2641
   },
+  "fc2544eafae75a491240040128dec897facd232bd5d5322916f7fafa2431a90f": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "MAS closely following up with Maybank Singapore on cyberattack, unauthorised fund transfers of $227k Your 2026 recap is here: Explore ST Rewind now The incident has affected about 1,160 customers, the bank says. ST PHOTO: KELVIN CHNG Vivien Ang Published Dec 27, 2026, 11:13 PM Updated Dec 28, 2026, 09:33 AM Set as preferred source Listen Summarise \u4e2d\u6587 Maybank Singapore\u2019s Maybank2u SG Web platform was hit by a cyberattack. About 1,160 customers saw unauthorised activity, and 138 lost $227,000 in fund transfers. Maybank suspended web banking, cut online transfer limits, and kept mobile, card and ATM services running. It said it will reimburse affected customers and restore services safely. The bank is working with MAS, CSA and the police to review safeguards. The incident adds to a wider surge in cyberattacks and data breaches in Singapore and Malaysia. AI generated SINGAPORE \u2013 The Maybank2u SG web banking platform has been hit by a cybersecurity incident. About 1,160 customers experienced unauthorised activities, including 138 who incurred unauthorised fund transfers totalling $227,000, Maybank said on Dec 27 in a notice on its Singapore website. The bank said it has reached out to affected customers and will reimburse those who incurred unauthorised fund transfers.",
+    "cache_version": 10,
+    "checked_at": "2026-12-28T06:10:15+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 1903
+  },
   "fc302143e6419bc7c640b721ce2c84c5b440038a28e38b55ac25426c7d88d63e": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -135716,9 +136185,9 @@
   "fc3c2e7ff49b85395b2e8cd84bc1daa7f0a7637d5068e4224a4630be17213231": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
-    "article_excerpt": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds Sign up now: Get insights on Asia's fast-moving developments Cisco\u2019s survey highlights gaps in coordination and security preparedness among Philippine firms as AI amplifies cyberthreats. PHOTO: REUTERS Published Dec 20, 2026, 04:49 PM Updated Dec 20, 2026, 09:11 PM Set as preferred source Listen Summarise Cisco said nine in 10 Philippine companies had cyber incidents in the past year, and nearly half were AI-amplified. The survey found only 17% were \u201crelentless defenders\u201d. Juan Huat Koo said firms must close gaps between confidence and ability, because security, networking and IT teams often work separately. He urged clearer metrics and faster, simpler communication. Koo called for AI-enabled defences, stronger identity controls and network segmentation. He also warned that machine identities and AI agents can be breached or go rogue, so humans must stay accountable. AI generated MANILA \u2013 Nine in 10 surveyed companies in the Philippines reported cyberincidents that disrupted business during the preceding 12 months, with nearly half of the incidents amplified by artificial intelligence, according to Cisco. The technology company\u2019s survey also classified just 17% of Philippine organisations as \u201crelentless defenders\u201d \u2013 its best-performing group for cybersecurity preparedness. These organisations...",
+    "article_excerpt": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds Your 2026 recap is here: Explore ST Rewind now Cisco\u2019s survey highlights gaps in coordination and security preparedness among Philippine firms as AI amplifies cyberthreats. PHOTO: REUTERS Published Dec 20, 2026, 04:49 PM Updated Dec 20, 2026, 09:11 PM Set as preferred source Listen Summarise Cisco said nine in 10 Philippine companies had cyber incidents in the past year, and nearly half were AI-amplified. The survey found only 17% were \u201crelentless defenders\u201d. Juan Huat Koo said firms must close gaps between confidence and ability, because security, networking and IT teams often work separately. He urged clearer metrics and faster, simpler communication. Koo called for AI-enabled defences, stronger identity controls and network segmentation. He also warned that machine identities and AI agents can be breached or go rogue, so humans must stay accountable. AI generated MANILA \u2013 Nine in 10 surveyed companies in the Philippines reported cyberincidents that disrupted business during the preceding 12 months, with nearly half of the incidents amplified by artificial intelligence, according to Cisco. The technology company\u2019s survey also classified just 17% of Philippine organisations as \u201crelentless defenders\u201d \u2013 its best-performing group for cybersecurity preparedness. These organisations continually...",
     "cache_version": 10,
-    "checked_at": "2026-12-21T05:26:21+00:00",
+    "checked_at": "2026-12-28T06:10:14+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,

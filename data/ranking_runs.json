@@ -3,32 +3,6 @@
     {
       "article_type_distribution": {
         "Enforcement report": 1,
-        "News report": 2
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 15,
-      "failed_constraints": [],
-      "final_mix_constraints_satisfied": true,
-      "query_group_distribution": {
-        "psychology": 14,
-        "singapore_sea": 1
-      },
-      "shortlist_count": 3,
-      "source_domain_distribution": {
-        "7news.com.au": 1,
-        "straitstimes.com": 1,
-        "the420.in": 1
-      },
-      "timestamp": "2026-11-02T05:56:42+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Local Singapore / Southeast Asia relevance": 1,
-        "Scam development": 2
-      }
-    },
-    {
-      "article_type_distribution": {
-        "Enforcement report": 1,
         "News report": 1
       },
       "candidate_cache_age_minutes": null,
@@ -1338,6 +1312,32 @@
       "usefulness_category_distribution": {
         "Research / novel method": 1,
         "Scam development": 1
+      }
+    },
+    {
+      "article_type_distribution": {
+        "Enforcement report": 1,
+        "News report": 1
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 6,
+      "failed_constraints": [
+        "missing_technical_platform_product_or_data_source_if_available"
+      ],
+      "final_mix_constraints_satisfied": false,
+      "query_group_distribution": {
+        "platform_product": 1,
+        "psychology": 2,
+        "singapore_sea": 3
+      },
+      "shortlist_count": 2,
+      "source_domain_distribution": {
+        "straitstimes.com": 2
+      },
+      "timestamp": "2026-12-28T06:10:25+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Scam development": 2
       }
     }
   ]
