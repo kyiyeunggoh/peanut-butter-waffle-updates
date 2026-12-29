@@ -9899,6 +9899,30 @@
     "weak_generic_terms_found": [],
     "word_count": 139
   },
+  "11d982f826181ef31e4f094a98857f4381a71dcf4432aeae881422be1206d0ec": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "News analysis US strikes on Cuba signal a new pre-emptive military doctrine against drones Your 2026 recap is here: Explore ST Rewind now Military personnel inspecting the rubble at a military-industrial complex in Havana after US strikes on Dec 28. PHOTO: AFP Jonathan Eyal Published Dec 28, 2026, 10:05 PM Updated Dec 28, 2026, 11:01 PM Set as preferred source Listen \u4e2d\u6587 LONDON \u2013 The operational details of the US military action against Cuba remain flimsy: We know that four buildings in Cuba were hit, that six explosions were recorded by local reporters, and that most of the attacking US aircraft never entered Cuban airspace. But while the operational details remain foggy, the new military doctrine the US is asserting remains far-reaching. In effect, Washington is messaging that an adversary\u2019s possession of drones within reach of American territory is by itself sufficient grounds for a pre-emptive US strike. No nuclear-era military doctrine went that far, and the precedent President Donald Trump has now established will long outlast whatever rubble he created in Cuba. Cuban capabilities Details about Cuba\u2019s drone capabilities remain murky, partly because its government has played a double game of both concealing what it is doing while at the same time also puffing up in public its supposed military might. It has long been known that the Cuban Revolutionary Armed Forces, as they...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3950
+  },
   "11df3ea74a998d8053a0c5e513ff3c4fff452315c97e4144f95ae1a034718862": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -16144,9 +16168,9 @@
   "1d1231762b8a92a67933186da90057a6ef8d275f0f4863df06fddb43b8059b56": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings Your 2026 recap is here: Explore ST Rewind now The Bill requires the Trump administration to notify Congress of chip sales to China and bans sales of Nvidia\u2019s more advanced Blackwell chips. PHOTO: REUTERS Published Dec 22, 2026, 05:51 AM Updated Dec 22, 2026, 09:11 AM Set as preferred source Listen WASHINGTON \u2013 The US House on Dec 21 approved legislation designed to prevent foreign adversaries from gaining access to American companies\u2019 most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia\u2019s technology making its way into China. The 331-0 passage of the legislation came on the final day that House lawmakers are expected to be in session before a new Congress controlled by Democrats begins on Jan 3. Lawmakers had initially hoped to include the export controls in a sweeping defence policy Bill, but disagreements over Iran funding and other issues kept that Bill from advancing. Lawmakers pivoted to the narrower 98-page export control Bill, seizing on the bipartisan concerns raised in a widening congressional investigation into how Nvidia\u2019s most advanced artificial intelligence chips reached China. The Bill passed unanimously in the Senate during a rare weekend session and now goes to US President Donald...",
+    "article_excerpt": "US House passes Bill to tighten AI export controls in aftermath of Nvidia hearings Your 2026 recap is here: Explore ST Rewind now The Bill requires the Trump administration to notify Congress of chip sales to China and bans sales of Nvidia\u2019s more advanced Blackwell chips. PHOTO: REUTERS Published Dec 22, 2026, 05:51 AM Updated Dec 22, 2026, 06:02 PM Set as preferred source Listen WASHINGTON \u2013 The US House on Dec 21 approved legislation designed to prevent foreign adversaries from gaining access to American companies\u2019 most advanced computer chips, a priority after members of both parties raised concerns that the Trump administration was slow to respond to Nvidia\u2019s technology making its way into China. The 331-0 passage of the legislation came on the final day that House lawmakers were expected to be in session before a new Congress controlled by Democrats begins on Jan 3. Lawmakers had initially hoped to include the export controls in a sweeping defence policy Bill, but disagreements over Iran funding and other issues kept that Bill from advancing. Lawmakers pivoted to the narrower 98-page export control Bill, seizing on the bipartisan concerns raised in a widening congressional investigation into how Nvidia\u2019s most advanced artificial intelligence chips reached China. The Bill passed unanimously in the Senate during a rare weekend session and now goes to President Donald Trump...",
     "cache_version": 10,
-    "checked_at": "2026-12-22T06:39:10+00:00",
+    "checked_at": "2026-12-29T07:00:27+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -30521,6 +30545,30 @@
     "weak_generic_terms_found": [],
     "word_count": 1458
   },
+  "39552774247eccdadcaedd9f9eeaf655755ad42be19d467354d20e34c2c4f250": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "d phonellm-mini-alpha-2 Text Generation \u00e2\u0080\u00a2 daily-co Model ID @cf/daily-co/phonellm-mini-alpha-2 Copy Cloudflare-hosted Function calling Zero data retention PhoneLLM is an open model tuned for voice agents. The model is based on Nemotron Nano 30B base capabilities and excels at typical voice agent tasks with thinking disabled. Model Info Context Window \u00e2\u0086\u0097 262,140 tokens Function calling \u00e2\u0086\u0097 Yes Zero data retention Yes Unit Pricing $0.06 per M input tokens, $0.24 per M output tokens Playground Try out this model with Workers AI LLM Playground. It does not require any setup or authentication and is an instant way to preview and test a model directly in the browser. Launch the LLM Playground Usage export interface Env { AI : Ai ; } export default { async fetch ( request , env ) : Promise < Response > { const messages = [ { role: \"system\" , content: \"You are a friendly assistant\" }, { role: \"user\" , content: \"What is the origin of the phrase Hello, World\" , }, ]; const stream = await env. AI . run ( \"@cf/daily-co/phonellm-mini-alpha-2\" , { messages, stream: true , }); return new Response (stream, { headers: { \"content-type\" : \"text/event-stream\" }, }); }, } satisfies ExportedHandler < Env >; export interface Env { AI : Ai ; } export default { async fetch ( request , env ) : Promise < Response > { const messages = [ { role: \"system\" , content: \"You are a friendly assistant\" }, {...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:25+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1626
+  },
   "397dabe2cefc38f4b3705afc40c1705377b785461e839b0387a2b0c5a6323ea7": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -31798,9 +31846,9 @@
   "3bad77f97637065963bfab97e12b0868c00b06285b26d410c36dda13183986ee": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "\u2018Game development will never be the same\u2019: OpenAI offers some partners advanced AI models Your 2026 recap is here: Explore ST Rewind now The strategy marks a departure from OpenAI\u2019s business model, which until now has largely consisted of offering a portfolio of models available to everyone. PHOTO: AP Published Dec 22, 2026, 08:35 AM Updated Dec 22, 2026, 09:06 AM Set as preferred source Listen NEW YORK - OpenAI announced a new program called Voyager on Dec 21 that gives select partners access to artificial intelligence (AI) models that are more advanced than what it offers publicly to customers. The California-based company told AFP that it wanted to keep the programme \u201cselective\u201d so it could provide enough support and computing power to the participating organisations and companies. The new programme is not limited just to early access to existing models but could also include developing new models \u201cthat may be unique to each partnership,\u201d the blog post said. The strategy marks a departure from OpenAI\u2019s business model, which until now has largely consisted of offering a portfolio of models available to everyone, with the only notable exception being certain models that are restricted for cybersecurity reasons, rather than as part of a commercial policy. Similarly, Anthropic shares its most advanced Mythos models only with a handful of vetted companies and organisations so...",
+    "article_excerpt": "\u2018Game development will never be the same\u2019: OpenAI offers some partners advanced AI models Your 2026 recap is here: Explore ST Rewind now The strategy marks a departure from OpenAI\u2019s business model, which until now has largely consisted of offering a portfolio of models available to everyone. PHOTO: AP Published Dec 22, 2026, 08:35 AM Updated Dec 22, 2026, 05:21 PM Set as preferred source Listen NEW YORK \u2013 OpenAI announced a new programme called Voyager on Dec 21 that gives select partners access to artificial intelligence models that are more advanced than what it offers publicly to customers. The California-based company told AFP that it wanted to keep the programme \u201cselective\u201d so it could provide enough support and computing power to the participating organisations and companies. The new programme is not limited just to early access to existing models but could also include developing new models \u201cthat may be unique to each partnership\u201d, it said in a blog post. The strategy marks a departure from OpenAI\u2019s business model, which until now has largely consisted of offering a portfolio of models available to everyone, with the only notable exception being certain models that are restricted for cybersecurity reasons, rather than as part of a commercial policy. Similarly, Anthropic shares its most advanced Mythos models only with a handful of vetted companies and organisations so...",
     "cache_version": 10,
-    "checked_at": "2026-12-22T06:39:07+00:00",
+    "checked_at": "2026-12-29T07:00:25+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -31819,7 +31867,7 @@
     "weak_generic_terms_found": [
       "cybersecurity"
     ],
-    "word_count": 1183
+    "word_count": 1189
   },
   "3bb35b5bc5a21208f9d65f4305ad0e3b5245c294c05729f93eb0c1256221b2b1": {
     "access_status": "available",
@@ -32083,6 +32131,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 701
+  },
+  "3c2a420002d12704b41c94c616c66b2fb168e8a46f8c5d0ca5e778615b3a530e": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Press release Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King Published Dec 29, 2026, 11:30 AM Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King The issuer is solely responsible for the content of this announcement. Press release Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King Published Dec 29, 2026, 11:30 AM Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King The issuer is solely responsible for the content of this announcement. Press release Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King Published Dec 29, 2026, 11:30 AM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 154
   },
   "3c2bbf7abaf584ca1c536e33866c145f92e74c5c98dae147f74a5ae344e3eb4e": {
     "access_status": "available",
@@ -34338,9 +34410,9 @@
   "402dc0c86a93d8d6794edfd7971f32d5df82f1bb395f71f07e8101007bc4a6ca": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Wall Street never sleeps. Neither will AI trading agents As US stock markets extend trading hours and artificial intelligence supercharges big trading houses, ordinary investors may find themselves playing catch-up. Your 2026 recap is here: Explore ST Rewind now Traders working at the New York Stock Exchange on Dec 18. Access to an AI trading agent does not necessarily place ordinary investors on equal footing with the largest and most sophisticated trading firms, says the writer. PHOTO: REUTERS Daniel Rabetti Published Dec 22, 2026, 02:00 PM Updated Dec 22, 2026, 02:38 PM Set as preferred source Unlock audio Since Dec 7, Wall Street has traded 23 hours a day, five days a week. This is a big jump from the leisurely 16 hours of trading that used to take place earlier. On the face of it, this should be good news for investors from Asia who can trade shares during the working day. But what is more likely is that it will widen the gap between ordinary investors and professional trading firms equipped with sophisticated technology. See more on Stocks and shares AI/artificial intelligence Online trading Wall Street never sleeps. Neither will AI trading agents As US stock markets extend trading hours and artificial intelligence supercharges big trading houses, ordinary investors may find themselves playing catch-up.",
+    "article_excerpt": "Wall Street never sleeps. Neither will AI trading agents As US stock markets extend trading hours and artificial intelligence supercharges big trading houses, ordinary investors may find themselves playing catch-up. Your 2026 recap is here: Explore ST Rewind now Traders working at the New York Stock Exchange on Dec 18. Access to an AI trading agent does not necessarily place ordinary investors on an equal footing with the largest and most sophisticated trading firms, says the writer. PHOTO: REUTERS Daniel Rabetti Published Dec 22, 2026, 02:00 PM Updated Dec 22, 2026, 06:02 PM Set as preferred source Unlock audio \u4e2d\u6587 Since Dec 7, Wall Street has traded 23 hours a day, five days a week. This is a big jump from the leisurely 16 hours of trading that used to take place earlier. On the face of it, this should be good news for investors from Asia who can trade shares during the working day. But what is more likely is that it will widen the gap between ordinary investors and professional trading firms equipped with sophisticated technology. See more on Stocks and shares AI/artificial intelligence Online trading Wall Street never sleeps. Neither will AI trading agents As US stock markets extend trading hours and artificial intelligence supercharges big trading houses, ordinary investors may find themselves playing catch-up.",
     "cache_version": 10,
-    "checked_at": "2026-12-22T06:39:09+00:00",
+    "checked_at": "2026-12-29T07:00:26+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -34357,7 +34429,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 587
+    "word_count": 592
   },
   "406664e3adcfb621fb0dbc2b898fc07a1068fa6dac01bc13f2de14ecbf0558ac": {
     "access_status": "available",
@@ -40703,6 +40775,34 @@
       "trust"
     ],
     "word_count": 2618
+  },
+  "4b222e201fb0d0cfaea9413a6b0850f7474a1825e6f91d7f89fdc775673496f3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: Selection-Aware Certification of Client-Constrained Fraud Rule Portfolios Under Synthetic Distribution Shift Rishabh Pande Yu Zeng \u2020 \u2020 thanks: Both authors are with Socure, United States (e-mail: rishabh.pande@socure.com; jason.zeng@socure.com). Rishabh Pande ORCID: 0009-0004-1901-7109. Corresponding author: Rishabh Pande. Abstract Selecting fraud-rule portfolios to satisfy a precision or recall floor can overfit the data used for selection. We study finite-family certification for bounded OR portfolios, comparing point-estimate selection, a fixed safety margin, and one-sided Clopper\u2013Pearson lower bounds with Bonferroni adjustment. In a factorial follow-up with 6,400 datasets from two author-designed synthetic generators, full-validation certification reduced the held-out floor-violation rate by 29.1 percentage points on average versus full-validation point selection, while reducing deployment by 31.7 points. Compared with a fixed 0.05 margin, certification reduced violations by 22.2 points and deployment by 29.4 points; results varied across conditions. Using the full rather than half validation sample increased deployment by 17.1 points on average, without a uniform reduction in shifted-test violations. In a separate 400-dataset no-shift sweep, certification deployment rose from 61.3% to 90.2% as validation size increased...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:24+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "llm_adverse_use_benchmark",
+    "research_relevance_score": 55,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 10161
   },
   "4b2a11bc5cf14a744711889a7703f2116cb7221e48f585364d8fcbaaa94fb96d": {
     "access_status": "available",
@@ -51763,6 +51863,32 @@
     ],
     "word_count": 9394
   },
+  "5fd0ac64ba51738bda2f3b7521c3cc73e27fbdc9203bf10b3a0f930686f0e339": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics Your 2026 recap is here: Explore ST Rewind now Within the electronics cluster, output from the infocommunications and consumer electronics segment grew the most at 53.2%. ST PHOTO: KUA CHEE SIONG Benjamin Lim Published Dec 28, 2026, 01:00 PM Updated Dec 28, 2026, 07:02 PM Set as preferred source Listen Summarise \u4e2d\u6587 Singapore factory output rose 10.8% in November, beating the 10% forecast, as AI and semiconductor demand lifted electronics and precision engineering. Precision engineering grew 54.7% and electronics 14.4%, while chemicals rose 0.8%; petrochemicals fell 22.8% on weak demand and feedstock supply issues. Other sectors fell, including biomedical manufacturing down 15.4%, marine and offshore engineering down 16.3%, and general manufacturing down 1.8%. AI generated SINGAPORE \u2013 Singapore\u2019s manufacturing output expanded in November on the back of sustained demand for AI- and semiconductor-related products that support the electronics and precision engineering sectors. Factory output grew 10.8% year on year, up from October\u2019s revised pace of 6.2%, according to data released by the Economic Development Board (EDB) on Dec 28. The precision engineering, electronics and chemicals clusters recorded year-on-year output growth, while output in the remaining clusters declined. The...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "vulnerability"
+    ],
+    "word_count": 2866
+  },
   "5ff2c888290ef53a43f41dae33976f90e0a28840e2a955a6167ecf0dfbc9bf85": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -61753,6 +61879,30 @@
     ],
     "word_count": 775
   },
+  "722bf63516a2e3412dac0885b9ec0b1297487a0f4fe465d0fc46c55b3096f1df": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "SIA, Scoot to ban power banks above 100Wh on flights from Jan 1 Your 2026 recap is here: Explore ST Rewind now SIA said travellers may still carry a maximum of two power banks of up to 100Wh on board. PHOTO: ST FILE Jocelyn Teo Published Dec 28, 2026, 11:30 AM Updated Dec 28, 2026, 07:57 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 From Jan 1, travellers on Singapore Airlines (SIA) and Scoot flights will not be allowed to carry power banks with capacities of above 100 watt-hour (Wh). In its latest advisory posted on Facebook on Dec 28 , SIA said the move is in line with updated guidelines by the International Air Transport Association (IATA) . Previously, power banks containing lithium ion batteries with capacities of between 100Wh and 160Wh could be carried on board but required prior approval from the airline, while those above 160Wh were not allowed. This restriction had kicked in on April 15. In response to queries, SIA confirmed on Dec 28 that travellers may still carry a maximum of two power banks of up to 100Wh on board. However, extra power banks should be disposed of before boarding, the national carrier said in its advisory. The power banks should also be carried in cabin baggage and not checked in. They should be kept in easily accessible locations, such as the seat back pockets or under the seat in front, and should not be in overhead compartments. The airline...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 911
+  },
   "7247d3cee9d1987fceb51a75980bba76278a395cedcc9a148bc3f62048ea969c": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -61969,6 +62119,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3147
+  },
+  "72a6e558cda087eb065b3cb419db81d48d63c59b250822af155b3a1aa1d0f894": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "72a7f8f129356de320903f62ec96183dbc0f852bbdeed48bae9bdff169cb5457": {
     "access_status": "available",
@@ -69134,7 +69307,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Enterprise Bot Management To learn more about features and functionality, select a plan. Free Pro Business Bot Management for Enterprise Plan name Bot Management for Enterprise Availability Added to Enterprise plans by your account team Enablement Quick onboarding with help from our Solutions Engineering team Type of bots detected Simple and sophisticated bots, headless browsers, and domain-specific anomalies Actions Customer chooses from several options, including block and various challenges Analytics Dedicated Bot Analytics tool, available in Security Analytics Control Ability to restrict by path, IP address, and more. Access to bot score , JA3/JA4 fingerprint , bot tags fields, and detection IDs . Additional features Precursor , Turnstile Enterprise , Block AI bots , AI Labyrinth , Instruct AI bot traffic with robots.txt , Definitely and Likely automated bots , Verified bots , Static resource protection , Optimize for WordPress , JavaScript Detections Bot settings vs. custom rules Bot Management customers have both bot settings (configured in Security Settings ) and the ability to create custom rules using bot score fields. Start with the bot settings for baseline protection, then add custom rules only when you need additional control. Feature Handled by bot settings When to use custom rules instead Block or challenge definitely automated traffic No Path-specific rules...",
     "cache_version": 10,
-    "checked_at": "2026-12-22T06:39:06+00:00",
+    "checked_at": "2026-12-29T07:00:32+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -75463,6 +75636,47 @@
     "weak_generic_terms_found": [],
     "word_count": 0
   },
+  "8b7de6000f4747827226b0355a69158acab64ba04b9a44ebfc51a5dab677ca2a": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "News analysis Maybank breach raises bigger questions about Singapore banks\u2019 cyberdefences As hackers shift their attention from stealing customer credentials to compromising the technology infrastructure that moves money, AI is making attacks faster and harder to detect. Your 2026 recap is here: Explore ST Rewind now Customers at Maybank\u2019s Nex branch on Dec 28 to check on their accounts following the cyberattack on the bank. PHOTO: ST READER Angela Tan Published Dec 29, 2026, 12:30 PM Updated Dec 29, 2026, 01:49 PM Set as preferred source Listen Summarise \u4e2d\u6587 Maybank Singapore\u2019s cyberattack hit about 1,160 customers and caused unauthorised transfers of $227,000, raising concerns about bank payment systems, not just stolen passwords. Experts said hackers are shifting to trusted banking infrastructure, while AI makes attacks faster, more convincing and harder to spot. Fake scam messages may also follow a breach. MAS and the Cyber Security Agency have raised alerts and formed a task force. Banks must prove they can stop fraud, isolate attacks and protect depositors' money. AI generated SINGAPORE \u2013 The cyberattack on Maybank Singapore that resulted in unauthorised fund transfers has raised a bigger question for the banking industry: What happens when the systems that customers and banks trust to move money become the target of hackers? The incident, which affected about 1,160...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:24+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "phishing",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 3889
+  },
   "8ba5f9857252436ccfe5cd7d919583cf9a3c78e3bd24420a9ed366276fff3f6c": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -79456,6 +79670,32 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 0
+  },
+  "9396ab09f64e720ee439a3df2cafc8b5426b1436842372aa4f22cf344c961870": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "ST Explains Why 98% of Nvidia chips booked here never land in S\u2019pore, and what data centres here do instead Your 2026 recap is here: Explore ST Rewind now As at October 2026, Singapore had more than 70 data centres with a combined capacity exceeding 1.6 gigawatts. ST PHOTO: TRISHA SOON Lee Li Ying Published Dec 28, 2026, 02:00 PM Updated Dec 28, 2026, 05:53 PM Set as preferred source Listen \u4e2d\u6587 SINGAPORE \u2013 Despite its status as a data centre hub in Asia, Singapore is not a major destination for the vast quantities of advanced chips shipped to train large language artificial intelligence models. On Dec 21, Senior Minister K. Shanmugam said 98% of American firm Nvidia\u2019s chips booked in Singapore went directly to customers in the United States and never made it here \u2013 despite claims that they were diverted to China from Singapore to evade US export restrictions. He noted that Singapore is not a location where large data centres are being built, pointing to their heavy power and water demands, carbon emissions, and the high cost of running large-scale facilities specifically for AI training. These activities typically take place in other countries, including regional neighbours. The Straits Times explains what the 70 data centres in Singapore do. Q: Why is Singapore a data centre hub? As a financial, manufacturing and logistics hub, Singapore hosts servers for many...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:26+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "trust"
+    ],
+    "word_count": 2678
   },
   "93afcdb77535edbaa228f949d540f923f17f46582e56cd238ce6124b2f05033a": {
     "access_status": "available",
@@ -86094,6 +86334,42 @@
       "trust"
     ],
     "word_count": 3571
+  },
+  "9ff86ca0e99e80f183e39ef35d9715ddab320749121041dfe2890b9e8c546889": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:24+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "a008386b3b22e0548c94090ee5c57924f94e8daab1c65db54e6b73bfeeee047c": {
     "access_status": "available",
@@ -101513,6 +101789,30 @@
     ],
     "word_count": 3475
   },
+  "ba86f28775fd9131d4a210670b8eb01295f3b4dfef20ecd2e2a9fa056f378b4a": {
+    "access_status": "available",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "Press release Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference Published Dec 28, 2026, 10:00 PM Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference The issuer is solely responsible for the content of this announcement. Press release Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference Published Dec 28, 2026, 10:00 PM Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference The issuer is solely responsible for the content of this announcement. Press release Zettabyte Launches Self-Service AI Cloud for LLM Training and Inference Published Dec 28, 2026, 10:00 PM The issuer is solely responsible for the content of this announcement. E-paper Newsletters Podcasts RSS Feed About Us Terms & Conditions Personal Data Protection Notice Need help? Reach us here. Advertise with us \u4e2d\u6587\u7248 (beta) News titles published by SPH Media",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:25+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": true,
+    "hard_rejection_reason": "vendor_product_launch_no_scam_anchor",
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 139
+  },
   "ba8d377b9fc9f913cb095b0cb3084f5ba97de91cef2df32d764df05527ece294": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -101588,6 +101888,51 @@
       "trust"
     ],
     "word_count": 22599
+  },
+  "baa75c13989ea7eccb2810303cd70d7778887794509bfc01049a7e54aaa973c3": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Hanoi students learn how to break free from online scams and deal with online kidnappings. (Dan Tri Newspaper) - Through real-life scam scenarios, the thematic program at Phan Huy Chu High School helps students identify \"online kidnapping\" tactics, understand how criminals manipulate psychology, and equip them with self-protection skills. B\u00e1o D\u00e2n tr\u00ed \u2022 28/12/2026 Follow Vietnam.vn on G o o g l e Add Vietnam.vn on G o o g l e 0 \"Online kidnapping\" is a recently emerging online scam tactic where perpetrators don't directly control victims but instead use phones, social media, and staged scenarios to manipulate their psychology, forcing victims to voluntarily comply with their demands. This was also one of the highlights of the thematic workshop \"Preventing Online Kidnapping - Identifying and Avoiding Scams in Cyberspace\" for students of Phan Huy Chu High School, held on December 28th, organized by Dan Tri newspaper in collaboration with the Traffic Police Department and the Motor Vehicle Insurance Fund - Vietnam Insurance Association. The victim isolated herself due to psychological manipulation. Analyzing the nature of \"online kidnapping,\" speaker Dao Trung Hieu stated that this form differs from traditional kidnapping in that there is no direct physical restraint. Instead, perpetrators use phone calls, text messages, and communication applications to exert pressure, causing...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:25+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "online fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "online fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "online fraud"
+    ],
+    "technology_modus_terms_found": [
+      "organized crime"
+    ],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 3161
   },
   "babaa888b1f56999653d15a9d93483cf9359dafd89ec8e7d960c4de4a9fe98c0": {
     "access_status": "available",
@@ -103131,6 +103476,38 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1859
+  },
+  "bc86aed6f5c637ae150685e02a18a78267eb7ad55e809db9486a0ea2fcb96101": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Wealthy investors rethink portfolios as AI volatility, bond yields reshape investment strategies Hedge funds and private infrastructure emerge as favoured alternatives amid market uncertainty, while a stronger Singdollar is reshaping investors\u2019 appetite for global investments. Your 2026 recap is here: Explore ST Rewind now Rich investors are eyeing private infrastructure, especially data centres, as demand for computing capacity grows. PHOTO: AFP Angela Tan Published Dec 29, 2026, 12:00 PM Updated Dec 29, 2026, 12:00 PM Set as preferred source Listen Summarise \u4e2d\u6587 Wealthy investors are shifting away from heavy bets on tech stocks and the US dollar. They are using hedge funds, private infrastructure, fixed income and gold to build stronger portfolios. A stronger Singapore dollar is changing how investors manage cash, spending needs and foreign-exchange risk. Singapore and Asia-Pacific remain key wealth hubs, with more interest in Singapore-dollar-hedged products. AI spending still supports the 2027 outlook, but volatility may continue and returns may vary by region. Banks expect bonds, gold and diversification to matter more, while succession planning grows in importance. AI generated SINGAPORE \u2013 Wealthy investors and family offices will enter 2027 with a different investment playbook after a year of market volatility, elevated inflation concerns and uncertainty over the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:26+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "vulnerability"
+    ],
+    "word_count": 4893
   },
   "bc8bb1e0be4ec0a47992ec0b1af3d93e959afc909c4ca33f1883952908088086": {
     "access_status": "available",
@@ -107287,6 +107664,42 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3093
+  },
+  "c52c98f2971811f349a5cc82b16cac6bfdf8570939d58ffbb1490b613676a284": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Yesterday\u2019s Shield, Today\u2019s Spear: A Self-Evolving Safety Guardrail in Production DOI: XXXXXXX.XXXXXXX Conference: Make sure to enter the correct conference title from your rights confirmation email; June 03\u201305, 2018; Woodstock, NY ISBN: 978-1-4503-XXXX-X/2018/06 CCS: Security and privacy Software and application security CCS: Computing methodologies Natural language processing CCS: Computing methodologies Multi-agent systems CCS: Computing methodologies Machine learning Cong Ming Note: Work completed during the internship at Sangfor Technologies. Affiliation: University of Science and Technology of China , Hefei , China email: mc20001017@mail.ustc.edu.cn , Jingyi Chen Affiliation: Shenzhen University , Shenzhen , China email: 2410263006@stumail.sztu.edu.cn , Bin Liu Note: Corresponding authors: Bin Liu and Yingfei Xiang. Affiliation: University of Science and Technology of China , Hefei , China email: flowice@ustc.edu.cn , Qi Chu Affiliation: University of Science and Technology of China , Hefei , China email: qchu@ustc.edu.cn , Tao Gong Affiliation: University of Science and Technology of China , Hefei , China email: tgong@ustc.edu.cn , Nenghai Yu Affiliation: University of Science and Technology of China , Hefei , China email: ynh@ustc.edu.cn , Yingfei Xiang \u2020 Affiliation: Sangfor Technologies , Shenzhen , China email...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:24+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "romance scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "cybercrime"
+    ],
+    "word_count": 23871
   },
   "c52dada4b36b3e2c36b1a6799c228fb0f31a9d497d3d6d1d72ede7a4c2f5f79b": {
     "access_status": "available",
@@ -114896,6 +115309,30 @@
     ],
     "word_count": 17
   },
+  "d371d3f3bc42127cb629f104ad7621cd9daf78923e43a8aa4514b858bc653bfe": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Trump says he won\u2019t sign chips export control Bill but it will become law without him Your 2026 recap is here: Explore ST Rewind now US President Donald Trump had told NBC News in a phone interview that he was going to sign it. PHOTO: REUTERS Published Dec 28, 2026, 06:15 AM Updated Dec 28, 2026, 05:39 PM Set as preferred source Listen Summarise Trump said he will not sign a new chips export control Bill, but it will still become law on Jan 1 after passing Congress unanimously. The Bill aims to stop foreign adversaries, especially China, from getting advanced US chips. It adds location checks, tougher penalties and a ban on Nvidia Blackwell chip sales to China. The move follows anger over Nvidia chips reaching China and criticism of Commerce Secretary Howard Lutnick. China has warned of retaliation, while lawmakers say the law protects US AI leadership. AI generated WEST PALM BEACH, Florida \u2013 New export controls that include tougher requirements for highly advanced computer chips leaving the US will become law on Jan 1, after President Donald Trump said on Dec 27 he is refusing to sign what he called \u201cridiculous\u201d legislation, but also allowing it to move forward. The measure, which is meant to prevent foreign adversaries from gaining access to sophisticated US technology, had passed Congress unanimously, spurred by bipartisan anger from lawmakers over the Nvidia scandal and...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:28+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 3476
+  },
   "d3842b99d707b08cde177e8a5262b333c9cd022b037ccc65550153cd38ec0368": {
     "access_status": "unknown",
     "anti_scam_relevance": "weak",
@@ -117284,7 +117721,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-22T06:39:18+00:00",
+    "checked_at": "2026-12-29T07:00:33+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
@@ -120978,6 +121415,29 @@
     ],
     "word_count": 0
   },
+  "df3b59c970bc80b061e18f6b372df2f96aaeb33cfc83f40a106e279821f1fdb7": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:33+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "df51fbb536341e61a2d67899a618919d7121d7a28e84700ff6be470fa423795f": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -123079,6 +123539,30 @@
     ],
     "word_count": 7601
   },
+  "e2c137e99807b7681106691f19e081cfe89c720458de6a9f9feafdac1b7483f9": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "US goods trade deficit hits record on AI-led imports surge Your 2026 recap is here: Explore ST Rewind now The Census Bureau said the goods trade gap widened in November by 8.7% to US$162.7 billion (S$211.7 billion). PHOTO: REUTERS Published Dec 28, 2026, 11:40 PM Updated Dec 28, 2026, 11:40 PM Set as preferred source Summarise US goods trade deficit hit a record US$162.7 billion in November, as AI-led demand pushed up imports of high-tech equipment and capital goods. Goods imports rose 5.2% to a record US$373.6 billion, while exports fell 3% to US$210.9 billion, widening the trade gap further. The larger deficit may slow fourth-quarter GDP growth again, with the Atlanta Fed seeing growth at 0.8% and net exports cutting 2.38 percentage points. AI generated NEW YORK \u2013 The US trade deficit in goods surged to a record in November as frenetic artificial intelligence investment again drove up imports of the high-tech materials and equipment being used in the buildout, government data published on Dec 28 showed. The Census Bureau said the goods trade gap widened in November by 8.7% to US$162.7 billion (S$211.7 billion), eclipsing the previous record deficit of US$161.5 billion set in March 2025 when importers were rushing to bring goods into the US ahead of President Donald Trump\u2019s imposition of steep tariffs. The wider gap this time, however, was not about front-running tariffs but...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:27+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1411
+  },
   "e2e92f755dedb975a754d7cb2e86514ad54811a9b0e7835f77de7eee63c69442": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -124819,6 +125303,30 @@
     "weak_generic_terms_found": [],
     "word_count": 3325
   },
+  "e6a178e382a0ecdad71dfb952a858c5bd705edba51fa97f930b2d7aa7f8f5e88": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Top US diplomat Marco Rubio a central figure in Cuba strikes Your 2026 recap is here: Explore ST Rewind now Secretary of State Marco Rubio, who is Cuban-American, speaking about strikes against Cuba on Dec 28. PHOTO: PETE MAROVICH/NYTIMES Published Dec 29, 2026, 10:10 AM Updated Dec 29, 2026, 10:10 AM Set as preferred source Summarise Marco Rubio is a central figure in Trump\u2019s Cuba policy. Born in Miami to Cuban parents, he has long backed pressure on Havana and is seen as a key architect of the strikes. The Cuba strikes have drawn strong global and domestic criticism. Democrats call them \u201cmilitary adventurism\u201d and plan moves in Congress, while Rubio says the attack targeted a \u201cthreat\u201d. Analysts say the strikes are a \u201cbig gamble\u201d and may be only the \u201copening salvo\u201d in a longer push for regime change. Rubio\u2019s role could shape both Cuba policy and his own 2028 hopes. AI generated WASHINGTON \u2013 As United States President Donald Trump addressed reporters on Dec 28 after overnight strikes in Cuba, all eyes were also on a key architect of his policy towards the communist-ruled island: his top diplomat Marco Rubio. For Rubio, born in Miami to Cuban parents who had left their homeland, the country is a deeply personal matter and longstanding professional issue, analysts told AFP. \u201cThe perception is that he was very important, if not the main architect intellectually and so on of...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:28+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 2565
+  },
   "e6a454b18116016836087af148a7f52efd0ceb1611ac61a4e36a94439ab83e98": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -126462,6 +126970,32 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": 8
+  },
+  "ea849b329fd8c74e7e3c495aba7fdcc58c1b78b91e2b123bb58e55c5944c79f4": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Six people hospitalised after shooting at Sikh temple in California Your 2026 recap is here: Explore ST Rewind now San Joaquin County Sheriff\u2019s Office said one person had been arrested and that it was investigating the shooting. PHOTO: AP Published Dec 28, 2026, 01:35 PM Updated Dec 28, 2026, 02:17 PM Set as preferred source Listen LOS ANGELES \u2013 Six people have been hospitalised after a shooting at a Sikh temple in California\u2019s San Joaquin County on Dec 27 , the authorities said. The San Joaquin County Sheriff\u2019s Office said one person had been arrested and that it was investigating the shooting, which was reported shortly after 5pm local time (9am Singapore time on Dec 28) at a Sikh temple in French Camp. Six people were taken to a local hospital, the sheriff\u2019s office said in a statement on social media, adding that the extent of their injuries was unknown. \u201cMy heart goes out to the victims of today\u2019s shooting at the Sikh temple in San Joaquin County, to their families, and to the entire Sikh community,\u201d California\u2019s Governor-elect Xavier Becerra said on social media. \u201cNo one should ever fear for their safety in a place of worship.\u201d AFP More on this topic Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Jewish Australians still at risk after Bondi attack, inquiry finds See more on Shooting - gun crime Religion United States Six people...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim"
+    ],
+    "word_count": 717
   },
   "ea859854a7247d74f144f4ae4cc0329369d82a9bec19193c1c7dbc3ace8b6d8e": {
     "access_status": "available",
@@ -128391,6 +128925,32 @@
       "trust"
     ],
     "word_count": 2054
+  },
+  "edb561cfa01674f51fa07fa93658c628b827cdbcd7b7c6caa4be4cd8bb57b50e": {
+    "access_status": "available",
+    "anti_scam_relevance": "adjacent",
+    "article_excerpt": "Read More In Memoriam How Gordon Moore Made \u2018Moore\u2019s Law\u2019 By David C. Brock , Arnold Thackray , and Rachel Jones 04.16.2015 Push! You Can Kiss Your Web Browser Goodbye By Kevin Kelly and Gary Wolf 03.01.1997 Flux Capacitor Jenny Odell Can Stretch Time and So Can You By Camille Bromley 03.14.2023 Heart Eyes Like. Flirt. Ghost: A Journey Into the Social Media Lives of Teens By Mary H.K. Choi 08.25.2016 Neverending Story Why No One Clicked on the Great Hypertext Story By Steven Johnson 04.16.2013 Best Supporting Actors Meet the Superusers Behind IMDb, Everyone\u2019s Favorite Movie Site By Stephen Lurie 02.21.2023 Something Blue I Called Off My Wedding. The Internet Will Never Forget By Lauren Goode 04.06.2021 Music Kurt Schneider: The Chessmaster Who Turned Into the King of YouTube Music By David Pierce 06.02.2016 Machine Learning You Are Cyborg By Hari Kunzru 02.01.1997 Mirror Mirror The Singularity of Allison Williams By Jordan Crucchiola 12.29.2022 Good Tea The World Needs a Smart Gossip Site. I've Got This By Jessica Williams 12.16.2014 New Civil Rights How to Build a Civil Rights Movement for the Digital Age By Gideon Lewis-Kraus 10.25.2016 True Cybercrime The Hunt for the Dark Web\u2019s Biggest Kingpin, Part 6: Endgame By Andy Greenberg 11.29.2022 keyed up Tony Fadell Is Trying to Build the iPod of Crypto By Steven Levy 12.06.2022 Get Down A Rare Journey Into the Cheyenne Mountain...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:31+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybercrime"
+    ],
+    "word_count": 563
   },
   "edb9b4ad192241727f43f4e2f5426c99945aa674e7474fce3a502c22d5ded683": {
     "access_status": "available",
@@ -132243,6 +132803,30 @@
       "fraud"
     ],
     "word_count": 1661
+  },
+  "f5292d13449011f2504b364ff613cfaa4ce3c89f988a580e48371ceb3e692130": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Russia denounces US strike on Cuba as 'unprovoked act of aggression' Your 2026 recap is here: Explore ST Rewind now Published Dec 28, 2026, 05:40 PM Updated Dec 28, 2026, 08:11 PM Set as preferred source Listen MOSCOW, Dec 28 - The Kremlin denounced the US strike on Moscow's traditional ally Cuba on Monday. \"It's an act of unprovoked aggression,\" Kremlin foreign policy aide Yuri Ushakov told reporters. \"We condemn it and we condemn it in the most definitive manner.\" President Donald Trump said US forces had struck military facilities in Havana. Russia has furnished Cuba with oil, wheat and military assistance over the years, while Cuba has been a flashpoint in relations between Moscow and Washington dating to the Cold War. Ushakov told state TV that the strike could affect US-Russia relations \"to some degree\", though Russia was still studying what had happened. Moscow has tried to cultivate closer ties with Trump, whose envoys are mediating troubled peace talks between Russia and Ukraine. The Kremlin has often steered clear of criticising him directly, while expressing its disagreement with some of his biggest foreign policy decisions. \"The Russian Federation categorically condemns this premeditated and entirely unprovoked illegal use of force against a sovereign and independent UN Member State, in violation of the fundamental principles and norms of international law,\" the...",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:32+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 1296
   },
   "f52aed411dbe45a80356b785d8848e84c04b62ed778ca58cc261339163014b28": {
     "access_status": "available",
@@ -136817,6 +137401,41 @@
       "identity"
     ],
     "word_count": 3039
+  },
+  "fd63a8e37767265b0b1809a681e519615111618bd8980eaf653612a091f68af2": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "In 2026, it got right up in everyone\u2019s faces. From endless accounts of ICE violence on American streets to hacks carried out by cutting-edge AI cyber-agents , this is the year that danger and the internet felt uniquely inextricable and inescapable. It is against this entangled backdrop that we dive into the most dangerous figures from the past year and the year to come. AI is, of course, on the list. (Or at least its human embodiments are.) You\u2019ll also find the figures pulling the levers of US politics, media, health, and culture from gilded backrooms somewhere. But there are also more traditional picks for this annual list of discontent , like state-backed hacker groups and nihilistic members of disturbing online subcultures. One throughline here, though, is just how tangled these threads have become. Those of us in the WIRED newsroom often find ourselves asking, \u201cWhy is everything like this ?\u201d One answer is that specific people have made it this way, using our always-connected society to rewrite the rules of our very existence. Here is our list, in no particular order, of figures who helped turn life in 2026 into a never-ending doom loop. Sam Altman and Dario Amodei As the top dogs at the two leading AI companies, OpenAI\u2019s Sam Altman and Anthropic\u2019s Dario Amodei bear the brunt of the responsibility for the feelings of dissolution that seem to permeate daily life in 2026.",
+    "cache_version": 10,
+    "checked_at": "2026-12-29T07:00:28+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "cybersecurity",
+      "malware",
+      "fraud"
+    ],
+    "word_count": 9725
   },
   "fd6b2008c306948b55ccbc10c1e2ebca7ea9a791666331086dc4f6cf81476750": {
     "access_status": "available",

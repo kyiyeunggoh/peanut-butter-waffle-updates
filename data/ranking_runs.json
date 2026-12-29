@@ -2,29 +2,6 @@
   "runs": [
     {
       "article_type_distribution": {
-        "Enforcement report": 1,
-        "News report": 1
-      },
-      "candidate_cache_age_minutes": null,
-      "candidate_count": 8,
-      "failed_constraints": [],
-      "final_mix_constraints_satisfied": true,
-      "query_group_distribution": {
-        "psychology": 8
-      },
-      "shortlist_count": 2,
-      "source_domain_distribution": {
-        "leicestermercury.co.uk": 1,
-        "wowo.com": 1
-      },
-      "timestamp": "2026-11-03T06:41:23+00:00",
-      "used_candidate_cache": false,
-      "usefulness_category_distribution": {
-        "Scam development": 2
-      }
-    },
-    {
-      "article_type_distribution": {
         "News report": 2
       },
       "candidate_cache_age_minutes": null,
@@ -1338,6 +1315,35 @@
       "used_candidate_cache": false,
       "usefulness_category_distribution": {
         "Scam development": 2
+      }
+    },
+    {
+      "article_type_distribution": {
+        "Enforcement report": 2
+      },
+      "candidate_cache_age_minutes": null,
+      "candidate_count": 6,
+      "failed_constraints": [
+        "missing_investigation_deep_analysis_or_operational_intelligence_if_available",
+        "missing_non_academic_longform_investigative_or_operational_if_available",
+        "missing_technical_platform_product_or_data_source_if_available"
+      ],
+      "final_mix_constraints_satisfied": false,
+      "query_group_distribution": {
+        "platform_product": 1,
+        "psychology": 2,
+        "singapore_sea": 3
+      },
+      "shortlist_count": 3,
+      "source_domain_distribution": {
+        "straitstimes.com": 2,
+        "vietnam.vn": 1
+      },
+      "timestamp": "2026-12-29T07:00:37+00:00",
+      "used_candidate_cache": false,
+      "usefulness_category_distribution": {
+        "Detection / analytics / engineering insight": 1,
+        "Local Singapore / Southeast Asia relevance": 1
       }
     }
   ]
