@@ -7032,7 +7032,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Unsplash Abusive, sexually explicit deepfakes have only become easier to make and more widespread in the last nine years. Since we first covered deepfakes when they appeared in 2017 , they\u2019ve never been the stuff of dark web sites or shadowy networks. They're found on social media networks, through basic web searches, and on easily downloadable apps and accessible forums. The most prominent hosts of non-consensual, AI-generated imagery are supported by some of the biggest web infrastructure providers in the world, getting their hosting, email, advertising, and content management systems from these companies. A new study examines how providers like Cloudflare, Google, Proton, Namecheap, and WordPress help non-consensual imagery sites thrive. Despite years of knowledge about these wildly popular sites, big tech companies continue providing infrastructure services that prop up abuse imagery, even though their own terms of service often prohibit illegal and harmful content, the study claims. This post is for paid members only Become a paid member for unlimited ad-free access to articles, bonus podcast content, and more. Subscribe Sign up for free access to this post Free members get access to posts like this one along with an email round-up of our week's stories. Subscribe Already have an account? Since we first covered deepfakes when they appeared in 2017 , they\u2019ve never been the...",
     "cache_version": 10,
-    "checked_at": "2026-12-14T19:03:49+00:00",
+    "checked_at": "2026-12-30T06:08:44+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -7441,6 +7441,30 @@
       "cybersecurity"
     ],
     "word_count": 1151
+  },
+  "0d0db06eef448784d973846ead9048ca22ac1e06cda5a9a4000d286588104401": {
+    "access_status": "available",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": true,
+    "hard_rejection_reason": "vendor_product_launch_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "0d2d02155c304f316d79c8d48df815297aa75ec29853c57d44782697d4ab8636": {
     "access_status": "available",
@@ -15899,7 +15923,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Ex-NSA Hacker Answers Hacking Questions Former NSA hacker Kyle Hanslovan joins WIRED to answer the internet\u2019s burning cyber defense questions. What happened to hacking groups like Anonymous? Can a computer be hacked without being connected to the internet? Why doesn\u2019t the US hack Russia back? Answers to these questions and many more await on Cyber Defense Support. Released on 12/22/2026 Transcript Syria went completely blacked out, and me and my NSA colleagues all looked at each other snickering wondering, Was that one of us? I'm Kyle Hanslovan, former cyber warfare operator for the NSA. Let's answer your questions from the internet. This is Cyber Defense Support. [upbeat music] Okay, @droid254 asks, Are we in a cyber war?",
     "cache_version": 10,
-    "checked_at": "2026-12-23T05:54:18+00:00",
+    "checked_at": "2026-12-30T06:08:42+00:00",
     "direct_relevance_terms_found": [
       "scam",
       "scammer"
@@ -15933,7 +15957,7 @@
       "identity",
       "trust"
     ],
-    "word_count": 17485
+    "word_count": 17497
   },
   "1c84581fc5740c835908c8f33b89f914c60b08d028025df4e6b23fa24b0b26d3": {
     "access_status": "available",
@@ -28758,9 +28782,9 @@
   "3660b1f81fda73c0a5050eeb8bad947d8b1ca9bbed5fe12473054a403f22bcd8": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Limits Spending limits To limit usage charges across your account, configure a Workers spending limit . A limit can reject new invocations once its threshold is reached. It is separate from the request, CPU time, and resource limits on this page. Account plan limits Feature Workers Free Workers Paid Requests 100,000/day No limit CPU time 10 ms 5 min Memory 128 MB 128 MB Subrequests 50/request 10,000/request Simultaneous outgoing connections/request 6 6 Environment variables 64/Worker 128/Worker Environment variable size 5 KB 5 KB Worker size 64 MiB 64 MiB Worker startup time 1 second 1 second Number of Workers 100 500 1 Version retention 30 days 30 days Number of Cron Triggers per account 5 1,000 Number of Static Asset files per Worker version 20,000 100,000 Individual Static Asset file size 25 MiB 25 MiB Request and response limits Limit Value URL size 16 KB Request header size 128 KB (total) Response header size 128 KB (total) Response body size No enforced limit For incoming requests to a Worker on your domain, request body size limits depend on the domain's Cloudflare plan, not your Workers plan. Requests exceeding these limits return a 413 Request entity too large error. Cloudflare Plan Maximum request body size Free 100 MB Pro 100 MB Business 200 MB Enterprise Up to 5 GB (self-serve) Enterprise customers can adjust the maximum request body size up to 5 GB themselves from...",
+    "article_excerpt": "Limits Spending limits To limit usage charges across your account, configure a Workers spending limit . A limit can reject new invocations once its threshold is reached. It is separate from the request, CPU time, and resource limits on this page. Account plan limits Feature Workers Free Workers Paid Requests 100,000/day No limit CPU time 10 ms 5 min Memory 128 MB 128 MB Subrequests 50/request 10,000/request Simultaneous outgoing connections/request 6 6 Environment variables 64/Worker 128/Worker Environment variable size 5 KB 5 KB Worker size 64 MiB 64 MiB Worker startup time 1 second 1 second Number of Workers 100 500 1 Version retention 30 days 30 days Number of Cron Triggers per account 5 1,000 Number of Static Asset files per Worker version 20,000 100,000 Individual Static Asset file size 25 MiB 25 MiB For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers Paid. Request and response limits Limit Value URL size 16 KB Request header size 128 KB (total) Response header size 128 KB (total) Response body size No enforced limit For incoming requests to a Worker on your domain, request body size limits depend on the domain's Cloudflare plan, not your Workers plan. Requests exceeding these limits return a 413 Request entity too large error. Cloudflare Plan Maximum request body size Free 100 MB Pro 100 MB Business 200 MB Enterprise Up to 5 GB...",
     "cache_version": 10,
-    "checked_at": "2026-11-30T08:04:22+00:00",
+    "checked_at": "2026-12-30T06:08:43+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -28777,7 +28801,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 7421
+    "word_count": 7749
   },
   "36661d3cc09841680572d4188d417c5f6f41f5649e01159d163d3c9a274bfb95": {
     "access_status": "available",
@@ -29538,14 +29562,14 @@
   "378666bc0f156954649eb1801c44a5d437fa8e7be8565b3edd59ec738cf2fa56": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "\u2018Our boss is ChatGPT\u2019: Employee exasperation at management by AI Your 2026 recap is here: Explore ST Rewind now Employees in the US and Europe lament having to clean up mistakes by AI. PHOTO: REUTERS Published Dec 23, 2026, 10:29 AM Updated Dec 23, 2026, 10:49 AM Set as preferred source Listen Summarise Managers are using generative AI more for emails, reports and feedback. In France, 55% use it weekly, while Google\u2019s Sundar Pichai uses AI agents to track company progress. Some workers say AI-made messages feel cold, unnatural or even \u201cdisrespectful\u201d. One employee said, \u201cOur boss is ChatGPT,\u201d after getting confusing files and gibberish presentations. Experts say AI can help with organisation, but human tasks need care. Cecile Dejoux said managers should \u201cput people first\u201d with teams and avoid uneven AI use across staff. AI generated PARIS \u2013 From writing simple e-mails to the creation of an AI-powered avatar, managers are increasingly using artificial intelligence to interact with their teams, at the risk of arousing mistrust and exasperation. \u201cI realised that I was repeating the same things a lot and that my messages weren\u2019t getting through,\u201d a former social media manager for a Swiss media outlet, who requested anonymity, told AFP. The manager in her thirties began experimenting with generative AI to give feedback to her team \u2013 and said she was \u201cblown away\u201d by the results.",
+    "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-23T05:54:16+00:00",
+    "checked_at": "2026-12-30T06:08:41+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
     "hard_rejected": false,
-    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "hard_rejection_reason": null,
     "press_release_or_sponsored": false,
     "quality_checked": true,
     "rejection_reason": null,
@@ -29556,10 +29580,8 @@
     "strong_scam_anchor_terms_found": [],
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
-    "weak_generic_terms_found": [
-      "trust"
-    ],
-    "word_count": 2231
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "379abca2ffbf80cf3aaa1beb14e75a0292f462370a7a0d500f374bd01ba29b38": {
     "access_status": "available",
@@ -36909,14 +36931,14 @@
   "449e5b53b01e19653cd04fa5b56092290715ee6365c5df2296f986655fe8980e": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "AI toys win hearts in China despite safety concerns Your 2026 recap is here: Explore ST Rewind now A girl interacts with an AI toy at a store in Beijing. In the first half of 2026, online sales of AI toys surged 184% from the same period a year earlier. PHOTO: AFP Published Dec 23, 2026, 12:51 PM Updated Dec 23, 2026, 12:51 PM Set as preferred source Summarise Chinese AI toys are booming as parents buy them for companionship and learning, despite worries about safety, addiction and privacy. Chinese start-ups lead the market because global brands like Lego, Mattel and Hasbro avoid conversational toys under stricter rules. China\u2019s AI toy sales are rising fast, but firms must add safety filters, data limits and content checks to keep trust. AI generated BEIJING \u2013 Chinese mother Ann Ye has bought her five-year-old son a fuzzy green AI toy, hoping it would offer helpful answers to his endless stream of questions. Safety concerns have made major global toymakers reluctant to infuse products with artificial intelligence \u2013 making way for Chinese upstarts, many of whom market their talking gadgets as wholesome, screen-free education tools. These are being snapped up by adult novelty-seekers but also busy parents like Ye, who lives in Hangzhou, a megacity south-west of Shanghai. \u201cSometimes when I get home, all I want to do is lie down,\u201d with \u201clittle energy left\u201d after work to interact...",
+    "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-23T05:54:16+00:00",
+    "checked_at": "2026-12-30T06:08:41+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
     "hard_rejected": false,
-    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "hard_rejection_reason": null,
     "press_release_or_sponsored": false,
     "quality_checked": true,
     "rejection_reason": null,
@@ -36927,10 +36949,8 @@
     "strong_scam_anchor_terms_found": [],
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
-    "weak_generic_terms_found": [
-      "trust"
-    ],
-    "word_count": 2832
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "44b8abe3f29bdf2609296d46ac30e6aec99793e7f99d933fea1c37f834fd7a79": {
     "access_status": "available",
@@ -44908,6 +44928,30 @@
     ],
     "word_count": 2297
   },
+  "5306b1503ea2d02c914cf4bd613936fcec06dde91da83ce710f4a2d7c73ac2f5": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "5321641e4139ad73261a706267a7b2cf0768ae79d2296f0e1552e8f7fce684f3": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -45664,6 +45708,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2394
+  },
+  "54598247b2e78404efda9c6c1b71370b8abc879f4b29d9b926240aed32ac05ac": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "545f759c6945a8415220911d7f652233cc7dc2a7e6447b7ed22f37739d258f6c": {
     "access_status": "paywalled_or_login",
@@ -47993,7 +48061,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: EconSecBench: Benchmarking the Economic Security of LLM Agents Samuele Marro Affiliation: Multiscalar Intelligence Affiliation: Institute for Decentralized AI Affiliation: University of Oxford Vittorio Rivabella Affiliation: dAI Team, Ethereum Foundation Marcello Politi Affiliation: Multiscalar Intelligence Samir Salman Affiliation: Multiscalar Intelligence Davide Crapis Affiliation: Multiscalar Intelligence Affiliation: dAI Team, Ethereum Foundation Federico Bianchi Affiliation: Together AI Philip Torr Affiliation: University of Oxford Abstract Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine...",
     "cache_version": 10,
-    "checked_at": "2026-12-23T05:54:22+00:00",
+    "checked_at": "2026-12-30T06:08:44+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -54488,6 +54556,32 @@
     ],
     "word_count": 1156
   },
+  "64ba7afffadb5d580434b82069d6e6620fafb7feb9f314ebf7d88a707e514ab7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 0
+  },
   "64c33c3f578e3593baa5d043df5c58e071b00f51ef00cbe6b1d962e90dbbc3a8": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -58174,6 +58268,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 4401
+  },
+  "6b8567a2b22c716d29b67a7a1d63baa47031295be8599aa5ab4876afd4813bbe": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "6b85e4895ce61991123bf0ae7a6809075e4b601a06dc01431e92f9a193d3fe17": {
     "access_status": "available",
@@ -69031,6 +69149,46 @@
     ],
     "word_count": 27913
   },
+  "7e8e9e9695db094600ed39e5d78c4c0e7363dacc1c6d96c69338b2f3b18be0e3": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "AI happened and just \u2026 kept \u2026 happening. Software vulnerabilities exploded everywhere . A deluge of patches followed . Outage after outage after outage made people genuinely wonder whether the world was descending into cyberwar. For a minute, it seemed like all of the encryption was broken ? It was a time. As we all regroup and take stock of a year that seemed to never end, here\u2019s WIRED's look back at 2026\u2019s most significant breaches, hacking sprees, and digital attacks. Stay alert, stay calm, and stay safe out there. AI Agents Autonomously Hack Hugging Face There was one 2026 breach that has the ignominious distinction of introducing a new genre of hack: attacks that (unbeknownst to humans) are carried out by AI agents as an unexpected (again, to humans) side effect of a task the agents have been given. In the case of the Hugging Face incident, OpenAI announced in July that two of its models had breached the open-source-focused AI platform as part of benchmark cybersecurity capability testing meant to evaluate OpenAI models.",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:42+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "identity fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "identity fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "identity fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "phishing",
+      "cybersecurity",
+      "malware",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 5159
+  },
   "7e96b61d4233483593749c5cadcf109d2be56384008da8c4e19b6c17d4c096d1": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -73061,6 +73219,30 @@
     "weak_generic_terms_found": [],
     "word_count": 1764
   },
+  "85cae01ec00515c74c01cf3b12a97b2170a06f477413173174fc48d8b25aeeac": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "85cbbb705673cdae9540f39d50a03a908a1d3e010ee18d0912231138fb38c86e": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -73093,6 +73275,30 @@
     "title_scam_anchor_terms_found": [
       "scam"
     ],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
+  "85ff9be18ddb63f0fc9c445f835f5e9701968d847fb558413d564fa33cf9ea48": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 0
   },
@@ -77572,6 +77778,30 @@
     ],
     "word_count": 24492
   },
+  "8f93c870db8224ef98c10008c1cd588220fd73111db693846245f0896925eaef": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "8fa33b3376c50b7033d689a28783fb5bedf80fd30569122e5f4f956d952fb0cb": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -77912,7 +78142,7 @@
     "anti_scam_relevance": "adjacent",
     "article_excerpt": "Please enable JS and disable any ad blocker",
     "cache_version": 10,
-    "checked_at": "2026-12-11T16:22:15+00:00",
+    "checked_at": "2026-12-30T06:08:42+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -93405,6 +93635,30 @@
     ],
     "word_count": 2515
   },
+  "ac668dc01ca632a55ead1542b2d6df2adb87afc7cca6dba57b458d618c385c39": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "ac721d530d3346fdfec1e8a9f5b1af0dc1c9626bee8548abacac320d14f9e538": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -94994,6 +95248,32 @@
       "trust"
     ],
     "word_count": 582
+  },
+  "aefb68c8047e32aa244bd8c110fcb7d5768372e580eb130ed726525e75ae92c4": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:40+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 0
   },
   "af0398167d9560da2b41f0837d5b7c47234a0d60e184810dcdb06e01fde28264": {
     "access_status": "available",
@@ -97103,9 +97383,9 @@
   "b260c6be70622bf3c855f029e73add024acf20c254a94782445e0cf01e7807d6": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
-    "article_excerpt": "Logging Last updated Oct 26, 2026 | Copy as Markdown | View as Markdown | Agent setup Logs help you monitor requests and troubleshoot application issues. Each log can include the prompt, response, provider, timestamp, status, token usage, cost, duration, and user agent. When a request matches a Data Loss Prevention (DLP) policy, its log can also include the action and matched policy details. When Guardrails are turned on, Guardrails evaluation calls are also recorded in your logs. Use an authenticated gateway to prevent unauthorized access. Authentication also prevents invalid requests from increasing log volume. Default configuration Logs are enabled by default for each gateway. This setting applies to all requests unless a request overrides it. You can turn off collection for privacy or compliance requirements. To change the default log configuration in the dashboard: In the Cloudflare dashboard, go to the AI Gateway page.",
+    "article_excerpt": "Logging Logs help you monitor requests and troubleshoot application issues. Each log can include the prompt, response, provider, timestamp, status, token usage, cost, duration, and user agent. When a request matches a Data Loss Prevention (DLP) policy, its log can also include the action and matched policy details. When Guardrails are turned on, Guardrails evaluation calls are also recorded in your logs. New gateways require authentication . If you use an existing gateway with authentication turned off, turn it on to prevent unauthorized access and invalid requests from increasing log volume. Default configuration Logs are enabled by default for each gateway. This setting applies to all requests unless a request overrides it. You can turn off collection for privacy or compliance requirements. To change the default log configuration in the dashboard: In the Cloudflare dashboard, go to the AI Gateway page.",
     "cache_version": 10,
-    "checked_at": "2026-11-01T05:56:30+00:00",
+    "checked_at": "2026-12-30T06:08:43+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -97122,7 +97402,7 @@
     "technology_modus_terms_found": [],
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
-    "word_count": 1588
+    "word_count": 1604
   },
   "b26764f30f971c83a3c0d7280379913e89aaf5b7b14ce9cffcb549825a3b488c": {
     "access_status": "available",
@@ -97470,6 +97750,43 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 154
+  },
+  "b308439946faf815e8bfbc29537951a1c1eb0e6725e34f5cdea403c0e9815be0": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: EconSecBench: Benchmarking the Economic Security of LLM Agents Samuele Marro Affiliation: Multiscalar Intelligence Affiliation: Institute for Decentralized AI Affiliation: University of Oxford Vittorio Rivabella Affiliation: dAI Team, Ethereum Foundation Marcello Politi Affiliation: Multiscalar Intelligence Samir Salman Affiliation: Multiscalar Intelligence Davide Crapis Affiliation: Multiscalar Intelligence Affiliation: dAI Team, Ethereum Foundation Federico Bianchi Affiliation: Together AI Philip Torr Affiliation: University of Oxford Abstract Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine...",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "prompt injection",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 21439
   },
   "b31a79145f0373dcb8a3a966b277558f03ad3a7b5cb90c605e78d44b3f6db110": {
     "access_status": "available",
@@ -104021,6 +104338,29 @@
     ],
     "word_count": 9077
   },
+  "bdb0a5570aa936871a410ebb39f75223163cca034840f3392744cc5e1ea15db5": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "bdb0a60dbe4597e568aeb8b152397b3a602e357b9e6096c7fee87fe2b7f882c7": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -109248,6 +109588,47 @@
     "weak_generic_terms_found": [],
     "word_count": 380
   },
+  "c7b3c428faf607daa1633ca382b1f648e41f545386fae4630ced860a861fe72c": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "NEWS The Phone Call That Can Give Scammers Access to Your Bank Account 28.12.2026 16:16 POLITIS TEAM Fraudsters persuade victims to install remote access apps, then carry out unauthorised transactions. Fraudsters are persuading people to install remote access applications on their computers and mobile devices, then using them to reach bank accounts and steal money, Cyprus Police have warned. In some cases, callers gain trust by referring to real matters that concern the person they are targeting. How the scam works According to the police, perpetrators telephone potential victims and use various pretexts, or genuine issues affecting them, to appear credible. They then persuade them to install specific remote access applications and give instructions on how to use them. This allows the perpetrators to control the device remotely , gaining access to personal data and banking applications. The result is unauthorised transactions and the theft of money . Police advice to the public The police urge people to be particularly careful and to follow these steps: Do not install remote access applications on telephone instructions from unknown or unverified people. Do not allow third parties to take remote control of your computer or mobile phone. Do not disclose passwords, one-time passwords (OTPs), bank account details or payment card details to anyone.",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:41+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 1306
+  },
   "c7c6526a789a5a4c50c5eb031e1b772303fcb4f00a14cb95947d6ba2d71f26ac": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -111524,6 +111905,41 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3315
+  },
+  "ccb1e6d35c744daf027019857043f322167ae06960f9ec33afd9a994f60fb054": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: Obfuscation as the Next Stage of Prompt Injections Andrei Baroian Affiliation: ETH Zurich Jie Zhang Affiliation: ETH Zurich Avital Shafran Affiliation: ETH Zurich Florian Tram\u00e8r Affiliation: ETH Zurich Abstract Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will follow the same path. We build Dolos , an adversarial image that contains an obfuscated prompt injection targeted at an open model. The image appears benign until an attacker-chosen trigger phrase appears. The agent is then tricked into performing a malicious action, such as exfiltrating data. Compared to prior attacks, Dolos is similarly effective but significantly harder to reverse-engineer. A defender who holds the image, knows that it is malicious, and queries the targeted model recovers the payload in only 6% of cases, compared to 77\u201381% for prior attacks. When the model targeted by Dolos is itself unknown, the defender does no better than chance at identifying it among seven candidates in most cases.",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, generic_fraud_ml",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_fraud_ml",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [
+      "venue_term:IEEE S&P"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "prompt injection",
+      "vulnerability",
+      "malware",
+      "identity",
+      "trust"
+    ],
+    "word_count": 23364
   },
   "cccfb0d841489f09d0cac72101b15384aeca297b7781d363e09a015ac795a845": {
     "access_status": "available",
@@ -115259,6 +115675,30 @@
     "weak_generic_terms_found": [],
     "word_count": 106
   },
+  "d340947f2b39ffacf468e8847d5c9c668665bc6454141e1f39852c266b4282c1": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:43+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "d348702fd48c3b65a92bfaadd650d7c569c581e0d257dd928c4579b16ef106cf": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -116095,6 +116535,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 0
+  },
+  "d4b37fdd71d6c78d02a3ed6b6030a2f91291a0257b2a174018976e3a882e9e96": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "irrelevant",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": true,
+    "hard_rejection_reason": "entertainment_or_culture_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "d4cc819d477954d0d7e003a0947430eeb7b145e3f7187e4915995e77ffca9a42": {
     "access_status": "available",
@@ -118160,6 +118623,48 @@
       "trust"
     ],
     "word_count": 3242
+  },
+  "d8da329b5e837c5cc6961c768b47c28b24848832ec2cb4fcb6c3cfefa9213123": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November , outages related to software updates\u2014some rushed out to fix AI-discovered flaws\u2014hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide. In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries appear to involve a widely used encryption technique , OpenAI and Anthropic assert these don\u2019t pose any imminent danger.) And just a few days later, we learned of AI attacks on at least 17 states\u2019 unemployment systems and a reported breach at US Cyber Command, the military's own cyber force. Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed about what they signal. AI is progressing fast, and cybersecurity firms have their hands full responding to automated and AI-assisted attacks. Existing AI models like Anthropic\u2019s Mythos are already \u201can amalgamation of every hacker, every security researcher that\u2019s ever existed,\u201d Chris Krebs, the former head of CISA, the US government\u2019s cybersecurity agency, said on the PBS News Hour in November. \u201cIt...",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:40+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "deception",
+      "phishing",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 4488
   },
   "d8dec1075d6f1089b500c2721592a8609a7dd1cc069a1c33c68a53e8e50d5db1": {
     "access_status": "available",
@@ -130347,6 +130852,30 @@
     "weak_generic_terms_found": [],
     "word_count": 431
   },
+  "f07d6f873b71eb1f3348fdeb600e559f2a73da7767ab4d4a6a7d6017775750eb": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "f07dbb5c04a336b3787fb88b69bf038f343e81e647797452f1f49945a31b1d0f": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -131065,6 +131594,46 @@
       "victim"
     ],
     "word_count": 3466
+  },
+  "f1c59a133a2ae653db649282c3aae0c8823f49e68ecc795b6aada897d769be99": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: Improving Labeling Consistency with Detailed Constitutional Definitions and AI-Driven Evaluation Konstantin Berlin Affiliation: Cisco AI Defense Adam Swanda Affiliation: {berlink, aswanda}@cisco.com Abstract Automated labeling pipelines need consistent decisions under a shared specification to evaluate changes, diagnose errors, and explain what a system detects. Short content-moderation specifications often omit the explicit boundary rulings deployment policies require, so labelers fill the gaps from their own priors rather than the intended policy. The result is inconsistent labeling and, by extension, incorrect labeling: consistency across labelers is necessary, though not sufficient, for correctness. We propose an AI-driven workflow in which AI helps write a human-reviewed, per-category constitution with explicit boundary rulings, and an LLM interprets it on each input to produce a reference label. For content moderation, we introduce a dual-axis formulation that scores intent and content independently over the full conversation, allowing downstream consumers to act on either axis or both. When models reading the same constitution disagree on production conversations, AI agents group those disagreements into recurring patterns, trace them to specific sections, and propose concrete constitution edits for the policy owner to...",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:44+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 70,
+    "research_reputation_signals": [
+      "venue_term:USENIX Security"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "prompt injection",
+      "vulnerability",
+      "cybercrime",
+      "fraud",
+      "identity"
+    ],
+    "word_count": 16843
   },
   "f1f386f814aa46d06e7c80a8a8e59ce3107319a6ed74e940b2570d09df47b5ec": {
     "access_status": "available",
@@ -132604,6 +133173,83 @@
     ],
     "word_count": 17805
   },
+  "f4efd4c69503c974f86c78fadcfc44b2e1f4700d76310657776a3bc2a156f047": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: A Survey of AI Agents in Financial Fraud Detection Nan Jiang Note: These authors contributed equally. The order is random. Affiliation: University of Miami , Coral Gables , Florida , USA email: nxj286@miami.edu , Yunbai Zhang Note: Corresponding author. Affiliation: The Vanguard Group , Malvern , Pennsylvania , USA email: yunbai_zhang@vanguard.com , Yuhan Ren Affiliation: University of Pennsylvania , Philadelphia , Pennsylvania , USA email: leonren@alumni.upenn.edu and Heze Ma Affiliation: Columbia University , New York , New York , USA email: hm2938@columbia.edu \u00a9 none Abstract. Financial fraud detection requires institutions to assess risk, investigate suspicious activity, and adapt detection strategies as fraud patterns evolve. This survey examines how reinforcement learning agents and large language model (LLM) agents support these decisions. We propose a taxonomy that organizes 16 tasks across five domains, including transaction fraud, application and identity fraud, payment scams, merchant and seller fraud, and illicit fund flows. We identify two recurring mechanisms through which agents improve fraud detection and investigation. Within individual cases, agents use intermediate evidence to guide subsequent inquiries and interventions.",
+    "cache_version": 10,
+    "checked_at": "2026-12-30T06:08:41+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "fake job",
+      "romance scam",
+      "money mule",
+      "sms scam",
+      "bank fraud",
+      "payment fraud",
+      "financial fraud",
+      "identity fraud",
+      "scam detection",
+      "scam intervention"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer",
+      "fake job",
+      "romance scam",
+      "money mule",
+      "sms scam",
+      "bank fraud",
+      "payment fraud",
+      "financial fraud",
+      "identity fraud",
+      "scam detection",
+      "scam intervention"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [
+      "venue_term:IEEE Symposium on Security and Privacy"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer",
+      "fake job",
+      "romance scam",
+      "money mule",
+      "sms scam",
+      "bank fraud",
+      "payment fraud",
+      "financial fraud",
+      "identity fraud",
+      "scam detection",
+      "scam intervention"
+    ],
+    "technology_modus_terms_found": [
+      "synthetic identity"
+    ],
+    "title_scam_anchor_terms_found": [
+      "financial fraud"
+    ],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "fraud",
+      "identity",
+      "trust"
+    ],
+    "word_count": 20800
+  },
   "f4f827f43cc2d9a2225b35fcc19bfb5cdfe71ba045c4f33adb31a6096429d41c": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -133058,7 +133704,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "Content selection saved. Describe the issue below: SoK: Security Benchmarking for Autonomous AI Agents Antony Samuel 3 , Vignesh Kumar Kembu 2 1 , Antonino Nocera 2 , and Vinod P. 3 Affiliation: 3 Department of Computer Applications, Cochin University of Science and Technology , Kerala, India Email: {samuel, vinod.p}@cusat.ac.in Affiliation: 2 Department of Electrical, Computer and Biomedical Engineering, University of Pavia , Pavia, Italy Email: {vigneshkumar.kembu01@universitadipavia.it, antonino.nocera@unipv.it} Affiliation: 1 Corresponding author Abstract Large Language Model (LLM)-based agents are rapidly transitioning from stateless text generators to tool-integrated, stateful, and multi-agent systems operating over live digital infrastructures. While prior research articles catalog agentic threat models and architectural vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring protocols. In this Systematization of Knowledge (SoK), we systematically review and compare security benchmarks for AI agents published between 2022 and 2026. We structure the research landscape on three primary dimensions: offensive security, defensive security, and agentic AI security. Across these dimensions, we systematically examine evaluation metrics, environmental realism, task complexity and...",
     "cache_version": 10,
-    "checked_at": "2026-12-23T05:54:20+00:00",
+    "checked_at": "2026-12-30T06:08:42+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "generic_fraud_ml",
