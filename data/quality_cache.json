@@ -5054,7 +5054,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-23T05:54:22+00:00",
+    "checked_at": "2027-01-02T05:59:42+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -5515,6 +5515,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2046
+  },
+  "0957c2a8b5dc6f84bae054342fd9a264b262b26c6907821f82506a84b967acfc": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:39+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "09611b57be56dcd22639f965d8a1e8bf34bea7267d828fb6be57d41c093699c6": {
     "access_status": "available",
@@ -7846,6 +7870,29 @@
     ],
     "word_count": 1803
   },
+  "0dec026671ba37d825344ffc2ee1de32980acfabd2bd4536858bcbf0fac16d87": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "0dfd8975d22c7051d3ccfcf223d893daf429255354398eb43904b2c072a9db24": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -8767,6 +8814,62 @@
     "rejection_reason": null,
     "research_relevance_category": "irrelevant_or_adjacent",
     "research_relevance_score": -60,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
+  "10349fc0f43dc3dddc858d4d403124a4b8812f39d13ff06ed479f6bb79f922de": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:41+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
+  "103eacf5163ec91c0030a6da8d21ddf60552309b283df49e8cc6411108911aa7": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
     "research_reputation_signals": [],
     "salesy_vendor_pitch": false,
     "strong_scam_anchor_terms_found": [],
@@ -11538,12 +11641,36 @@
     ],
     "word_count": 40241
   },
+  "13ef7f66a4afc57419e35f10b493fb3c9a65b69505055deef28ba10025b59312": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "13f39ac61d233921fd20407692c3db4c0428a024d018ab3000910a79127c8467": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
-    "article_excerpt": "workers.dev Last updated Sep 22, 2026 | Copy as Markdown | View as Markdown | Agent setup Cloudflare Workers accounts come with a workers.dev subdomain that is configurable in the Cloudflare dashboard. Your workers.dev subdomain allows you getting started quickly by deploying Workers without first onboarding your custom domain to Cloudflare. It's recommended to run production Workers on a Workers route or custom domain , rather than on your workers.dev subdomain. Your workers.dev subdomain is treated as a Free website \u00e2\u0086\u0097\u00ef\u00b8\u008e and is intended for personal or hobby projects that aren't business-critical. Configure workers.dev workers.dev subdomains take the format: .workers.dev . To change your workers.dev subdomain: In the Cloudflare dashboard, go to the Workers & Pages page. Go to Workers & Pages \u2197 Select Change next to Your subdomain . All Workers are assigned a workers.dev route when they are created or renamed following the syntax . .workers.dev . The name field in your Worker configuration is used as the subdomain for the deployed Worker.",
+    "article_excerpt": "workers.dev Cloudflare Workers accounts come with a workers.dev subdomain that is configurable in the Cloudflare dashboard. Your workers.dev subdomain allows you to get started quickly by deploying Workers without first onboarding your custom domain to Cloudflare. It's recommended to run production Workers on a Workers route or custom domain , rather than on your workers.dev subdomain. Your workers.dev subdomain is treated as a Free website \u00e2\u0086\u0097\u00ef\u00b8\u008e and is intended for personal or hobby projects that aren't business-critical. Configure workers.dev workers.dev subdomains take the format: .workers.dev . To change your workers.dev subdomain: In the Cloudflare dashboard, go to the Workers & Pages page. Go to Workers & Pages \u2197 Select Change next to Your subdomain . All Workers are assigned a workers.dev route when they are created or renamed following the syntax . .workers.dev . The name field in your Worker configuration is used as the subdomain for the deployed Worker.",
     "cache_version": 10,
-    "checked_at": "2026-09-27T05:15:48+00:00",
+    "checked_at": "2027-01-02T05:59:41+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -11562,7 +11689,7 @@
     "weak_generic_terms_found": [
       "identity"
     ],
-    "word_count": 1455
+    "word_count": 1986
   },
   "141b080d31d9afceb392c9db97c55b5dc22a2a89eae56352c41df7607ba33446": {
     "access_status": "available",
@@ -13379,6 +13506,32 @@
       "fraud"
     ],
     "word_count": 2971
+  },
+  "177ff95400f832bf6990dea0bb3daefc27de372fab48891c6191c12f7e3e62ad": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:44+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "vulnerability"
+    ],
+    "word_count": null
   },
   "17947f2950e5ce31531960afd96db43cc03c6848a05b104caa8915e3ec325b06": {
     "access_status": "unknown",
@@ -17771,6 +17924,29 @@
     ],
     "word_count": 1429
   },
+  "1fdc5a3f6de3ec62ad9fe08fe4168eb8dff08b04b5691dcda82c558f4fd68602": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "1fdc920b93b9493a4220f6253624870ddb388a01864e87551d2cd859c462715b": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -17798,6 +17974,29 @@
       "trust"
     ],
     "word_count": 4435
+  },
+  "1fea9a5fcb5bb9d92a8c5445963c0fb896f8798c53246bfe25ad3c2520445f36": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "1ff112a9261b7bfe530bbad2592521265f772fbe09f1bcd26715411fdb6ab26d": {
     "access_status": "available",
@@ -20770,6 +20969,38 @@
       "fraud"
     ],
     "word_count": 1050
+  },
+  "264ab9046a1057a42c5ca53c9f1c065185b679f5853508b24f2b554f302f0544": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "Content selection saved. Describe the issue below: SafetyFusion at LingualSafety 1.0: Contrastive Strategy Geometry, Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense Arka Dutta Affiliation: Dept. of CSE, Jadavpur University Email: arka08652@gmail.com Sivaji Bandyopadhyay Affiliation: Professor, Dept. of CSE Affiliation: Jadavpur University Email: sivaji.cse.ju@gmail.com Abstract Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social-engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion , a three-part defense architecture: (i) a Contrastive Safety Encoder (XLM-RoBERTa with Supervised Contrastive Loss over persuasion strategies) yielding script-invariant geometry and a continuous risk score; (ii) a variance-matched SafetyProjection MLP emitting four soft prefix tokens alongside a gated hybrid FAISS retriever (semantic multilingual-e5-small and strategy indices); and (iii) a fail-closed dual-generation router that disables the LoRA adapter and soft tokens when its trace concludes safety. On the official Codabench benchmark, SafetyFusion attains a 1.00 Safety Score (50.00/50.00) with 99.44% harmful reasoning classification and 99.39% explicit native-script refusals, while incurring a 70.93%...",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "irrelevant_or_adjacent",
+    "research_relevance_score": -60,
+    "research_reputation_signals": [
+      "venue_term:PETS"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "manipulation",
+      "phishing",
+      "prompt injection",
+      "malware",
+      "fraud"
+    ],
+    "word_count": 8638
   },
   "26561e25d6ac0cfccadb75fd1393c08eceb768e5a65e5a8a529716b71f1f7d95": {
     "access_status": "available",
@@ -30951,6 +31182,52 @@
     ],
     "word_count": 29070
   },
+  "39e4c9ae2a429385fa02dedcd1c82c7fe57e8315ef7df6ab03555318830afbca": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: The Effects of Group Discussion and Role-playing Training on Self-efficacy, Support-seeking, and Reporting Phishing Emails: Evidence from a Mixed-design Experiment Conference: Proceedings of the CHI Conference on Human Factors in Computing Systems; May 11\u201316, 2024; Honolulu, HI, USA Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI \u201924), May 11\u201316, 2024, Honolulu, HI, USA DOI: 10.1145/3613904.3641943 ISBN: 979-8-4007-0330-0/24/05 CCS: Security and privacy Usability in security and privacy CCS: Human-centered computing Empirical studies in HCI Xiaowei Chen Affiliation: University of Luxembourg , 11 Prte des Sciences , Esch-sur-Alzette , Luxembourg email: xiaowei.chen@uni.lu , Margault Sacr\u00e9 Affiliation: University of Luxembourg , Esch-sur-Alzette , Luxembourg email: margault.sacre@uni.lu , Gabriele Lenzini Affiliation: University of Luxembourg , Esch-sur-Alzette , Luxembourg email: gabriele.lenzini@uni.lu , Samuel Greiff Affiliation: University of Luxembourg , Esch-sur-Alzette , Luxembourg email: samuel.greiff@uni.lu , Verena Distler Note: Both authors have contributed equally to this research. Their names are listed in alphabetical order. Affiliation: University of the Bundeswehr Munich , Munich , Germany email: verena.distler@unibw.de and Anastasia Sergeeva Affiliation: University of Luxembourg...",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:37+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 60,
+    "research_reputation_signals": [
+      "venue_term:IEEE Symposium on Security and Privacy"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "deception",
+      "phishing",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "ransomware",
+      "cybercrime",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 30710
+  },
   "39e5d32b5a49fa7158d3a455d3832a1c04d15fe42d659bde7bf74519af49fcd2": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -32024,6 +32301,46 @@
     ],
     "weak_generic_terms_found": [],
     "word_count": 34
+  },
+  "3bb9c76381f3925f424bb8d82436a039f25869d0ba11bda34ea89a8a97a3fa14": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Content selection saved. Describe the issue below: SoK: Security Benchmarking for Autonomous AI Agents Antony Samuel 3 , Vignesh Kumar Kembu 2 1 , Antonino Nocera 2 , and Vinod P. 3 Affiliation: 3 Department of Computer Applications, Cochin University of Science and Technology , Kerala, India Email: {samuel, vinod.p}@cusat.ac.in Affiliation: 2 Department of Electrical, Computer and Biomedical Engineering, University of Pavia , Pavia, Italy Email: {vigneshkumar.kembu01@universitadipavia.it, antonino.nocera@unipv.it} Affiliation: 1 Corresponding author Abstract Large Language Model (LLM)-based agents are rapidly transitioning from stateless text generators to tool-integrated, stateful, and multi-agent systems operating over live digital infrastructures. While prior research articles catalog agentic threat models and architectural vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring protocols. In this Systematization of Knowledge (SoK), we systematically review and compare security benchmarks for AI agents published between 2022 and 2026. We structure the research landscape on three primary dimensions: offensive security, defensive security, and agentic AI security. Across these dimensions, we systematically examine evaluation metrics, environmental realism, task complexity and...",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "generic_fraud_ml",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": "generic_fraud_ml",
+    "research_relevance_score": -35,
+    "research_reputation_signals": [
+      "venue_term:IEEE Symposium on Security and Privacy"
+    ],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [
+      "credential harvesting"
+    ],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "victim",
+      "manipulation",
+      "deception",
+      "phishing",
+      "prompt injection",
+      "cybersecurity",
+      "vulnerability",
+      "malware",
+      "ransomware",
+      "identity",
+      "trust"
+    ],
+    "word_count": 23250
   },
   "3bbb770fc18a913b88aed6a9abb80e9cd6be27a1c9d0e4e2fed48a25d1ce89a0": {
     "access_status": "available",
@@ -35201,6 +35518,30 @@
       "cybersecurity"
     ],
     "word_count": 716
+  },
+  "41881c75fce665d4fe1afd7ac64eacaad11f2196d752fe323f22a78e65ebdd21": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:39+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "4192895fd0c4dca0c571a0a9eae57b81139bf6f7e97a038e649bb9b18b501474": {
     "access_status": "available",
@@ -41204,6 +41545,29 @@
     "weak_generic_terms_found": [],
     "word_count": 8
   },
+  "4b647474bea6063a1b8626262450b03efd33dd4a0d125f423d63d6acd1657469": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "victim_psychology_or_persuasion",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "4b6753bd7bc88c6f451fa14c2301e28396078740eca933dc12da8d9b1fa356c5": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -42559,6 +42923,30 @@
       "identity"
     ],
     "word_count": 1556
+  },
+  "4df726b5f1b00e1174eb742b3d5de0686ffc079b9007689536024272a54a43f3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "4e39d2f2221e306390fb8333c244bef8889a0ba87069f6b972cf83a6543abe56": {
     "access_status": "unknown",
@@ -48357,6 +48745,29 @@
     "weak_generic_terms_found": [],
     "word_count": 3715
   },
+  "58ce87f65dd4ee9bd7b0b0b52474bc4ac564cd43e607fcc63e78d98a11a92f25": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "58d5c1f12a1b64066363968244ae02bda66e5d6f97b92110b800bbf59328fb7f": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -49731,6 +50142,30 @@
       "identity"
     ],
     "word_count": 2779
+  },
+  "5b56c3e905316386bf71c631a648b659eb9c898f3c3b40c79d090307e61a59f8": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "5b57f624e505ef91463e2939af822a47f0ce3b2594ee8474d4b8ba31a5dc97e0": {
     "access_status": "available",
@@ -53403,6 +53838,30 @@
     ],
     "word_count": 3036
   },
+  "621bc874b241261907af308af0d8736582f358b564122c9f63404363f106e851": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:41+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "621f5c2351dc6ec910da6d527c4d2a2ddfb575992553e1dccad87c95c2603794": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -56740,9 +57199,9 @@
   "68935079f07255ddcc0d497098466b28a732f81855687bde7ace231d8e4e5a0b": {
     "access_status": "available",
     "anti_scam_relevance": "adjacent",
-    "article_excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters , a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google. First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to publish the stolen information unless an extortion payment is made. Most of the group\u2019s core founding members are believed to hail from France, and today the DOJ unsealed an indictment (PDF) against two alleged ShinyHunters founders who were arrested by French authorities on cybercrime charges in June 2025. The U.S. government alleges that Adel Zohair El Mainy , 23, of Bolbec, France, and 28-year-old Raphael Lenoir , a.k.a. \u201cHollow,\u201d \u201cClown Piece,\u201d and \u201cTrihash,\u201d played an integral role in the group\u2019s initial operations and recent resurgence. The indictment charges that both men were founders of the cybercrime community BreachForums , where ShinyHunters would routinely recruit affiliates and sell or publish the data from victims who refused to pay. The indictment states that the two men also operated...",
+    "article_excerpt": "Image: Shutterstock.com. KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we\u2019ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership \u2014 long-timers, newcomers and drive-by critics alike. An early and frequent target for coverage here this year was the Kimwolf botnet , which spread to millions of Internet of Things (IoT) systems almost overnight at the tail end of 2025 and launched a withering stream of record-breaking distributed denial-of-service (DDoS) attacks well into 2026. Kimwolf diminished greatly in firepower after researchers revealed the botnet spread primarily by exploiting a widespread security weakness in various \u201cresidential proxy\u201d services that use malware to secretly rent the victim\u2019s Internet address out to strangers. In February, KrebsOnSecurity identified a 23-year-old Ottawa man as likely responsible for Kimwolf, and in May that individual was arrested on criminal hacking charges in both Canada and the United States. Long favored by cybercriminals as a sort of \u201clast mile\u201d conduit for anonymizing one\u2019s Internet traffic, most of these residential proxy services have rebranded themselves as dirt cheap bandwidth providers for...",
     "cache_version": 10,
-    "checked_at": "2026-12-26T05:44:56+00:00",
+    "checked_at": "2027-01-02T05:59:39+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": null,
@@ -56769,7 +57228,7 @@
       "identity",
       "trust"
     ],
-    "word_count": 11340
+    "word_count": 11724
   },
   "68a429e87b70f34f8d2f8a339cd51af02f5bca5f9ca877879c53a76946c75ff5": {
     "access_status": "available",
@@ -62707,6 +63166,32 @@
     ],
     "word_count": 11353
   },
+  "72ce5de3241af80c90de33cd128d3dd64d3b10734b78cc7416fce73f9eb2b4d3": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:37+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": "weak_generic_only_no_scam_anchor",
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybersecurity"
+    ],
+    "word_count": 0
+  },
   "72e4b1b6b98c89b2df525ae8ad1a3a5b99d952005a769a16437c6a83b568718d": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -63022,6 +63507,38 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3654
+  },
+  "737d3384c654b44c3afdcf51b916eee94c359bf749e25936ea37477c4cc94269": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:37+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "7387e461fcbff6fbf04e432b86bc82717fb1672c84e944c33bb09de9f4ef549b": {
     "access_status": "available",
@@ -73209,6 +73726,29 @@
     ],
     "word_count": 11362
   },
+  "850d57f778de9494f6595953084d0551be9659987b9803e082ffeb70e30fb632": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "854501f974f8ba1f0dd12710137bf9e120b06eba6770e9327f46d9bab8baf91e": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -75579,6 +76119,30 @@
     ],
     "word_count": 832
   },
+  "89cc15696dc65d6cc6cd2d8568f4b51e0663eb9a8188c89625d28d5889b75a8a": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:38+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "89ecef5ee0630c89ea5e33db9fd02640f5ac7ebcd356398e7839aefb730b85e4": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -76732,6 +77296,30 @@
     ],
     "word_count": 2299
   },
+  "8c7ba49f36230453d6e92f7f1009b198c5872c015f35ea9402c950abe76c2d56": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:39+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "8ca4f56092ad5a970b06dbc3c24bb8a8767dc0fbfedf5f13f114d8dc68ff369d": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -77589,6 +78177,30 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 1962
+  },
+  "8e8f1601825f474d7d0352760096e6551d82c283b164a8255415fe1cbd9ffa46": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:37+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "8ea6c1c89e238abdc8eb323007d82ae4c204b2b90a6e4ef375bd22237abedc60": {
     "access_status": "available",
@@ -80024,7 +80636,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-19T05:01:55+00:00",
+    "checked_at": "2027-01-02T05:59:42+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance, irrelevant_or_adjacent",
@@ -85848,6 +86460,29 @@
     ],
     "word_count": 2457
   },
+  "9e10813102d9d4e479cd12471de9b33268eb77809562034d9c3f87354e6c49aa": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "9e1955890240c7499c1339527817419a8d9dbcd625ce2e88fbdc09e6ca02c533": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -88097,6 +88732,30 @@
       "trust"
     ],
     "word_count": 22283
+  },
+  "a1c2fca5a073f2d63325ab102de311aec454bbec23bff1cc5d3257e830961716": {
+    "access_status": "available",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:37+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": 0
   },
   "a1d46f5cff3dea91134cf4f8b2aacab429701ab603f301e7d356fc23f5ed0f01": {
     "access_status": "available",
@@ -96938,7 +97597,7 @@
     "anti_scam_relevance": "direct",
     "article_excerpt": "",
     "cache_version": 10,
-    "checked_at": "2026-12-17T05:44:44+00:00",
+    "checked_at": "2027-01-02T05:59:44+00:00",
     "direct_relevance_terms_found": [
       "scam"
     ],
@@ -101512,6 +102171,29 @@
     ],
     "word_count": 1552
   },
+  "b8b00b8f839c257da1be783c1e5735180022710540ea3019a8cdc8f728809153": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "b8b2f141be255fb81bafe1be0e840b77e051fd2f0b483e9d238e9580d748febb": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -101941,6 +102623,37 @@
       "cybersecurity"
     ],
     "word_count": 0
+  },
+  "b953ea032571affe575eff2bb5481462ca5c7a4aaf0f3763497910047a24b89e": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [
+      "scam"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": "direct_scam_relevance",
+    "research_relevance_score": 60,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "b9587e8a2b492c63db87d7b026c017176db5d6a9032de9a876e3c79cb211451f": {
     "access_status": "available",
@@ -112670,6 +113383,29 @@
     ],
     "word_count": 2263
   },
+  "cd4a7c8fe634bfea0682f674f37232e19e55a41761aa07b463e4c44aae2650ac": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "cd5bc4b2eef3bb33c26c269182920477b8e8f3fe666fabd9ed2671c8e5380a3a": {
     "access_status": "available",
     "anti_scam_relevance": "direct",
@@ -115944,6 +116680,29 @@
       "trust"
     ],
     "word_count": 28056
+  },
+  "d2cc8d7273a549a64c7c0db1633f8ee5a2dd32ee24fa6c709a2b3f733fa440b9": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "d2f37bc4d23c270cf8467a9dd93d76d3044a3ae02fc7ba9a83710250757eead4": {
     "access_status": "available",
@@ -125366,6 +126125,42 @@
     ],
     "word_count": 128
   },
+  "e473da143707135efec4c3c8a96ee0085e1116d43ebf6d5255d206d7e5ac08bc": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:37+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [
+      "scam",
+      "scammer"
+    ],
+    "weak_generic_terms_found": [],
+    "word_count": 0
+  },
   "e47f5e0da56f152690e31fe3d09bdcd27a59a84a72ed1f2784c52bd54b657fe7": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -126409,6 +127204,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 3325
+  },
+  "e678fbe208ea0e464bdd7b66e8525ed6b699af2542db221aadd153a36af6d883": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "e6a178e382a0ecdad71dfb952a858c5bd705edba51fa97f930b2d7aa7f8f5e88": {
     "access_status": "available",
@@ -127463,6 +128281,29 @@
       "identity"
     ],
     "word_count": 23211
+  },
+  "e99fc277534bcd833460936bfc3f828e69f2ea1a1a9ff7232f49b5ab0a8ef657": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "e9a6b0612b1fbfd6f97c67cc922227e2ff91c589c90548993d2e966feece1aef": {
     "access_status": "available",
@@ -132701,7 +133542,7 @@
     "anti_scam_relevance": "weak",
     "article_excerpt": "Update the AI Security for Apps status for a zone. Generally Available PUT /zones/{zone_id}/ai-security/settings https://api.cloudflare.com/client/v4/zones/{zone_id}/ai-security/settings Update the AI Security for Apps status for the zone, enabling or disabling the detection. The detection results are exposed as cf.llm.prompt.* fields for use in custom rules and rate limiting rules; changes can take up to a minute to propagate. Terraform Resource cloudflare_ai_security Called by this resource to create and update. zone_id String required Defines the zone. enabled optional Boolean Whether AI Security for Apps is enabled on the zone. id read-only String Defines the zone. Authorization X-Auth-Email API key in header required X-Auth-Email: The previous authorization scheme for interacting with the Cloudflare API, used in conjunction with a Global API key. X-Auth-Key API key in header required X-Auth-Key: The previous authorization scheme for interacting with the Cloudflare API. When possible, use API tokens instead of Global API keys.",
     "cache_version": 10,
-    "checked_at": "2026-12-25T05:52:01+00:00",
+    "checked_at": "2027-01-02T05:59:41+00:00",
     "direct_relevance_terms_found": [],
     "direct_scam_relevance_terms_found": [],
     "downrank_reason": "weak_anti_scam_relevance",
@@ -132793,6 +133634,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 2584
+  },
+  "f3570d1e85ef9e9b94c950ef223e8b322d0fe22ab58f77c22634fdaedba15bf4": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "f35e41e3336f3d6af0af4a2653515b1cd641cd87c0efb88af44f8546ae004491": {
     "access_status": "available",
@@ -132936,6 +133800,29 @@
     "title_scam_anchor_terms_found": [],
     "weak_generic_terms_found": [],
     "word_count": 50
+  },
+  "f374ab2cee23b5871208e5e7af0013083ce96f457384da4147356b2cf60c4a70": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
   },
   "f37cde7cc9dd03b228bc286b8e6492a8143e40073467df2b29d8a443ed2b6309": {
     "access_status": "unknown",
@@ -135426,6 +136313,29 @@
     "weak_generic_terms_found": [
       "fraud"
     ],
+    "word_count": null
+  },
+  "f75592a9da6375548bee2cbdf510e7bbc5cb140be8c776413f96535bdbad2623": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
     "word_count": null
   },
   "f771f855d391ecdb674982f90c8ea77f4f2bea7758c1ba66017bbd626068fc0e": {
@@ -138456,6 +139366,29 @@
     ],
     "word_count": 9384
   },
+  "fd08f905d7c379d3cd0c2a52875cdaba00bdbc17705a29a4f50da57a6d4b9271": {
+    "access_status": "unknown",
+    "anti_scam_relevance": "weak",
+    "article_excerpt": "",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:42+00:00",
+    "direct_relevance_terms_found": [],
+    "direct_scam_relevance_terms_found": [],
+    "downrank_reason": "weak_anti_scam_relevance",
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": false,
+    "quality_checked": false,
+    "rejection_reason": "unresolved_google_news_url",
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [],
+    "word_count": null
+  },
   "fd115728c3a8beb8900c326f4be6a830264d1c8f9d92b790f442a243c26802b2": {
     "access_status": "available",
     "anti_scam_relevance": "weak",
@@ -140002,6 +140935,46 @@
       "trust"
     ],
     "word_count": 3664
+  },
+  "ff5dd4c095ce3142a460067e4a9a58c9e7a7d40db701a5691a77a1d069b7c207": {
+    "access_status": "available",
+    "anti_scam_relevance": "direct",
+    "article_excerpt": "Cryptocurrencies are seen in this illustration. REUTERS/Dado Ruvic/Illustration/File Photo 31 Dec 2026 02:58PM (Updated: 31 Dec 2026 03:26PM) Bookmark Bookmark Share WhatsApp Telegram Facebook Threads Email LinkedIn Set CNA as your preferred source on Google Add CNA as a trusted source to help Google better understand and surface our content in search results. Read a summary of this article on FAST. Get bite-sized news via a new cards interface. Give it a try. Click here to return to FAST Tap here to return to FAST FAST PHNOM PENH: Cambodia has detained a North Korean national on charges of online fraud and money laundering involving cryptocurrency transactions valued at more than US$1.2 billion, the Phnom Penh municipal court said. Tong Kang Ryok, 25, was arrested for a range of offences including laundering bitcoin and using forged passports, the court said in a press release on Wednesday (Dec 30). It said Tong also used a Lao passport under the name Xayyasone Phoumek. The case is linked to multiple online scam groups targeting American and Canadian nationals, the Phnom Penh Post newspaper reported. CNA Games Guess Word Crack the word, one row at a time Buzzword Create words using the given letters Mini Sudoku Tiny puzzle, mighty brain teaser Mini Crossword Small grid, big challenge Word Search Spot as many words as you can Show More Show Less Police seized more than...",
+    "cache_version": 10,
+    "checked_at": "2027-01-02T05:59:41+00:00",
+    "direct_relevance_terms_found": [
+      "scam",
+      "scam compound",
+      "online fraud"
+    ],
+    "direct_scam_relevance_terms_found": [
+      "scam",
+      "scam compound",
+      "online fraud"
+    ],
+    "downrank_reason": null,
+    "hard_rejected": false,
+    "hard_rejection_reason": null,
+    "press_release_or_sponsored": true,
+    "quality_checked": true,
+    "rejection_reason": null,
+    "research_relevance_category": null,
+    "research_relevance_score": null,
+    "research_reputation_signals": [],
+    "salesy_vendor_pitch": false,
+    "strong_scam_anchor_terms_found": [
+      "scam",
+      "scam compound",
+      "online fraud"
+    ],
+    "technology_modus_terms_found": [],
+    "title_scam_anchor_terms_found": [],
+    "weak_generic_terms_found": [
+      "cybercrime",
+      "fraud",
+      "trust"
+    ],
+    "word_count": 1715
   },
   "ff6e2f82d4beaf02ac85db7072b8d4effbba8828d0659be180bbe1f858436662": {
     "access_status": "available",
